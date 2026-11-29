@@ -292,9 +292,7 @@ script = {
     "no": 18,
     "title": "無人発電所のモデルとされる原発は、ポケモン赤緑の2年後に本当に止まった。",
     "neta": "無人発電所のモデルは日本初の原子力発電所",
-    "thumb": {"layout": "v2", "pre": "無人発電所のモデル", "big": ["ゲームの", "2年後に停止"], "hl": 1, "hl_color": "red",
-              "fonts": ["mincho", "mincho"], "pre_font": "maru", "pre_size": 66, "back": AIR86,
-              "photo": OUT_RB, "photo_label": "むじんはつでんしょ", "chara": None, "big_w": 640},
+    "thumb": {"file": "thumbnail.jpg"},
     "lines": L,
 }
 here = os.path.dirname(os.path.abspath(__file__))

@@ -3,25 +3,7 @@
  "title": "無人発電所のモデルとされる原発は、ポケモン赤緑の2年後に本当に止まった。",
  "neta": "無人発電所のモデルは日本初の原子力発電所",
  "thumb": {
-  "layout": "v2",
-  "pre": "無人発電所のモデル",
-  "big": [
-   "ゲームの",
-   "2年後に停止"
-  ],
-  "hl": 1,
-  "hl_color": "red",
-  "fonts": [
-   "mincho",
-   "mincho"
-  ],
-  "pre_font": "maru",
-  "pre_size": 66,
-  "back": "commons:Tokai NPP and Tokai II NPP 1986.jpg",
-  "photo": "pp_out_rb.png",
-  "photo_label": "むじんはつでんしょ",
-  "chara": null,
-  "big_w": 640
+  "file": "thumbnail.jpg"
  },
  "lines": [
   {
