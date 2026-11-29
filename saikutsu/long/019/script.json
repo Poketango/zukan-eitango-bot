@@ -1,0 +1,1190 @@
+{
+ "no": 19,
+ "title": "ポケモンGOの祭りで2万人が遊べず、運営は1億7千万円を払った。",
+ "neta": "シカゴの1周年イベントは30分で完売したのにつながらなかった",
+ "thumb": {
+  "layout": "v2",
+  "pre": "ポケモンGOの祭りで",
+  "big": [
+   "2万人が",
+   "遊べない"
+  ],
+  "hl": 1,
+  "hl_color": "red",
+  "fonts": [
+   "mincho",
+   "mincho"
+  ],
+  "pre_font": "maru",
+  "pre_size": 66,
+  "back": "commons:Pokemon Go Fest - 07-22-2017 - Photo 04 (36116084351).jpg",
+  "photo": "commons:Pokemon Go Fest - 07-22-2017 - Photo 11 (36250710285).jpg",
+  "photo_label": "「ゲームを直せ！」",
+  "chara": null,
+  "big_w": 640
+ },
+ "lines": [
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2017年7月。アメリカのシカゴの公園で、\n集まった人たちが、こう叫んだの。",
+   "img": "commons:Pokemon go fest.jpg",
+   "sec": "ポケモン雑学採掘場",
+   "label": "シカゴ（2017年7月22日）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "「ゲームを直せ！」",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 11 (36250710285).jpg",
+   "label": "実際に叫ばれた言葉",
+   "big": "ゲームを直せ！",
+   "bf": "reggae",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "ポケモンGOの、\nお祭りの会場で、なのだ！？",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 04 (36116084351).jpg",
+   "label": "ポケモンGOの1周年の祭り"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そう。しかも、その祭りのあと、\n運営は、裁判で大金を払うことになったの。",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "そして裁判へ"
+  },
+  {
+   "type": "op",
+   "w": "m",
+   "t": "ポケモンの深い雑学を掘り出す、\nポケモン雑学採掘場。",
+   "say": "ポケモンの深い雑学を掘り出す、ポケモン雑学さいくつじょう。"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "今日の坑道は、\nスマホの電波が1本も立たないのだ。",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "sec": "導入　電波のない祭り",
+   "label": "電波が立たない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "地下だもの。ここで、\nポケモンGOは遊べないわね。",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "label": "ポケモンGO"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "ポケストップも回せないのだ。\nつまらないのだ。",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "label": "ポケストップが回せない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "電波がなくて遊べなかった話なら、\nもっと大きな事件があるのよ。",
+   "img": "commons:Pokemon go fest.jpg",
+   "label": "電波のない祭り"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "坑道より、\nひどい場所があったのだ？",
+   "img": "commons:Pokemon go fest.jpg",
+   "label": "2017年7月22日"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケモンGOの、初めての\n公式のお祭りよ。2017年のシカゴ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 04 (36116084351).jpg",
+   "label": "ポケモンGOフェスト（シカゴ）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "お金を払って集まった人たちが、\nほとんど遊べなかったの。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 08 (36116080471).jpg",
+   "label": "遊べなかった祭り"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "お祭りで遊べないなんて、\nどうしてそんなことになるのだ？",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 09 (36250712555).jpg",
+   "label": "なぜ遊べなかった？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "今日は、その1日と、そのあとの\n裁判まで、順に掘っていくわ。",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "祭りから裁判まで"
+  },
+  {
+   "type": "title",
+   "sub": "本日の採掘",
+   "t": "ポケモンGOの1周年の祭りで、何が起きた？",
+   "font": "reggae"
+  },
+  {
+   "type": "title",
+   "sub": "第一層",
+   "t": "1周年の祭り",
+   "sec": "第一層　30分で売り切れたチケット",
+   "font": "maru",
+   "x": {
+    "head": "ポケモンGOの\n最初の公式の祭りは\n30分もたたずに売り切れ",
+    "img": [
+     "commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg"
+    ],
+    "bubble": "チケットが争奪戦なのだ",
+    "who": "z",
+    "post": "2017年7月22日、シカゴの公園で、ポケモンGOの初めての公式の祭りが開かれました。チケットは20ドル。発売から30分もたたずに売り切れ、転売で400ドル払った人もいたと報じられました。約2万人が集まる予定でした。あなたなら、いくらまで出しますか？"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケモンGOが出たのは、2016年の7月。\n世界中で、大流行したわね。",
+   "img": "commons:Pokémon GO - London Massive Lure Party - July 23, 2016 01.jpg",
+   "label": "ロンドンの公園（2016年7月）"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "あの夏は、公園に\nスマホを持った人があふれていたのだ。",
+   "img": "commons:Pokémon GO - London Massive Lure Party - July 23, 2016 01.jpg",
+   "label": "2016年の夏"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "作ったのは、ニアンティックという\nアメリカの会社よ。",
+   "img": "wiki:en:Pokémon Go",
+   "label": "ポケモンGO（ニアンティック）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "もとはグーグルの中の1チームで、\n2015年に独立した会社なの。",
+   "img": "wiki:en:Pokémon Go",
+   "label": "ニアンティック"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その前に作ったのが、イングレスという\n陣取りのゲーム。",
+   "img": "wiki:en:Pokémon Go",
+   "label": "イングレス（2013年）",
+   "say": "その前に作ったのが、イングレスという、陣取りのゲーム。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケストップの場所の多くは、\nイングレスのデータから来ているのよ。",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "label": "ポケストップの場所のもと"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "社長は、ジョン・ハンケ。\nグーグルアースを作った1人よ。",
+   "img": "commons:John Hanke by Gage Skidmore.jpg",
+   "label": "ジョン・ハンケ（ニアンティックの社長）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "配信から1年。2017年6月に、\n1周年の祭りが発表されたわ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 04 (36116084351).jpg",
+   "label": "1周年の祭り（2017年6月に発表）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "場所は、シカゴのグラントパーク。\n湖のそばの、大きな公園よ。",
+   "img": "commons:Chicago Loop Skyline from Grant Park, Chicago, Illinois (9181734934).jpg",
+   "label": "グラントパーク（シカゴ）"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "シカゴは、\nアメリカのどのあたりなのだ？",
+   "img": "commons:Chicago Grant Park night pano.jpg@crop=0.25,0,0.75,1",
+   "label": "シカゴ（アメリカ）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "アメリカの真ん中あたりの、北のほう。\nミシガン湖に面した、大きな町よ。",
+   "img": "commons:Chicago Grant Park night pano.jpg@crop=0.25,0,0.75,1",
+   "label": "ミシガン湖のほとりの町"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "日にちは、2017年7月22日の土曜日。\nチケットは、20ドルだった。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg",
+   "label": "入場のリストバンド",
+   "kana": "ヒニチワ、ニセンジュウナ'ナネン/シチガツ/ニジュウニ'ニチノ/ドヨオビ。チ'ケットワ、ニジュウ'ドルダッタ"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "20ドルなら、\n2000円ちょっとなのだ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg",
+   "label": "20ドル（当時で2000円ほど）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そのチケットが、発売から30分もたたずに\n売り切れたの。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg",
+   "label": "30分もたたずに売り切れ",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "30分で、\n全部なくなったのだ！？",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg",
+   "label": "売り切れ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "すぐに転売も始まって、\nネットのオークションに並んだわ。",
+   "img": "wiki:en:EBay^commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg",
+   "label": "ネットのオークション"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "400ドルで買った人もいた、\nと報じられているわ。",
+   "img": "wiki:en:EBay^commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg",
+   "label": "転売で400ドル",
+   "kana": "ヨンヒャク'ドルデ/カ'ッタ/ヒ'トモ/イタ'、ト/ホ'オジラレテ/イ'ルワ"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "20ドルのチケットが、\n20倍なのだ！",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg",
+   "label": "20ドル → 400ドル"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "集まる予定だったのは、\nおよそ2万人よ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 25 (35445239943).jpg",
+   "label": "およそ2万人"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "約束されていたのは、会場だけに出る\nポケモンや、特別なタマゴ。",
+   "img": "row:art:214|ヘラクロス;art:201|アンノーン",
+   "label": "会場で出たポケモン"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして、世界中のプレイヤーと力を合わせる\nチャレンジよ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 30 (36250728155).jpg",
+   "label": "会場のチャレンジの掲示"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "会場で捕まえた数が多いほど、\nごほうびが増える仕組みだった。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 30 (36250728155).jpg",
+   "label": "捕まえた数で、ごほうびが増える"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "いちばん上のごほうびは、\nまだ誰も手に入れていない伝説のポケモン。",
+   "img": "sil:art:144",
+   "label": "まだ出ていない伝説のポケモン"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "ボクたちのころの、\n伝説の鳥なのだ！",
+   "img": "row:art:144|フリーザー（ミスティック）;art:146|ファイヤー（ヴァーラー）;art:145|サンダー（インスティンクト）",
+   "label": "伝説の鳥の3匹"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "当時のポケモンGOには、\n伝説のポケモンが1匹も出ていなかったの。",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "label": "伝説のポケモンは、まだいなかった"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "それは、行きたくなるのだ。",
+   "img": "commons:Pokemon go fest.jpg",
+   "label": "2万人の期待"
+  },
+  {
+   "type": "title",
+   "sub": "第二層",
+   "t": "つながらない公園",
+   "sec": "第二層　ゲームを直せ！",
+   "font": "reggae",
+   "x": {
+    "head": "ポケモンGOの祭りで\n社長が登壇すると\n「ゲームを直せ！」の大合唱",
+    "img": [
+     "commons:Pokemon Go Fest - 07-22-2017 - Photo 11 (36250710285).jpg"
+    ],
+    "bubble": "ブーイングなのだ",
+    "who": "z",
+    "post": "2017年のポケモンGOの祭り。会場の公園ではスマホがつながらず、ゲームが落ち、ほとんど遊べませんでした。ステージにニアンティックの社長が上がると、客席からは大きなブーイングと「Fix the game!（ゲームを直せ）」の声。あなたがその場にいたら、どうしますか？"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "当日の朝、グラントパークには、\n長い列ができたわ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 10 (36116078921).jpg",
+   "label": "2017年7月22日の朝"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "参加者は、手首のリストバンドで\n会場に入るの。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg",
+   "label": "入場のリストバンド"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "電車に乗って、\n遠くから来た人もたくさんいたわ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 32 (36250725195).jpg",
+   "label": "会場へ向かう電車"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "会場には、大きなステージと、\n3つのチームのテントが並んでいた。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 24 (36209049446).jpg",
+   "label": "チームのテント（インスティンクト）"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "黄色いテントは、\nサンダーのチームなのだ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 24 (36209049446).jpg",
+   "label": "チームインスティンクト"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケモンGOでは、プレイヤーは青、赤、黄の\n3つのチームに分かれて競うのよ。",
+   "img": "row:art:144|フリーザー（ミスティック）;art:146|ファイヤー（ヴァーラー）;art:145|サンダー（インスティンクト）",
+   "label": "青、赤、黄の3つのチーム"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ところが、始まってすぐに、\nスマホがつながらなくなったの。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 13 (36116075551).jpg",
+   "label": "つながらないスマホ",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "いきなり、\n今の坑道と同じなのだ！",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 13 (36116075551).jpg",
+   "label": "通信が止まった"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2万人が、同じ公園で、\nいっせいにスマホを使ったからよ。",
+   "img": "commons:Pokemon go fest.jpg",
+   "label": "2万人が同じ場所で"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "電話の電波が混みすぎて、\nデータが流れなくなったの。",
+   "img": "commons:120 cell on wheels crank up tower.jpg",
+   "label": "携帯の電波塔"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "つながっても、ポケモンを捕まえる途中で\nゲームが落ちたわ。",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "label": "ゲームが落ちる"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "伝説のために来たのに、\nボール1個も投げられないのだ。",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "label": "遊べない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこで、ステージに上がったのが、\n社長のジョン・ハンケ。",
+   "img": "commons:John Hanke by Gage Skidmore.jpg",
+   "label": "ジョン・ハンケ（社長）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "あいさつをしようとすると、\n客席から、大きなブーイングが起きたの。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 11 (36250710285).jpg",
+   "label": "社長にブーイング",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして、こんな声が上がったわ。\n「Fix the game!」",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 11 (36250710285).jpg",
+   "label": "Fix the game!（ゲームを直せ）",
+   "say": "そして、こんな声が上がったわ。フィックス、ザ、ゲーム。",
+   "bf": "reggae"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "社長に向かって、\nゲームを直せ、なのだ！",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 11 (36250710285).jpg",
+   "label": "ゲームを直せ！"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "「遊べないぞ！」という声も\n上がったと報じられたわ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 09 (36250712555).jpg",
+   "label": "「遊べないぞ！」"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "社長は、携帯電話の会社と一緒に\n直している、と話したの。",
+   "img": "commons:John Hanke by Gage Skidmore.jpg",
+   "label": "携帯電話の会社と直している"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "名前を挙げたのは、AT&T、スプリント、\nベライゾン。アメリカの大手よ。",
+   "img": "commons:Verizon Cell on Wheels (COW).jpg",
+   "label": "アメリカの携帯電話の大手3社",
+   "say": "名前を挙げたのは、エーティーアンドティー、スプリント、ベライゾン。アメリカの大手よ。"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "でも、直るまで、\nみんなは待つしかないのだ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 08 (36116080471).jpg",
+   "label": "待つしかない"
+  },
+  {
+   "type": "title",
+   "sub": "第三層",
+   "t": "おわびのルギア",
+   "sec": "第三層　払った額の6倍のおわび",
+   "font": "mincho",
+   "x": {
+    "head": "遊べなかった\nポケモンGOの祭りの\nおわびは「ルギア」",
+    "img": [
+     "row:commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg|20ドルの返金;commons:App-augmented-reality-game-gps-163042.jpg|100ドル分のポケコイン;art:249|ルギア"
+    ],
+    "bubble": "6倍のおわびなのだ",
+    "who": "z",
+    "post": "遊べなかったポケモンGOの祭りで、ニアンティックは当日のうちにおわびを発表しました。チケット代20ドルの返金と、100ドル分のポケコイン。さらに来場者全員にルギア。払った額の6倍です。あなたなら、これで許せますか？"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その日のうちに、ニアンティックは、\nおわびを発表したわ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 11 (36250710285).jpg",
+   "label": "その日のうちに、おわび"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "まず、チケット代の20ドルを、\n全額返す。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg",
+   "label": "① 20ドルを返金"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "さらに、ゲームの中で使えるお金を、\n100ドル分くばる。",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "label": "② 100ドル分のポケコイン"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "20ドル返して、100ドル分くれるのだ？\n6倍なのだ！",
+   "img": "row:commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg|20ドルの返金;commons:App-augmented-reality-game-gps-163042.jpg|100ドル分のポケコイン;art:249|ルギア",
+   "label": "20ドル＋100ドル分＝6倍",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして、会場に来た人全員に、\nルギアをくばる、と決めたの。",
+   "img": "art:249",
+   "label": "③ 来場者全員にルギア"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "ルギアは、ハートゴールド・ソウルシルバーで、\nボクの相棒だったのだ。",
+   "img": "art:249",
+   "label": "ルギア",
+   "kana": "ルギアワ、ハアトゴ'オルド、ソウルシ'ルバアデ、ボ'クノ/アイボオダッタノダ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "まだポケモンGOで、誰も\n持っていなかった伝説のポケモンよ。",
+   "img": "art:249",
+   "label": "まだ誰も持っていない伝説"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それから、会場だけの仕掛けを、\n公園のまわり2マイルまで広げたわ。",
+   "img": "commons:Chicago Grant Park night pano.jpg@crop=0.25,0,0.75,1",
+   "label": "公園のまわり約3キロまで"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2マイルは、約3キロ。\n人混みを、町に散らす作戦ね。",
+   "img": "commons:Chicago Loop Skyline from Grant Park, Chicago, Illinois (9181734934).jpg",
+   "label": "2マイル＝約3キロ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "会場の外なら、\n電波が空いているのだ。",
+   "img": "commons:Chicago Grant Park night pano.jpg@crop=0.25,0,0.75,1",
+   "label": "人を町に散らす"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "しかも、その仕掛けは、\n月曜の朝まで延ばされたの。",
+   "img": "commons:Chicago Grant Park night pano.jpg@crop=0.25,0,0.75,1",
+   "label": "月曜の朝まで延長"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "チャレンジのほうも、\n結果が出たわ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 30 (36250728155).jpg",
+   "label": "チャレンジの結果"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "いちばん多く捕まえたのは、\n青いチーム、ミスティック。",
+   "img": "art:144",
+   "label": "チームミスティックの勝ち"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ごほうびに、フリーザーと、\nルギアのレイドが始まったの。",
+   "img": "row:art:144|フリーザー;art:249|ルギア",
+   "label": "伝説のレイドが始まった",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そのあと、ファイヤー、サンダーも、\n順にレイドに出てきたわ。",
+   "img": "row:art:144|フリーザー（ミスティック）;art:146|ファイヤー（ヴァーラー）;art:145|サンダー（インスティンクト）",
+   "label": "伝説の鳥が順に登場"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "さらに世界中で、ほしのすなとアメが\n2倍になる、ごほうびも配られたの。",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "label": "世界中で、ほしのすなとアメが2倍"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "会場に行けなかった人まで、\nおこぼれをもらったのだ。",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "label": "世界中にごほうび"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ほとんど遊べなかった会場の数で、\nチームの勝ち負けが決まったのだ？",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 30 (36250728155).jpg",
+   "label": "遊べなかった会場の数で"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこは、アメリカの記事でも、\n皮肉まじりに書かれたわ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 09 (36250712555).jpg",
+   "label": "皮肉まじりの記事"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "それでも、ルギアがもらえたなら、\nボクなら許すのだ。",
+   "img": "art:249",
+   "label": "ルギアで許す？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ところが、許さなかった人も\nいたの。",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "許さなかった人"
+  },
+  {
+   "type": "title",
+   "sub": "第四層",
+   "t": "犯人は電波か、ゲームか",
+   "sec": "第四層　原因はどこにあった？",
+   "font": "reggae",
+   "x": {
+    "head": "ポケモンGOの祭りが\n遊べなかった原因\n社長の答えは「電波」",
+    "img": [
+     "row:commons:Pokemon Go Fest - 07-22-2017 - Photo 13 (36116075551).jpg|2万人のスマホ>commons:Verizon Cell on Wheels (COW).jpg|携帯の電波塔>wiki:en:Pokémon Go|ニアンティックのサーバー"
+    ],
+    "bubble": "電波のせいなのだ？",
+    "who": "z",
+    "post": "シカゴの祭りの3日後、ニアンティックの社長がブログで原因を説明しました。いちばんの原因は、携帯電話の会社の回線が混みすぎたこと。ただし、ゲームが落ちる不具合も自分たちの側にあったと認めています。原因は電波とゲーム、どちらが重いと思いますか？"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "祭りの3日後、社長のハンケは、\nブログで原因を説明したわ。",
+   "img": "commons:John Hanke by Gage Skidmore.jpg",
+   "label": "3日後のブログ（7月25日）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "いちばんの原因は、携帯電話の会社の\n回線が、混みすぎたこと。",
+   "img": "row:commons:Pokemon Go Fest - 07-22-2017 - Photo 13 (36116075551).jpg|2万人のスマホ>commons:Verizon Cell on Wheels (COW).jpg|携帯の電波塔>wiki:en:Pokémon Go|ニアンティックのサーバー",
+   "label": "いちばんの原因は回線",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "やっぱり、\n電波のせいなのだ。",
+   "img": "commons:120 cell on wheels crank up tower.jpg",
+   "label": "携帯の回線"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、それだけじゃないの。\nゲームが落ちる不具合もあった、と認めたわ。",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "label": "ゲームの不具合も認めた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "不具合のほうは、サーバーの\n設定を変えて、直したそうよ。",
+   "img": "wiki:en:Pokémon Go",
+   "label": "サーバーの設定を変えて直した"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ニアンティックは、来る人の数と、\n使う通信の量の見込みを、伝えていたの。",
+   "img": "row:commons:Pokemon Go Fest - 07-22-2017 - Photo 13 (36116075551).jpg|2万人のスマホ>commons:Verizon Cell on Wheels (COW).jpg|携帯の電波塔>wiki:en:Pokémon Go|ニアンティックのサーバー",
+   "label": "見込みは伝えていた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それを受けて、ある会社は、\n車に積んだ電波塔を持ってきた。",
+   "img": "commons:Verizon Cell on Wheels (COW).jpg",
+   "label": "車に積んだ電波塔"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "電波塔を、\n車で運んでくるのだ！？",
+   "img": "commons:Verizon Cell on Wheels (COW).jpg",
+   "label": "移動できる電波塔"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "大きなイベントで、よく使われるものよ。\n英語で、COWと呼ばれるの。",
+   "img": "commons:120 cell on wheels crank up tower.jpg",
+   "label": "COW（車に乗った電波塔）",
+   "say": "大きなイベントで、よく使われるものよ。英語で、カウ、と呼ばれるの。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "Cell On Wheels の頭文字。\n車輪に乗った電波塔、という意味よ。",
+   "img": "commons:Verizon Cell on Wheels (COW).jpg",
+   "label": "Cell On Wheels",
+   "say": "セル、オン、ホイールズの頭文字。車輪に乗った電波塔、という意味よ。",
+   "ety": [
+    "COW（カウ）",
+    "英語　Cell（携帯の電波の区画）＋On Wheels（車輪の上）"
+   ]
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "カウって、\n牛と同じつづりなのだ。",
+   "img": "commons:Verizon Cell on Wheels (COW).jpg",
+   "label": "COW＝牛と同じつづり"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、ほかの会社は、\n要らないと判断したそうよ。",
+   "img": "commons:120 cell on wheels crank up tower.jpg",
+   "label": "要らないと判断した会社も"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ブログでは、電波塔を持ってきた\nスプリントが、持ちこたえたと書かれた。",
+   "img": "commons:Verizon Cell on Wheels (COW).jpg",
+   "label": "持ちこたえた回線"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "会社によって、\nつながり方がちがったのだ。",
+   "img": "row:commons:Pokemon Go Fest - 07-22-2017 - Photo 13 (36116075551).jpg|2万人のスマホ>commons:Verizon Cell on Wheels (COW).jpg|携帯の電波塔>wiki:en:Pokémon Go|ニアンティックのサーバー",
+   "label": "会社でちがった"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "この失敗は、すぐに、\nほかの国の祭りにも響いたわ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 04 (36116084351).jpg",
+   "label": "ほかの国にも響いた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ヨーロッパの4つの町の祭りが、\n延期になったの。",
+   "img": "row:wiki:en:Copenhagen|コペンハーゲン;wiki:en:Prague|プラハ;wiki:en:Stockholm|ストックホルム;wiki:en:Amsterdam|アムステルダム",
+   "label": "ヨーロッパの4つの町は延期"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "コペンハーゲン、プラハ、ストックホルム、\nアムステルダム。10月に開かれたわ。",
+   "img": "row:wiki:en:Copenhagen|コペンハーゲン;wiki:en:Prague|プラハ;wiki:en:Stockholm|ストックホルム;wiki:en:Amsterdam|アムステルダム",
+   "label": "延期して10月に開催",
+   "say": "コペンハーゲン、プラハ、ストックホルム、アムステルダム。じゅうがつに開かれたわ。"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "日本では、\nどうだったのだ？",
+   "img": "commons:Pokémon Go players gathering at Mr.Mime spawn point in Pokémon GO PARK (Yokohama, 2017).jpg",
+   "label": "日本では？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "日本では、シカゴの約3週間後に、\n横浜で大きなイベントがあったの。",
+   "img": "commons:Pokémon Go players gathering at Mr.Mime spawn point in Pokémon GO PARK (Yokohama, 2017).jpg",
+   "label": "横浜（2017年8月）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "みなとみらいの町そのものが、\n会場になったわ。",
+   "img": "commons:Real Gym in Pokémon GO PARK (Yokohama, 2017).jpg",
+   "label": "横浜の町に置かれた本物のジム"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "来た人は、7日間で200万人を超えた、\nと発表されたわ。",
+   "img": "commons:Pokémon Go players gathering at Mr.Mime spawn point in Pokémon GO PARK (Yokohama, 2017).jpg",
+   "label": "7日間で200万人以上",
+   "kana": "キ'タ/ヒ'トワ、ナノカカンデ/ニヒャクマ'ンニンオ/コ'エタ、ト/ハッピョオサレタワ"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "人数だけなら、\nシカゴの100倍なのだ！",
+   "img": "row:commons:Pokemon go fest.jpg|シカゴ（7月）;commons:Pokémon Go players gathering at Mr.Mime spawn point in Pokémon GO PARK (Yokohama, 2017).jpg|横浜（8月）",
+   "label": "2万人と200万人"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "日本の携帯電話の3社が、\n電波塔の車を出したの。",
+   "img": "commons:Pokémon Go players in Aka Renga Park in Pokémon GO PARK 1 (Yokohama, 2017).jpg",
+   "label": "日本の携帯電話の3社"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "おかげで、大きな通信の障害は\n起きなかったと伝えられたわ。",
+   "img": "row:commons:Pokemon go fest.jpg|シカゴ（7月）;commons:Pokémon Go players gathering at Mr.Mime spawn point in Pokémon GO PARK (Yokohama, 2017).jpg|横浜（8月）",
+   "label": "大きな障害は起きなかった",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "準備しだいで、\nつながるものなのだ。",
+   "img": "commons:Pokémon Go players gathering at Mr.Mime spawn point in Pokémon GO PARK (Yokohama, 2017).jpg",
+   "label": "準備しだい"
+  },
+  {
+   "type": "title",
+   "sub": "最深層",
+   "t": "1億7千万円の和解",
+   "sec": "最深層　祭りは裁判になった",
+   "font": "fude",
+   "x": {
+    "head": "遊べなかった\nポケモンGOの祭りで\n運営は157万5000ドルの和解",
+    "img": [
+     "commons:Daley Center Chicago.jpg"
+    ],
+    "bubble": "1億7千万円なのだ",
+    "who": "z",
+    "post": "2017年のポケモンGOの祭りで遊べなかった参加者が、ニアンティックを集団訴訟で訴えました。翌年、157万5000ドル（約1億7千万円）で和解。飛行機やホテルの代金が補償の対象になり、残ったお金はニアンティックには戻らず、寄付されることになりました。旅費まで返すべきだと思いますか？"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "祭りの5日後、2017年7月27日。\nニアンティックは訴えられたわ。",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "2017年7月27日",
+   "kana": "マツリノ/イツカゴ'、ニセンジュウナ'ナネン/シチガツ/ニジュウシチ'ニチ。ニアンティ'ックワ/ウッタエラ'レタワ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "訴えたのは、カリフォルニア州から\nシカゴまで来た、男の人よ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 32 (36250725195).jpg",
+   "label": "カリフォルニア州から来た参加者"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "社長のブログが出てから、\nたった2日後のことよ。",
+   "img": "commons:John Hanke by Gage Skidmore.jpg",
+   "label": "ブログの2日後"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "西の海岸から、\nアメリカの真ん中まで来たのだ。",
+   "img": "commons:Chicago Grant Park night pano.jpg@crop=0.25,0,0.75,1",
+   "label": "カリフォルニア → シカゴ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "訴えた場所は、シカゴのある\nクックカウンティの裁判所。",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "クックカウンティの裁判所（シカゴ）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "カウンティは、日本でいう郡のような\nまとまりよ。",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "カウンティ＝郡のようなまとまり"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "しかも、ただの裁判じゃないの。\n集団訴訟よ。",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "集団訴訟",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "集団訴訟って、\nみんなで訴えるのだ？",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "集団訴訟とは？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1人が、同じ目にあった人みんなの\n代わりに、訴える仕組みよ。",
+   "img": "commons:Pokemon go fest.jpg",
+   "label": "1人が、みんなの代わりに訴える"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "勝ったり和解したりすれば、\n会場にいた人みんなが、受け取れるの。",
+   "img": "commons:Pokemon go fest.jpg",
+   "label": "来場者みんなが対象"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "でも、20ドルは\nもう返してもらったのだ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg",
+   "label": "20ドルは返金ずみ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこが大事なところ。\n求めたのは、チケット代じゃないの。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg",
+   "label": "求めたのはチケット代ではない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "飛行機や、ホテルの代金。\nつまり、旅費よ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 32 (36250725195).jpg",
+   "label": "求めたのは旅費",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "遠くから来た人は、\n20ドルどころじゃないのだ！",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 32 (36250725195).jpg",
+   "label": "旅費は20ドルどころではない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "訴えでは、遊べると思わせて\nお金を払わせた、と主張したわ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 11 (36250710285).jpg",
+   "label": "遊べると思わせた、という主張"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "大きなコンサートと同じで、回線が混むのは\n前から分かったはずだ、ともね。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 25 (35445239943).jpg",
+   "label": "混むのは予想できた、という主張"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして、2018年3月。\n和解の中身が、明らかになったの。",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "2018年3月　和解"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ニアンティックが出すお金は、\n157万5000ドル。",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "157万5000ドル",
+   "big": "157万5000ドル",
+   "bf": "mincho",
+   "ans": true,
+   "kana": "ニアンティ'ックガ/ダ'ス/オカネワ、ヒャクゴジュウナナマンゴセ'ンドル"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "日本円だと、\nいくらなのだ！？",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "日本円だと？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "当時のお金で、\nおよそ1億7千万円よ。",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "およそ1億7千万円",
+   "kana": "ト'オジノ/オカネデ、オヨソ/イチオクナナセ'ンマンエンヨ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "補償されたのは、飛行機、ホテル、\nレンタカー、駐車場、ガソリン代。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 32 (36250725195).jpg",
+   "label": "旅費が補償の対象"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ただし、高い金額を求めるには、\n領収書が必要だったわ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg",
+   "label": "高い請求には領収書が要る"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして、配ったあとに\nお金が余ったら、どうなると思う？",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "余ったお金は？"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ニアンティックに\n戻るのだ？",
+   "img": "wiki:en:Pokémon Go",
+   "label": "ニアンティックに戻る？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "戻らないの。\n1ドルも、戻らない。",
+   "img": "wiki:en:Pokémon Go",
+   "label": "1ドルも戻らない",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "余ったお金は、シカゴの子どもの\n運動を支える団体などに、寄付されるの。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 34 (35445202953).jpg",
+   "label": "余りは、シカゴの団体に寄付"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "祭りのお金が、\nシカゴの子どもたちに行くのだ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 34 (35445202953).jpg",
+   "label": "シカゴの子どもたちへ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "次の年の2018年、シカゴの祭りは、\nリンカーンパークという別の公園で開かれたわ。",
+   "img": "commons:Lincoln Park South Pond.JPG",
+   "label": "リンカーンパーク（2018年）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "携帯電話の会社は、電波塔の車を\nいくつも出したの。",
+   "img": "commons:Verizon Cell on Wheels (COW).jpg",
+   "label": "電波塔の車を増やした"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "人が1か所に集まらないよう、\n長い道に沿って、場所を分けたわ。",
+   "img": "commons:Lincoln Park South Pond.JPG",
+   "label": "長い道に沿って場所を分けた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "このときは、大きな障害もなく、\n祭りは成功したと伝えられたわ。",
+   "img": "commons:Lincoln Park South Pond.JPG",
+   "label": "2018年は成功",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "1年で、\nちゃんと取り返したのだ。",
+   "img": "commons:Lincoln Park South Pond.JPG",
+   "label": "1年で取り返した"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして2026年。ポケモンGOの祭りは、\nあのグラントパークに戻ってきたの。",
+   "img": "commons:Chicago Loop Skyline from Grant Park, Chicago, Illinois (9181734934).jpg",
+   "label": "2026年　グラントパークに戻ってきた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そのあいだに、運営も変わったわ。2025年、\nニアンティックはゲームの事業を売ったの。",
+   "img": "wiki:en:Pokémon Go",
+   "label": "2025年　ゲームの事業を売却"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "買ったのは、スコープリーという\nアメリカのゲーム会社よ。",
+   "img": "wiki:en:Pokémon Go",
+   "label": "スコープリー（アメリカのゲーム会社）"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "9年たって、\n同じ公園なのだ！",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 04 (36116084351).jpg",
+   "label": "2017年と同じ公園"
+  },
+  {
+   "w": "m",
+   "face": "think",
+   "t": "今日の答え。2017年のシカゴの祭りは、\n電波とゲームの両方が持たなかった。",
+   "img": "row:commons:Pokemon Go Fest - 07-22-2017 - Photo 13 (36116075551).jpg|2万人のスマホ>commons:Verizon Cell on Wheels (COW).jpg|携帯の電波塔>wiki:en:Pokémon Go|ニアンティックのサーバー",
+   "label": "今日の答え",
+   "sec": "まとめ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "おわびは、払った額の6倍と、ルギア。\nそれでも、旅費は戻らなかった。",
+   "img": "row:commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg|20ドルの返金;commons:App-augmented-reality-game-gps-163042.jpg|100ドル分のポケコイン;art:249|ルギア",
+   "label": "6倍のおわびとルギア"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "だから、遠くから来た人たちは、\n裁判で旅費を取り返したのよ。",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "旅費は裁判で"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "20ドルの祭りが、\n1億7千万円の和解になったのだ。",
+   "img": "commons:Daley Center Chicago.jpg",
+   "label": "20ドルから、1億7千万円へ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "あなたなら、20ドルの返金と、\nルギアで許せた？",
+   "img": "art:249",
+   "label": "あなたなら許せた？"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "今日の採掘はここまでなのだ。\nチャンネル登録も、よろしくなのだ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 04 (36116084351).jpg",
+   "label": "グラントパーク（2017年）"
+  },
+  {
+   "type": "ed"
+  }
+ ]
+}
