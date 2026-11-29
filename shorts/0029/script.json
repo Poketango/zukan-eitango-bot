@@ -1,0 +1,78 @@
+{
+ "no": 29,
+ "title": "無人発電所のモデルとされる原発は、エリザベス女王が開いた発電所の日本版だった。【ポケモン雑学採掘場】",
+ "hook": [
+  "無人発電所のモデル？",
+  "元になったのは",
+  "女王の発電所"
+ ],
+ "hl": "女王の発電所",
+ "lead": "ポケモン赤緑のむじんはつでんしょのモデルとファンに言われる東海発電所は、イギリスのコールダーホール発電所の改良型の炉をイギリスから買って建てた。コールダーホールは1956年にエリザベス女王が開所式に来た発電所で、2003年に止まり、2007年に冷却塔が爆破で解体された。",
+ "video": "NyYEixnxhBk",
+ "experiment": "冒頭=A今まで",
+ "pokemon": [
+  [
+   "zapdos",
+   "サンダー",
+   "Zapdos"
+  ]
+ ],
+ "lines": [
+  {
+   "w": "m",
+   "t": "ポケモン赤緑の\nむじんはつでんしょには、\nモデルの説があるの",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/018/pp_in_rb.png",
+   "cap": "むじんはつでんしょ（赤緑）"
+  },
+  {
+   "w": "m",
+   "t": "茨城県の東海発電所。\n日本で最初の\n商業用の原発よ",
+   "img": "commons:TOKAI-1 NPP.JPG",
+   "cap": "東海発電所（ファンの説）"
+  },
+  {
+   "w": "z",
+   "t": "日本で最初の原発は、\nどうやって作ったのだ？",
+   "img": "commons:TOKAI-1 NPP.JPG",
+   "cap": "東海発電所",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "炉は、イギリスから\n買ったの。元はイギリスの\nコールダーホールよ",
+   "img": "commons:Calder Hall nuclear power station (11823864155).jpg",
+   "cap": "コールダーホール（イギリス）",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "t": "1956年に、\nエリザベス女王が\n開所式に来た発電所ね",
+   "img": "commons:Calder Hall, Queen opening.jpg",
+   "cap": "開所式のエリザベス女王"
+  },
+  {
+   "w": "z",
+   "t": "女王の発電所の、\n日本版なのだ！",
+   "img": "commons:Calder Hall, Queen opening.jpg",
+   "cap": "1956年",
+   "face": "surprise"
+  },
+  {
+   "w": "m",
+   "t": "そのコールダーホールも、\n2003年に止まって、2007年に\n冷却塔が爆破されたわ",
+   "img": "commons:Calder Hall, tower demolition.jpg",
+   "cap": "冷却塔の解体（2007年）"
+  },
+  {
+   "w": "m",
+   "t": "日本の東海発電所のその後は、\n本編でくわしく掘っているわ",
+   "img": "web:https://i.ytimg.com/vi/NyYEixnxhBk/maxresdefault.jpg^web:https://i.ytimg.com/vi/NyYEixnxhBk/hqdefault.jpg^commons:TOKAI-1 NPP.JPG"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/NyYEixnxhBk/maxresdefault.jpg^web:https://i.ytimg.com/vi/NyYEixnxhBk/hqdefault.jpg^commons:TOKAI-1 NPP.JPG",
+   "face": "happy"
+  }
+ ]
+}
