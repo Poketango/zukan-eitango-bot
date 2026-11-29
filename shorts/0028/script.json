@@ -1,0 +1,78 @@
+{
+ "no": 28,
+ "title": "無人発電所のモデルとされる原発、止まって28年たっても解体が終わらない。【ポケモン雑学採掘場】",
+ "hook": [
+  "無人発電所のモデル？",
+  "片付けは",
+  "2035年度まで"
+ ],
+ "hl": "2035年度まで",
+ "lead": "1998年に止まった東海発電所は、2001年12月から廃止措置に入った。最初は2017年ごろに終わる予定だったが何度も延び、2023年の届け出では2035年度になった。むじんはつでんしょのモデルという説は公式の発表のないファンの説。",
+ "video": "NyYEixnxhBk",
+ "experiment": "冒頭=B驚きから",
+ "pokemon": [
+  [
+   "zapdos",
+   "サンダー",
+   "Zapdos"
+  ]
+ ],
+ "lines": [
+  {
+   "w": "m",
+   "t": "1998年に止まった原発の\n片付けが、2035年度まで\n続くことになったの",
+   "img": "commons:TOKAI-1 NPP.JPG",
+   "cap": "東海発電所（茨城県東海村）"
+  },
+  {
+   "w": "z",
+   "t": "止まってから、\n40年近くなのだ！？",
+   "img": "commons:TOKAI-1 NPP.JPG",
+   "cap": "東海発電所",
+   "face": "shock"
+  },
+  {
+   "w": "m",
+   "t": "ポケモン赤緑の、むじんはつ\nでんしょのモデルと、\nファンに言われる発電所よ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/018/pp_out_rb.png",
+   "cap": "むじんはつでんしょ（赤緑）"
+  },
+  {
+   "w": "m",
+   "t": "片付けが始まったのは、\n2001年12月。最初は\n2017年ごろに終わる予定だった",
+   "img": "commons:Tokai NPP and Tokai II NPP 1986.jpg",
+   "cap": "最初の予定は2017年ごろ"
+  },
+  {
+   "w": "m",
+   "t": "それが何度も延びて、\n2023年の届け出で\n2035年度になったの",
+   "img": "commons:TOKAI-1 and 2 NPP.jpg",
+   "cap": "今の予定は2035年度",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "どうして、そんなに\nかかるのだ？",
+   "img": "commons:MAGNOX.jpg",
+   "cap": "なぜ長い？",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "炉の中の黒鉛などの\nごみを、どこにどう埋めるかが\n決まらないのよ",
+   "img": "commons:MAGNOX.jpg",
+   "cap": "ごみの行き先"
+  },
+  {
+   "w": "m",
+   "t": "ゲームの発電所の話から、\n本編でくわしく掘っているわ",
+   "img": "web:https://i.ytimg.com/vi/NyYEixnxhBk/maxresdefault.jpg^web:https://i.ytimg.com/vi/NyYEixnxhBk/hqdefault.jpg^commons:TOKAI-1 NPP.JPG"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/NyYEixnxhBk/maxresdefault.jpg^web:https://i.ytimg.com/vi/NyYEixnxhBk/hqdefault.jpg^commons:TOKAI-1 NPP.JPG",
+   "face": "happy"
+  }
+ ]
+}
