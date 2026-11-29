@@ -4,23 +4,28 @@
  "neta": "シカゴの1周年イベントは30分で完売したのにつながらなかった",
  "thumb": {
   "layout": "v2",
-  "pre": "ポケモンGOの祭りで客席が叫んだ",
+  "pre": "遊べなかった祭りの",
   "big": [
-   "ゲームを",
-   "直せ！"
+   "おわびは",
+   "ルギア？"
   ],
   "hl": 1,
-  "hl_color": "red",
+  "hl_color": "yellow",
   "fonts": [
-   "reggae",
-   "reggae"
+   "mincho",
+   "mincho"
   ],
   "pre_font": "maru",
-  "pre_size": 60,
-  "back": "commons:Pokemon go fest.jpg",
+  "pre_size": 66,
+  "back": "commons:Pokemon Go Fest - 07-22-2017 - Photo 04 (36116084351).jpg",
   "chara": null,
-  "big_w": 1180,
-  "big_size": 250
+  "big_w": 640,
+  "sticker": {
+   "img": "art:249",
+   "h": 470,
+   "x": 700,
+   "y": 160
+  }
  },
  "lines": [
   {
