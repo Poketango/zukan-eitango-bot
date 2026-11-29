@@ -103,7 +103,7 @@
    "face": "normal",
    "t": "最初は1996年の赤と緑。\nむじんはつでんしょ、という場所よ。",
    "img": "wiki:en:Pokémon Red and Blue",
-   "label": "ポケモン赤・緑（1996年）",
+   "label": "海外版は赤と青（日本は赤と緑）",
    "say": "最初は1996年の赤と緑。無人発電所、という場所よ。"
   },
   {
@@ -117,8 +117,8 @@
    "w": "z",
    "face": "surprise",
    "t": "それが、さっきの原発なのだ？",
-   "img": "commons:TOKAI-1 NPP.JPG",
-   "label": "東海発電所"
+   "img": "commons:TOKAI-1 and 2 NPP.jpg",
+   "label": "東海発電所（茨城県東海村）"
   },
   {
    "w": "m",
@@ -282,8 +282,8 @@
    "w": "z",
    "face": "think",
    "t": "捨てられたのに、\n機械は動いているのだ。",
-   "img": "pp_in_frlg.png",
-   "label": "捨てられた発電所"
+   "img": "pp_anime.png",
+   "label": "誰もいない発電所（アニメ）"
   },
   {
    "w": "m",
@@ -315,7 +315,7 @@
    "x": {
     "head": "カントー地方の\n無人発電所は\n茨城県の東海村の場所",
     "img": [
-     "row:pp_townmap.png|カントー地方（タウンマップ）;commons:Japan Kanto Region large.png|関東地方"
+     "row:pp_townmap.png|カントー地方（タウンマップ）;commons:Japan Kanto Region large.png@crop=0.5,0.46,0.76,0.68|関東地方"
     ],
     "bubble": "地図が似ているのだ",
     "who": "z",
@@ -326,35 +326,35 @@
    "w": "m",
    "face": "normal",
    "t": "カントー地方の地図と、関東地方の地図を、\n並べてみるわね。",
-   "img": "row:pp_townmap.png|カントー地方（タウンマップ）;commons:Japan Kanto Region large.png|関東地方",
+   "img": "row:pp_townmap.png|カントー地方（タウンマップ）;commons:Japan Kanto Region large.png@crop=0.5,0.46,0.76,0.68|関東地方",
    "label": "カントーと関東"
   },
   {
    "w": "z",
    "face": "surprise",
    "t": "海岸の形が、\nかなり似ているのだ！",
-   "img": "row:pp_townmap.png|カントー地方（タウンマップ）;commons:Japan Kanto Region large.png|関東地方",
-   "label": "カントーと関東"
+   "img": "commons:Japan Kanto Region large.png@crop=0.5,0.46,0.76,0.68",
+   "label": "関東地方"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "カントーが関東を元にしていることは、\n広く知られているわ。",
-   "img": "row:pp_townmap.png|カントー地方（タウンマップ）;commons:Japan Kanto Region large.png|関東地方",
-   "label": "カントー＝関東"
+   "img": "townmap_rb.png",
+   "label": "カントー地方（赤緑）"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "ファンの対応表では、町や道路が\n本物の場所に当てはめられているの。",
-   "img": "townmap_rb.png",
-   "label": "ファンの対応表"
+   "img": "townmap_gs.png",
+   "label": "カントー地方（金銀）"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "イワヤマトンネルは筑波山、\nシオンタウンは牛久市、というようにね。",
-   "img": "commons:Japan Kanto Region large.png",
+   "img": "commons:Japan Kanto Region large.png@crop=0.5,0.46,0.76,0.68",
    "label": "ファンの説",
    "say": "イワヤマトンネルは、つくばさん、シオンタウンは、うしくし、というようにね。"
   },
@@ -385,8 +385,8 @@
    "w": "m",
    "face": "normal",
    "t": "茨城県の北のほうで、\n太平洋に面した村よ。",
-   "img": "commons:Tokai in Ibaraki.PNG",
-   "label": "太平洋に面した村"
+   "img": "commons:Tokai village hall.JPG",
+   "label": "東海村役場"
   },
   {
    "w": "m",
@@ -399,8 +399,8 @@
    "w": "z",
    "face": "think",
    "t": "でも、ゲームの中では\n原発なんて言っていたのだ？",
-   "img": "pp_in_rb.png",
-   "label": "発電所の中（赤緑）"
+   "img": "pp_out_rb.png",
+   "label": "むじんはつでんしょ（赤緑）"
   },
   {
    "w": "m",
@@ -420,7 +420,7 @@
    "w": "m",
    "face": "normal",
    "t": "だから、これはあくまでファンの説よ。\n根拠は、地図の上の場所なの。",
-   "img": "row:pp_townmap.png|カントー地方（タウンマップ）;commons:Japan Kanto Region large.png|関東地方",
+   "img": "row:pp_townmap.png|カントー地方（タウンマップ）;commons:Japan Kanto Region large.png@crop=0.5,0.46,0.76,0.68|関東地方",
    "label": "根拠は地図の場所"
   },
   {
@@ -434,7 +434,7 @@
    "w": "m",
    "face": "normal",
    "t": "そうね。じゃあ、その東海発電所が\nどんな発電所だったのかを、掘ってみましょう。",
-   "img": "commons:TOKAI-1 NPP.JPG",
+   "img": "commons:TOKAI-1 and 2 NPP.jpg",
    "label": "東海発電所"
   },
   {
@@ -557,8 +557,8 @@
    "w": "m",
    "face": "normal",
    "t": "炉の型は、マグノックス炉と呼ばれるわ。\n燃料を、マグネシウムの合金で包むの。",
-   "img": "commons:MAGNOX.jpg",
-   "label": "マグノックス炉",
+   "img": "commons:Magnox fuel rod science museum 2019.JPG",
+   "label": "マグノックス炉の燃料（イギリスの科学博物館）",
    "ety": [
     "マグノックス（Magnox）",
     "英語　magnesium（マグネシウム）＋non-oxidising（さびない）"
@@ -591,15 +591,15 @@
    "w": "z",
    "face": "think",
    "t": "そのころは、まだ\nポケモンもなかったのだ。",
-   "img": "commons:Tokai NPP and Tokai II NPP 1986.jpg",
-   "label": "1966年"
+   "img": "commons:Tokai NPP and Tokai II NPP 1974.jpg",
+   "label": "1974年の東海発電所"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "そう。赤と緑が出るのは、\nその30年後の1996年よ。",
-   "img": "wiki:en:Pokémon Red and Blue",
-   "label": "30年後に赤と緑"
+   "img": "townmap_rb.png",
+   "label": "1996年の赤と緑"
   },
   {
    "type": "title",
@@ -628,14 +628,14 @@
    "w": "m",
    "face": "normal",
    "t": "そのとき、東海発電所は、\nまだ動いていたの。",
-   "img": "commons:TOKAI-1 NPP.JPG",
+   "img": "commons:Tokai NPP and Tokai II NPP 1986.jpg@crop=0.15,0.2,0.52,0.8",
    "label": "1996年の東海発電所"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "赤と緑が大ヒットして、1998年の9月には\nピカチュウ版も出たわね。",
-   "img": "wiki:en:Pokémon Red and Blue",
+   "img": "art:25",
    "label": "1998年にはピカチュウ版"
   },
   {
@@ -666,7 +666,7 @@
    "w": "z",
    "face": "think",
    "t": "どうして、\n止めたのだ？",
-   "img": "commons:TOKAI-1 NPP.JPG",
+   "img": "commons:TOKAI-1 and 2 NPP.jpg",
    "label": "止めた理由は？"
   },
   {
@@ -688,15 +688,15 @@
    "w": "m",
    "face": "normal",
    "t": "営業運転は、1966年から1998年までの、\nおよそ32年間よ。",
-   "img": "commons:TOKAI-1 NPP.JPG",
-   "label": "およそ32年間"
+   "img": "commons:Tokai NPP and Tokai II NPP 1974.jpg",
+   "label": "1966年から1998年まで"
   },
   {
    "w": "z",
    "face": "think",
    "t": "ゲームの中では、\nその後どうなったのだ？",
-   "img": "pp_in_gs.png",
-   "label": "金銀のカントー"
+   "img": "townmap_gs.png",
+   "label": "金銀のカントー地方"
   },
   {
    "w": "m",
@@ -725,7 +725,7 @@
    "w": "m",
    "face": "normal",
    "t": "でもロケット団の下っ端が、\n大事な部品を盗んでいくの。",
-   "img": "pp_in_gs.png",
+   "img": "pp_in_hgss.png",
    "label": "盗まれた部品"
   },
   {
@@ -740,7 +740,7 @@
    "w": "m",
    "face": "normal",
    "t": "取り返して所長に渡すと、お礼に\nわざマシンがもらえるのよ。",
-   "img": "pp_in_gs.png",
+   "img": "pp_out_gs.png",
    "label": "お礼のわざマシン"
   },
   {
@@ -813,14 +813,14 @@
    "w": "m",
    "face": "normal",
    "t": "原発を止めたあとの片付けを、\n廃止措置と言うの。",
-   "img": "commons:TOKAI-1 NPP.JPG",
+   "img": "commons:TOKAI-1 and 2 NPP.jpg",
    "label": "廃止措置"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "燃料を運び出して、\n建物や機械を、少しずつ解体していくのよ。",
-   "img": "commons:Tokai NPP and Tokai II NPP 1986.jpg",
+   "img": "commons:Tokai NPP and Tokai II NPP 1986.jpg@crop=0.15,0.2,0.52,0.8",
    "label": "燃料を出して、解体する"
   },
   {
@@ -841,8 +841,8 @@
    "w": "m",
    "face": "normal",
    "t": "2006年8月からは、原子炉の熱を運ぶ\n大きな熱交換器の撤去も始まったわ。",
-   "img": "commons:Tokai NPP and Tokai II NPP 1986.jpg",
-   "label": "熱交換器の撤去（2006年から）"
+   "img": "commons:Calder Hall, heat exchanger transport.jpg",
+   "label": "熱交換器（コールダーホールの建設のころ）"
   },
   {
    "w": "m",
@@ -856,7 +856,7 @@
    "w": "z",
    "face": "think",
    "t": "どのくらいで、\n終わるのだ？",
-   "img": "commons:TOKAI-1 NPP.JPG",
+   "img": "commons:Tokai NPP and Tokai II NPP 1986.jpg@crop=0.15,0.2,0.52,0.8",
    "label": "いつ終わる？"
   },
   {
@@ -880,21 +880,21 @@
    "w": "z",
    "face": "shock",
    "t": "2001年から2035年なのだ！？\n30年以上かかるのだ。",
-   "img": "commons:TOKAI-1 and 2 NPP.jpg",
+   "img": "commons:Tokai NPP and Tokai II NPP 1986.jpg",
    "label": "30年以上"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "運転していたのが約32年。\n片付けも、同じくらいかかる計算ね。",
-   "img": "commons:TOKAI-1 and 2 NPP.jpg",
+   "img": "commons:Tokai NPP and Tokai II NPP 1986.jpg@crop=0.15,0.2,0.52,0.8",
    "label": "運転32年、片付け30年以上"
   },
   {
    "w": "z",
    "face": "think",
    "t": "どうして、\nそんなに時間がかかるのだ？",
-   "img": "commons:MAGNOX.jpg",
+   "img": "commons:Calder Hall, fuel loading.jpg",
    "label": "なぜ長い？"
   },
   {
@@ -908,8 +908,8 @@
    "w": "z",
    "face": "think",
    "t": "黒鉛は、炭のなかまなのだ。\nそれが、危ないごみになるのだ？",
-   "img": "commons:MAGNOX.jpg",
-   "label": "黒鉛＝炭素のかたまり"
+   "img": "commons:Calder Hall, construction from above.jpg",
+   "label": "炉の建設（コールダーホール）"
   },
   {
    "w": "m",
@@ -922,7 +922,7 @@
    "w": "m",
    "face": "normal",
    "t": "そのごみをどこに埋めるか、\nどんな容器に入れるかが、決まらないのよ。",
-   "img": "commons:MAGNOX.jpg",
+   "img": "commons:TOKAI-1 and 2 NPP.jpg",
    "label": "ごみの行き先"
   },
   {
@@ -936,7 +936,7 @@
    "w": "z",
    "face": "think",
    "t": "原子炉は、\nまだそのまま残っているのだ。",
-   "img": "commons:TOKAI-1 NPP.JPG",
+   "img": "commons:Tokai NPP and Tokai II NPP 1986.jpg@crop=0.15,0.2,0.52,0.8",
    "label": "まだ残る原子炉"
   },
   {
@@ -993,7 +993,7 @@
    "w": "m",
    "face": "normal",
    "t": "2026年8月、地震や津波への備えの工事が、\n2028年度の後半まで延びると発表されたわ。",
-   "img": "commons:Tokai Daini Nuclear Power Plant (02810451).jpg",
+   "img": "commons:Tokai Daini Nuclear Power Plant (02810450).jpg",
    "label": "工事の完了は2028年度の後半へ"
   },
   {

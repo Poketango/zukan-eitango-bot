@@ -32,7 +32,7 @@ JRR_AIR = "commons:HD.15.031 (11824391473).jpg"          # 日本原子力研究
 STAMP = "commons:Nuclear Reactor Japan Stamp in 1957.JPG"  # 1957年の記念切手
 JAEA = "commons:Tokai-mura Japan Atomic Energy Agency Gate.jpg"
 IBA = "commons:Tokai in Ibaraki.PNG"                     # 茨城県の中の東海村
-KANTO = "commons:Japan Kanto Region large.png"           # 関東地方
+KANTO = "commons:Japan Kanto Region large.png@crop=0.5,0.46,0.76,0.68"   # 関東地方（日本地図から関東を切り出す）
 VHALL = "commons:Tokai village hall.JPG"                 # 東海村役場
 VST = "commons:Tokai station east exit.jpg"              # 東海駅
 CALDER = "commons:Calder Hall nuclear power station (11823864155).jpg"
@@ -245,6 +245,48 @@ S("z", "happy", "本物は、捨てられたのではなく、\n人が片付け�
 S("m", "normal", "あなたは、無人発電所の\nサンダーを、捕まえた？", ZAP_FR, label="あなたは捕まえた？")
 S("z", "happy", "今日の採掘はここまでなのだ。\nチャンネル登録も、よろしくなのだ。", ZAP_RB, label="サンダー（赤緑）")
 L.append({"type": "ed"})
+
+# 2026-11-29 frames を見て、同じ画像の続きすぎを散らした（東海発電所の写真、マグノックス炉の図、赤緑の箱、金銀の発電所の中）
+AIRZ = AIR86 + "@crop=0.15,0.2,0.52,0.8"
+FUELROD = "commons:Magnox fuel rod science museum 2019.JPG"
+HEX = "commons:Calder Hall, heat exchanger transport.jpg"
+CALDER_C = "commons:Calder Hall, construction from above.jpg"
+DAINI2 = "commons:Tokai Daini Nuclear Power Plant (02810450).jpg"
+OVR = {
+ 10: (None, "海外版は赤と青（日本は赤と緑）"),
+ 12: (T12, "東海発電所（茨城県東海村）"),
+ 34: (ANI, "誰もいない発電所（アニメ）"),
+ 40: (KANTO, "関東地方"),
+ 41: (TMAP, "カントー地方（赤緑）"),
+ 42: (TMAP_GS, "カントー地方（金銀）"),
+ 47: (VHALL, "東海村役場"),
+ 49: (OUT_RB, "むじんはつでんしょ（赤緑）"),
+ 54: (T12, "東海発電所"),
+ 70: (FUELROD, "マグノックス炉の燃料（イギリスの科学博物館）"),
+ 74: (AIR74, "1974年の東海発電所"),
+ 75: (TMAP, "1996年の赤と緑"),
+ 79: ("art:25", "1998年にはピカチュウ版"),
+ 78: (AIRZ, "1996年の東海発電所"),
+ 83: (T12, "止めた理由は？"),
+ 86: (AIR74, "1966年から1998年まで"),
+ 87: (TMAP_GS, "金銀のカントー地方"),
+ 91: (IN_HG, "盗まれた部品"),
+ 93: (OUT_GS, "お礼のわざマシン"),
+ 102: (T12, "廃止措置"),
+ 103: (AIRZ, "燃料を出して、解体する"),
+ 106: (HEX, "熱交換器（コールダーホールの建設のころ）"),
+ 108: (AIRZ, "いつ終わる？"),
+ 111: (AIR86, "30年以上"),
+ 112: (AIRZ, "運転32年、片付け30年以上"),
+ 113: (CALDER_FUEL, "なぜ長い？"),
+ 115: (CALDER_C, "炉の建設（コールダーホール）"),
+ 117: (T12, "ごみの行き先"),
+ 119: (AIRZ, "まだ残る原子炉"),
+ 127: (DAINI2, "工事の完了は2028年度の後半へ"),
+}
+for i, (img, lab) in OVR.items():
+    if img: L[i]["img"] = img
+    if lab: L[i]["label"] = lab
 
 script = {
     "no": 18,
