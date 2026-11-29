@@ -1,0 +1,84 @@
+{
+ "no": 27,
+ "title": "無人発電所のモデルとされる原発は、ポケモン赤緑の2年後に止まった。【ポケモン雑学採掘場】",
+ "hook": [
+  "無人発電所のモデル？",
+  "日本初の原発",
+  "2年後に停止"
+ ],
+ "hl": "2年後に停止",
+ "lead": "ポケモン赤緑のむじんはつでんしょは、ファンの対応表で茨城県東海村の東海発電所の場所にあたるとされる。日本初の商業用原発の東海発電所は、赤緑の約2年後の1998年3月31日に営業運転を終えた。公式の発表はなく、ファンの説。",
+ "video": "NyYEixnxhBk",
+ "experiment": "冒頭=A今まで",
+ "pokemon": [
+  [
+   "zapdos",
+   "サンダー",
+   "Zapdos"
+  ]
+ ],
+ "lines": [
+  {
+   "w": "m",
+   "t": "ポケモン赤緑の、\nむじんはつでんしょ。\nサンダーがいる場所よ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/018/pp_out_rb.png",
+   "cap": "むじんはつでんしょ（赤緑）"
+  },
+  {
+   "w": "z",
+   "t": "誰もいない、\nあの発電所なのだ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/018/pp_out_rb.png",
+   "cap": "むじんはつでんしょ（赤緑）"
+  },
+  {
+   "w": "m",
+   "t": "ファンの説では、モデルは\n茨城県東海村の\n東海発電所なの",
+   "img": "commons:TOKAI-1 NPP.JPG",
+   "cap": "東海発電所（ファンの説）"
+  },
+  {
+   "w": "m",
+   "t": "1966年に動き出した、\n日本で最初の\n商業用の原発よ",
+   "img": "commons:Tokai NPP and Tokai II NPP 1986.jpg",
+   "cap": "日本初の商業用原発"
+  },
+  {
+   "w": "z",
+   "t": "その発電所は、\n今どうなったのだ？",
+   "img": "commons:TOKAI-1 NPP.JPG",
+   "cap": "東海発電所",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "赤緑の約2年後、\n1998年3月31日に\n運転を終えたの",
+   "img": "commons:TOKAI-1 NPP.JPG",
+   "cap": "1998年3月31日　運転終了",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "t": "理由は、お金がかかりすぎた\nこと。ゲームとは\n関係ない偶然よ",
+   "img": "commons:Tokai NPP and Tokai II NPP 1986.jpg",
+   "cap": "採算が合わなくなった"
+  },
+  {
+   "w": "z",
+   "t": "ゲームのあとで、\n本物も止まったのだ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/018/zapdos_rb.png",
+   "cap": "サンダー（赤緑）",
+   "face": "surprise"
+  },
+  {
+   "w": "m",
+   "t": "止まったあとの話は、\n本編でくわしく掘っているわ",
+   "img": "web:https://i.ytimg.com/vi/NyYEixnxhBk/maxresdefault.jpg^web:https://i.ytimg.com/vi/NyYEixnxhBk/hqdefault.jpg^commons:TOKAI-1 NPP.JPG"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/NyYEixnxhBk/maxresdefault.jpg^web:https://i.ytimg.com/vi/NyYEixnxhBk/hqdefault.jpg^commons:TOKAI-1 NPP.JPG",
+   "face": "happy"
+  }
+ ]
+}
