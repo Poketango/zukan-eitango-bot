@@ -3,25 +3,7 @@
  "title": "ニューヨーク州は、仮釈放中の性犯罪者3000人からポケモンGOを取り上げた。",
  "neta": "ニューヨーク州では仮釈放中の性犯罪者はポケモンGO禁止",
  "thumb": {
-  "layout": "v2",
-  "pre": "ニューヨーク州の命令",
-  "big": [
-   "性犯罪者に",
-   "ポケGO禁止"
-  ],
-  "hl": 1,
-  "hl_color": "red",
-  "fonts": [
-   "mincho",
-   "mincho"
-  ],
-  "pre_font": "maru",
-  "pre_size": 66,
-  "back": "commons:New York State Capitol building, full.jpg",
-  "photo": "doc_report.png@crop=0,0,1,0.62",
-  "photo_label": "州上院の報告書",
-  "chara": null,
-  "big_w": 640
+  "file": "thumbnail.jpg"
  },
  "lines": [
   {

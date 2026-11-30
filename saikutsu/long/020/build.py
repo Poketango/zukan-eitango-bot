@@ -281,9 +281,7 @@ script = {
     "no": 20,
     "title": "ニューヨーク州は、仮釈放中の性犯罪者3000人からポケモンGOを取り上げた。",
     "neta": "ニューヨーク州では仮釈放中の性犯罪者はポケモンGO禁止",
-    "thumb": {"layout": "v2", "pre": "ニューヨーク州の命令", "big": ["性犯罪者に", "ポケGO禁止"], "hl": 1, "hl_color": "red",
-              "fonts": ["mincho", "mincho"], "pre_font": "maru", "pre_size": 66, "back": CAPITOL,
-              "photo": REPORT + "@crop=0,0,1,0.62", "photo_label": "州上院の報告書", "chara": None, "big_w": 640},
+    "thumb": {"file": "thumbnail.jpg"},   # 2026-12-01 MediBangで作った案A（テストと比較の3案は thumbs/A.jpg・B.jpg・C.jpg）
     "lines": L,
 }
 here = os.path.dirname(os.path.abspath(__file__))
