@@ -116,7 +116,7 @@
    "w": "m",
    "face": "normal",
    "t": "仮釈放中の性犯罪者は、\nポケモンGOをしてはいけない。",
-   "img": "commons:New York State Department of Corrections and Community Supervision seal.png",
+   "img": "doc_letter_parole.png",
    "label": "仮釈放中はポケモンGO禁止",
    "ans": true
   },
@@ -124,7 +124,7 @@
    "w": "z",
    "face": "surprise",
    "t": "ゲームが、名指しで\n禁止されたのだ！？",
-   "img": "commons:New York State Department of Corrections and Community Supervision seal.png",
+   "img": "doc_letter_parole.png",
    "label": "名指しの禁止"
   },
   {
@@ -552,7 +552,7 @@
    "w": "m",
    "face": "normal",
    "t": "命じた先は、州の刑務所と仮釈放を\n受け持つ役所、DOCCS。",
-   "img": "commons:New York State Department of Corrections and Community Supervision seal.png",
+   "img": "commons:Albany, New York skyline (34694098623).jpg",
    "label": "DOCCS（州の矯正の役所）",
    "say": "命じた先は、州の刑務所と仮釈放を受け持つ役所、ドックス。"
   },
@@ -560,14 +560,14 @@
    "w": "z",
    "face": "think",
    "t": "仮釈放って、\n刑務所から出ているのだ？",
-   "img": "commons:New York State Department of Corrections and Community Supervision seal.png",
+   "img": "commons:Albany, New York skyline (34694098623).jpg",
    "label": "仮釈放とは？"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "刑期の途中で、刑務所の外に出て、\n監督を受けながら暮らすことよ。",
-   "img": "commons:New York State Department of Corrections and Community Supervision seal.png",
+   "img": "commons:Ankle monitor for electronic tagging.jpg",
    "label": "刑期の途中で、外で暮らす"
   },
   {
@@ -616,7 +616,7 @@
    "w": "m",
    "face": "normal",
    "t": "対象になったのは、仮釈放中の性犯罪者、\nおよそ3000人。",
-   "img": "commons:New York State Department of Corrections and Community Supervision seal.png",
+   "img": "commons:Albany, New York skyline (34694098623).jpg",
    "label": "対象はおよそ3000人",
    "big": "およそ3000人",
    "bf": "mincho",
@@ -960,7 +960,7 @@
    "w": "m",
    "face": "normal",
    "t": "交通違反の切符が、裁判で取り消されて、\nうれしかった、という投稿よ。",
-   "img": "doc_packingham.png",
+   "img": "wiki:en:Facebook^commons:Pokemon Go (28446147981).jpg",
    "label": "交通裁判所でうれしかった投稿",
    "ans": true
   },
@@ -1021,28 +1021,28 @@
    "w": "m",
    "face": "normal",
    "t": "そこが、いちばん深いところ。\n答えは、そうとは限らないの。",
-   "img": "row:commons:New York State Department of Corrections and Community Supervision seal.png|仮釈放中（監督の途中）;commons:North Carolina State Capitol, Raleigh.jpg|刑期を終えた人",
+   "img": "row:commons:Ankle monitor for electronic tagging.jpg|仮釈放中（監督の途中）;commons:North Carolina State Capitol, Raleigh.jpg|刑期を終えた人",
    "label": "そうとは限らない"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "パッキンガムは、\n刑期を終えた人だった。",
-   "img": "row:commons:New York State Department of Corrections and Community Supervision seal.png|仮釈放中（監督の途中）;commons:North Carolina State Capitol, Raleigh.jpg|刑期を終えた人",
+   "img": "row:commons:Ankle monitor for electronic tagging.jpg|仮釈放中（監督の途中）;commons:North Carolina State Capitol, Raleigh.jpg|刑期を終えた人",
    "label": "刑期を終えた人"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "ニューヨークの禁止の対象は、\nまだ刑期の途中の、仮釈放中の人。",
-   "img": "row:commons:New York State Department of Corrections and Community Supervision seal.png|仮釈放中（監督の途中）;commons:North Carolina State Capitol, Raleigh.jpg|刑期を終えた人",
+   "img": "row:commons:Ankle monitor for electronic tagging.jpg|仮釈放中（監督の途中）;commons:North Carolina State Capitol, Raleigh.jpg|刑期を終えた人",
    "label": "仮釈放中の人"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "判決のあと、アメリカの裁判所は、\n監督中の人への制限は別だ、と判断してきたの。",
-   "img": "row:commons:New York State Department of Corrections and Community Supervision seal.png|仮釈放中（監督の途中）;commons:North Carolina State Capitol, Raleigh.jpg|刑期を終えた人",
+   "img": "row:commons:Ankle monitor for electronic tagging.jpg|仮釈放中（監督の途中）;commons:North Carolina State Capitol, Raleigh.jpg|刑期を終えた人",
    "label": "監督中の人への制限は別",
    "ans": true
   },
@@ -1050,7 +1050,7 @@
    "w": "m",
    "face": "normal",
    "t": "刑期の途中の人は、自由が\n少なくてもよい、という考えよ。",
-   "img": "commons:Ankle monitor for electronic tagging.jpg",
+   "img": "commons:US Supreme Court.JPG",
    "label": "刑期の途中は、自由が少ない"
   },
   {
@@ -1202,7 +1202,7 @@
    "w": "m",
    "face": "normal",
    "t": "あなたは、どこまでの制限なら、\n納得できる？",
-   "img": "row:commons:New York State Department of Corrections and Community Supervision seal.png|仮釈放中（監督の途中）;commons:North Carolina State Capitol, Raleigh.jpg|刑期を終えた人",
+   "img": "row:commons:Ankle monitor for electronic tagging.jpg|仮釈放中（監督の途中）;commons:North Carolina State Capitol, Raleigh.jpg|刑期を終えた人",
    "label": "どこまでなら納得できる？"
   },
   {
