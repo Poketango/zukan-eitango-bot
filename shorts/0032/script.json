@@ -1,0 +1,77 @@
+{
+ "no": 32,
+ "title": "ポケモンGOの人混みのあと、郡は「ARゲームは許可制」にして、裁判で負けた。【ポケモン雑学採掘場】",
+ "hook": [
+  "ポケモンGOのあと",
+  "ゲームに",
+  "許可が必要"
+ ],
+ "hl": "許可が必要",
+ "lead": "2016年夏、ウィスコンシン州ミルウォーキーのレイクパークにポケモンGOのプレイヤーが大勢集まり、ゴミや踏み荒らしの苦情が出た。郡は2017年2月、郡の公園で遊ぶARゲームを作る会社に許可を求める決まりを作った。ARのポーカーのゲームを作るキャンディラボ社が訴え、2017年7月20日、連邦地裁はゲームは憲法で守られる表現だとして決まりを差し止めた。郡の委員会は弁護士費用8万3000ドルを払う和解を認めた。",
+ "video": "vcPMzbuzM8c",
+ "experiment": "冒頭=B驚きから",
+ "lines": [
+  {
+   "w": "m",
+   "t": "ポケモンGOの人混みのあと、\nゲームを作るのに\n郡の許可が要る町ができたの",
+   "img": "commons:Lake Park, Milwaukee (October 2023) 13.jpg",
+   "cap": "レイクパーク（ミルウォーキー）"
+  },
+  {
+   "w": "z",
+   "t": "ゲームを作るのに、\n許可なのだ！？",
+   "img": "commons:Lake Park, Milwaukee (October 2023) 13.jpg",
+   "cap": "ゲームに許可？",
+   "face": "surprise"
+  },
+  {
+   "w": "m",
+   "t": "2016年の夏、この公園に\nプレイヤーが大勢\n集まったわ",
+   "img": "commons:Lion Bridge in Lake Park, Milwaukee.jpg",
+   "cap": "アメリカのミルウォーキー"
+  },
+  {
+   "w": "m",
+   "t": "ゴミや踏み荒らしの\n苦情が出て、郡が\n決まりを作ったの",
+   "img": "commons:Lake Park, Milwaukee (October 2023) 06.jpg",
+   "cap": "2017年2月"
+  },
+  {
+   "w": "m",
+   "t": "公園で遊ぶARゲームは、\n作る会社が\n郡の許可を取ること",
+   "img": "commons:Lake Park, Milwaukee (October 2023) 13.jpg",
+   "cap": "ARゲームは許可制"
+  },
+  {
+   "w": "z",
+   "t": "そんなの、\nだれか怒るのだ",
+   "img": "commons:Lake Park, Milwaukee (October 2023) 13.jpg",
+   "cap": "反発は？",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "ARのポーカーの\nゲームの会社が訴えて、\n郡は負けたわ",
+   "img": "commons:Federal Building and US Courthouse Milwaukee.jpg",
+   "cap": "2017年7月20日　連邦地裁",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "t": "ゲームは、憲法で\n守られる表現だ、\nと判断されたの",
+   "img": "commons:Federal Building and US Courthouse Milwaukee.jpg",
+   "cap": "ゲームは表現"
+  },
+  {
+   "w": "m",
+   "t": "同じころ、ポケモンGOを\n州に禁じられた人たちの話は\n本編よ",
+   "img": "web:https://i.ytimg.com/vi/vcPMzbuzM8c/maxresdefault.jpg^web:https://i.ytimg.com/vi/vcPMzbuzM8c/hqdefault.jpg^web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_report.png"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/vcPMzbuzM8c/maxresdefault.jpg^web:https://i.ytimg.com/vi/vcPMzbuzM8c/hqdefault.jpg^web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_report.png",
+   "face": "happy"
+  }
+ ]
+}
