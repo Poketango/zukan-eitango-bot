@@ -278,10 +278,7 @@ script = {
     "no": 19,
     "title": "ポケモンGOの祭りで2万人が遊べず、運営は1億7千万円を払った。",
     "neta": "シカゴの1周年イベントは30分で完売したのにつながらなかった",
-    "thumb": {"layout": "v2", "pre": "ポケモンGOの祭りで", "big": ["2万人が", "遊べない"], "hl": 1, "hl_color": "red",
-              "fonts": ["mincho", "mincho"], "pre_font": "maru", "pre_size": 66,
-              "back": PANO, "photo": STAGE, "photo_label": "「ゲームを直せ！」",
-              "chara": None, "big_w": 640},
+    "thumb": {"file": "thumbnail.jpg"},   # 2026-11-30 MediBangで作った案A（テストと比較の3案は thumbs/A.jpg・B.jpg・C.jpg）
     "lines": L,
 }
 here = os.path.dirname(os.path.abspath(__file__))

@@ -3,25 +3,7 @@
  "title": "ポケモンGOの祭りで2万人が遊べず、運営は1億7千万円を払った。",
  "neta": "シカゴの1周年イベントは30分で完売したのにつながらなかった",
  "thumb": {
-  "layout": "v2",
-  "pre": "ポケモンGOの祭りで",
-  "big": [
-   "2万人が",
-   "遊べない"
-  ],
-  "hl": 1,
-  "hl_color": "red",
-  "fonts": [
-   "mincho",
-   "mincho"
-  ],
-  "pre_font": "maru",
-  "pre_size": 66,
-  "back": "commons:Pokemon Go Fest - 07-22-2017 - Photo 04 (36116084351).jpg",
-  "photo": "commons:Pokemon Go Fest - 07-22-2017 - Photo 11 (36250710285).jpg",
-  "photo_label": "「ゲームを直せ！」",
-  "chara": null,
-  "big_w": 640
+  "file": "thumbnail.jpg"
  },
  "lines": [
   {
