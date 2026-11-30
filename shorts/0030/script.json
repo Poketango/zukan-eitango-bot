@@ -1,0 +1,72 @@
+{
+ "no": 30,
+ "title": "州の議員が、性犯罪者の家100軒の前でポケモンGOを起動した。57軒の前にポケモンが出た。【ポケモン雑学採掘場】",
+ "hook": [
+  "ポケモンGOの調査",
+  "性犯罪者の家",
+  "100軒"
+ ],
+ "hl": "100軒",
+ "lead": "2016年7月、ニューヨーク州上院のクライン議員とサビーノ議員の事務所が、ニューヨーク市内の性犯罪者（レベル2と3）の住所100軒の前でポケモンGOを起動した。57軒の前でポケモンが出て、59軒の半ブロック以内にポケストップかジムがあった。報告書の3日後、州知事は仮釈放中の性犯罪者にポケモンGOを禁じた。",
+ "video": "vcPMzbuzM8c",
+ "experiment": "冒頭=B驚きから",
+ "lines": [
+  {
+   "w": "m",
+   "t": "性犯罪者の家100軒の前で、\n州の議員の事務所が\nポケモンGOを起動したの",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_report.png",
+   "cap": "州上院の報告書（2016年）"
+  },
+  {
+   "w": "z",
+   "t": "な、なんでそんなことを\nしたのだ！？",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_report.png",
+   "cap": "ニューヨーク州",
+   "face": "shock"
+  },
+  {
+   "w": "m",
+   "t": "子どもが、ゲームで\n性犯罪者の家の近くに\n呼ばれないか、調べたの",
+   "img": "commons:Pokémon Go Players in Central Park (28355534986).jpg",
+   "cap": "2016年の夏"
+  },
+  {
+   "w": "m",
+   "t": "結果は、100軒のうち\n57軒の前で、\nポケモンが出たわ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_pie57.png",
+   "cap": "57軒の前にポケモン",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "t": "59軒では、半ブロック以内に\nポケストップかジムが\nあったの",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_map.png",
+   "cap": "報告書のポケストップの地図"
+  },
+  {
+   "w": "z",
+   "t": "それで、\nどうなったのだ？",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_map.png",
+   "cap": "その後",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "3日後、州の知事は、\n仮釈放中の性犯罪者に\nポケモンGOを禁じたわ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_letter_parole.png",
+   "cap": "知事の手紙（2016年8月1日）",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "t": "どうして法律には\nならなかったのか、\n本編で掘っているわ",
+   "img": "web:https://i.ytimg.com/vi/vcPMzbuzM8c/maxresdefault.jpg^web:https://i.ytimg.com/vi/vcPMzbuzM8c/hqdefault.jpg^web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_report.png"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/vcPMzbuzM8c/maxresdefault.jpg^web:https://i.ytimg.com/vi/vcPMzbuzM8c/hqdefault.jpg^web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_report.png",
+   "face": "happy"
+  }
+ ]
+}
