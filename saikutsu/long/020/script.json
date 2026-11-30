@@ -318,7 +318,8 @@
    "face": "normal",
    "t": "調べたのは、州の上院議員の\nジェフ・クラインの事務所。",
    "img": "commons:Senator Jeff Klein.jpg",
-   "label": "ジェフ・クライン（州上院議員）"
+   "label": "ジェフ・クライン（州上院議員）",
+   "kana": "シラベ'タノワ、シュ'ウノ/ジョオインギ'インノ、ジェ'フ/ク'ラインノ/ジム'ショ"
   },
   {
    "w": "m",
@@ -596,6 +597,7 @@
    "face": "normal",
    "t": "そして、わざわざ書き足したの。\nポケモンGOも含む、と。",
    "img": "doc_letter_parole.png",
+   "kana": "ソシテ'、ワ'ザワザ/カキタシタ'ノ。ポケモンゴ'オモ/フク'ムト",
    "label": "ポケモンGOも含む",
    "mark": [
     0.08,
@@ -716,7 +718,8 @@
    "face": "think",
    "t": "それで、ニアンティックは、\n何て返事したのだ？",
    "img": "commons:John Hanke by Gage Skidmore.jpg",
-   "label": "会社の返事は？"
+   "label": "会社の返事は？",
+   "say": "それで、ニアンティックは、なんて返事したのだ？"
   },
   {
    "w": "m",
@@ -1017,7 +1020,7 @@
   {
    "w": "m",
    "face": "normal",
-   "t": "そこが、いちばん深いところ。\n答えは、そうとは限らない、よ。",
+   "t": "そこが、いちばん深いところ。\n答えは、そうとは限らないの。",
    "img": "row:commons:New York State Department of Corrections and Community Supervision seal.png|仮釈放中（監督の途中）;commons:North Carolina State Capitol, Raleigh.jpg|刑期を終えた人",
    "label": "そうとは限らない"
   },
@@ -1105,7 +1108,8 @@
    "t": "郡の公園で遊ぶARゲームを作る会社は、\n郡の許可を取ること。",
    "img": "commons:Lake Park, Milwaukee (October 2023) 13.jpg",
    "label": "ARゲームは郡の許可が要る",
-   "ans": true
+   "ans": true,
+   "kana": "グ'ンノ/コオエンデ'/アソブ'/エエアアルゲ'エムオ/ツク'ル/カイシャワ、グ'ンノ/キョ'カオ/ト'ル/コト'"
   },
   {
    "w": "z",
