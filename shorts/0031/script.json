@@ -1,0 +1,71 @@
+{
+ "no": 31,
+ "title": "交通違反の切符の投稿で起訴された男が、最高裁で8対0で勝った。ポケモンGOの禁止にもつながる話。【ポケモン雑学採掘場】",
+ "hook": [
+  "SNSに一言書いて",
+  "起訴された男",
+  "最高裁で勝つ"
+ ],
+ "hl": "最高裁で勝つ",
+ "lead": "ノースカロライナ州は、登録された性犯罪者が子どもも使えるSNSを使うことを重罪にし、1000人以上を起訴した。交通違反の切符が取り消されて喜ぶ投稿で起訴されたパッキンガムの裁判で、連邦最高裁は2017年6月19日、8対0でこの法律を憲法違反とした。ただし、仮釈放中など監督中の人への制限は別だと、その後の裁判所は判断している。",
+ "video": "vcPMzbuzM8c",
+ "experiment": "冒頭=A今まで",
+ "lines": [
+  {
+   "w": "m",
+   "t": "アメリカの最高裁に、\nSNSの投稿1つで\n起訴された人の裁判があるの",
+   "img": "commons:US Supreme Court.JPG",
+   "cap": "アメリカの最高裁"
+  },
+  {
+   "w": "z",
+   "t": "どんな投稿を\nしたのだ？",
+   "img": "commons:US Supreme Court.JPG",
+   "cap": "どんな投稿？",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "交通違反の切符が、\n取り消されてうれしい、\nという投稿よ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_packingham.png",
+   "cap": "判決文（2017年）"
+  },
+  {
+   "w": "m",
+   "t": "その州では、性犯罪者が\nSNSを使うだけで\n重い罪だったの",
+   "img": "commons:North Carolina State Capitol, Raleigh.jpg",
+   "cap": "ノースカロライナ州"
+  },
+  {
+   "w": "m",
+   "t": "彼は、刑期を\nもう終えていたわ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_packingham.png",
+   "cap": "刑期を終えた人"
+  },
+  {
+   "w": "m",
+   "t": "結果は8対0。\nこの法律は\n憲法違反になったの",
+   "img": "commons:Supreme Court of the United States - Roberts Court 2017.jpg",
+   "cap": "2017年6月19日",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "じゃあ、ポケモンGOの\n禁止も、だめなのだ？",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_packingham.png",
+   "cap": "ポケモンGOの禁止は？",
+   "face": "surprise"
+  },
+  {
+   "w": "m",
+   "t": "仮釈放中の人は別、\nというのが今の考え。\nくわしくは本編よ",
+   "img": "web:https://i.ytimg.com/vi/vcPMzbuzM8c/maxresdefault.jpg^web:https://i.ytimg.com/vi/vcPMzbuzM8c/hqdefault.jpg^web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_packingham.png"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/vcPMzbuzM8c/maxresdefault.jpg^web:https://i.ytimg.com/vi/vcPMzbuzM8c/hqdefault.jpg^web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/020/doc_packingham.png",
+   "face": "happy"
+  }
+ ]
+}
