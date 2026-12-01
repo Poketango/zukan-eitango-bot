@@ -1,0 +1,76 @@
+{
+ "no": 34,
+ "title": "破産した夕張市の病院は、ベッドが171から19になった。クロガネのモデルとされる町の話。【ポケモン雑学採掘場】",
+ "hook": [
+  "破産した町の病院",
+  "ベッド171→19"
+ ],
+ "hl": "ベッド171→19",
+ "lead": "ダイパのクロガネシティのモデルとファンに言われる北海道の夕張市は、2007年3月に財政再建団体になった。図書館は閉じ、小中学校はそれぞれ1つにまとまり、市立病院は171床から19床の診療所になった。税金やごみの料金は上がり、最高の負担、最低のサービスと言われた。",
+ "video": "xZAXVRWr59U",
+ "experiment": "冒頭=B驚きから",
+ "lines": [
+  {
+   "w": "m",
+   "t": "破産した町の病院は、\nベッドが171から\n19になったの",
+   "img": "commons:Yubari Medical Center.jpg",
+   "cap": "夕張医療センター"
+  },
+  {
+   "w": "z",
+   "t": "10分の1くらいなのだ！？",
+   "img": "commons:Yubari Medical Center.jpg",
+   "cap": "171→19",
+   "face": "shock"
+  },
+  {
+   "w": "m",
+   "t": "北海道の夕張市。\nダイパのクロガネの\nモデルと言われる町よ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/021/ore_city.jpg",
+   "cap": "クロガネシティ"
+  },
+  {
+   "w": "m",
+   "t": "353億円の借金で、\n2007年から国の管理の下で\n返すことになったの",
+   "img": "commons:Yubari City Hall.jpg",
+   "cap": "2007年3月"
+  },
+  {
+   "w": "m",
+   "t": "市の図書館は閉じて、\n小学校も中学校も\n1つずつにまとめたわ",
+   "img": "commons:Yubari city center area Aerial photograph.2015.jpg",
+   "cap": "夕張の町"
+  },
+  {
+   "w": "m",
+   "t": "税金は上がって、\nごみを出すのにも\nお金がかかるようになった",
+   "img": "commons:Hokkaidodo 38 Yubari City1.JPG",
+   "cap": "負担は上がった"
+  },
+  {
+   "w": "m",
+   "t": "最高の負担、\n最低のサービス。\nそう言われたわ",
+   "img": "commons:Yubari City Hall.jpg",
+   "cap": "最高の負担、最低のサービス",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "炭鉱の町に、\nそんなことが\nあったのだ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/021/ore_mine.jpg",
+   "cap": "ゲームの炭鉱",
+   "face": "sad"
+  },
+  {
+   "w": "m",
+   "t": "なぜ破産したかは、\n本編で掘ったわ",
+   "img": "web:https://i.ytimg.com/vi/xZAXVRWr59U/maxresdefault.jpg^web:https://i.ytimg.com/vi/xZAXVRWr59U/hqdefault.jpg^commons:Yubari City Hall.jpg"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/xZAXVRWr59U/maxresdefault.jpg^web:https://i.ytimg.com/vi/xZAXVRWr59U/hqdefault.jpg^commons:Yubari City Hall.jpg",
+   "face": "happy"
+  }
+ ]
+}
