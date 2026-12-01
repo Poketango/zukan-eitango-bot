@@ -17,7 +17,7 @@
   ],
   "pre_font": "maru",
   "pre_size": 56,
-  "back": "commons:Yubari city center area Aerial photograph.2015.jpg",
+  "back": "ore_concept.jpg",
   "photo": "commons:Yubari City Hall.jpg",
   "photo_label": "北海道の夕張市",
   "chara": null,
@@ -637,7 +637,7 @@
    "w": "m",
    "face": "normal",
    "t": "年度の変わり目に、ある会計の赤字を、\n別の会計から借りたお金で、いったん埋めるの。",
-   "img": "commons:栄橋と夕張市役所 - panoramio.jpg",
+   "img": "row:commons:Yubari Hotel Shuparo 20140918.jpg|赤字の会計>commons:Yubari City Hall.jpg|別の会計から借りて埋める",
    "label": "別の会計から借りて埋める"
   },
   {
@@ -685,8 +685,8 @@
    "w": "m",
    "face": "normal",
    "t": "市の力だけでは、とても返せない額よ。\nだから、国が関わることになったの。",
-   "img": "commons:栄橋と夕張市役所 - panoramio.jpg",
-   "label": "国が関わることに"
+   "img": "wiki:en:Ministry of Internal Affairs and Communications^commons:Yubari City Hall.jpg",
+   "label": "国が関わることに（総務省）"
   },
   {
    "w": "m",
@@ -737,7 +737,7 @@
    "w": "z",
    "face": "think",
    "t": "町が破産したら、\n町がなくなるのだ？",
-   "img": "commons:Yubari city center area Aerial photograph.2015.jpg",
+   "img": "commons:Hokkaidodo 38 Yubari City1.JPG",
    "label": "町はなくなる？"
   },
   {
@@ -893,8 +893,8 @@
    "w": "z",
    "face": "think",
    "t": "それでも、町に残って、\nがんばる人もいたのだ？",
-   "img": "commons:Yubari city center area Aerial photograph.2015.jpg",
-   "label": "町に残った人は？"
+   "img": "commons:夕張屋台村 - panoramio.jpg",
+   "label": "夕張屋台村"
   },
   {
    "type": "title",
@@ -916,7 +916,7 @@
    "w": "m",
    "face": "normal",
    "t": "東京都から、夕張に手伝いに来た職員がいたの。\n鈴木直道さんという人よ。",
-   "img": "wiki:ja:東京都庁舎",
+   "img": "wiki:en:Tokyo Metropolitan Government Building^commons:Yubari City Hall.jpg",
    "label": "東京都から来た職員"
   },
   {
@@ -1068,7 +1068,7 @@
    "w": "m",
    "face": "think",
    "t": "今日の答え。夕張は、石炭が終わったあと、\n観光に賭けて、隠した借金で破産したの。",
-   "img": "commons:Yubari city center area Aerial photograph.2015.jpg",
+   "img": "row:commons:Yubari-coalmine-museum.JPG|観光に賭けた>commons:Yubari City Hall.jpg|隠した借金で破産",
    "label": "今日の答え",
    "sec": "まとめ"
   },
