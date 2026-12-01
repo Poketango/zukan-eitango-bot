@@ -3,29 +3,7 @@
  "title": "クロガネ炭鉱のモデルとされる町は、ダイパ発売の3か月前に破産を表明した。",
  "neta": "クロガネ炭鉱のモデルは夕張",
  "thumb": {
-  "layout": "v2",
-  "pre": "クロガネシティのモデルの町",
-  "big": [
-   "353億円で",
-   "破産"
-  ],
-  "hl": 1,
-  "hl_color": "red",
-  "fonts": [
-   "mincho",
-   "mincho"
-  ],
-  "pre_font": "maru",
-  "pre_size": 56,
-  "back": "ore_concept.jpg",
-  "photo": "commons:Yubari City Hall.jpg",
-  "photo_label": "北海道の夕張市",
-  "chara": null,
-  "big_w": 620,
-  "big_size": [
-   150,
-   230
-  ]
+  "file": "thumbnail.jpg"
  },
  "lines": [
   {

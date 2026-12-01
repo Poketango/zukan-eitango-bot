@@ -303,10 +303,7 @@ script = {
     "no": 21,
     "title": "クロガネ炭鉱のモデルとされる町は、ダイパ発売の3か月前に破産を表明した。",
     "neta": "クロガネ炭鉱のモデルは夕張",
-    "thumb": {"layout": "v2", "pre": "クロガネシティのモデルの町", "big": ["353億円で", "破産"], "hl": 1, "hl_color": "red",
-              "fonts": ["mincho", "mincho"], "pre_font": "maru", "pre_size": 56,
-              "back": CONCEPT, "photo": CITYHALL, "photo_label": "北海道の夕張市", "chara": None, "big_w": 620,
-              "big_size": [150, 230]},
+    "thumb": {"file": "thumbnail.jpg"},   # 2026-12-02 MediBangで作った案A（テストと比較の3案は thumbs/A.jpg・B.jpg・C.jpg）
     "lines": L,
 }
 here = os.path.dirname(os.path.abspath(__file__))
