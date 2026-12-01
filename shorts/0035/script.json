@@ -1,0 +1,76 @@
+{
+ "no": 35,
+ "title": "クロガネジムのヒョウタと父トウガンは、ひょうたんと冬瓜。モデルとされる夕張はメロンの町。【ポケモン雑学採掘場】",
+ "hook": [
+  "ヒョウタとトウガン",
+  "名前の由来は"
+ ],
+ "hl": "名前の由来は",
+ "lead": "ダイパのクロガネジムのリーダー、ヒョウタの名前はひょうたん、父親でミオジムのリーダー、トウガンは冬瓜から来ている。どちらもウリの仲間。クロガネシティのモデルとファンに言われる北海道の夕張市は、同じウリの仲間の夕張メロンで知られる。メロンを意識したという公式の説明はない。",
+ "video": "xZAXVRWr59U",
+ "experiment": "冒頭=A今まで",
+ "lines": [
+  {
+   "w": "m",
+   "t": "クロガネジムのヒョウタ。\n名前の由来、\nわかるかしら",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/021/roark.png",
+   "cap": "ヒョウタ"
+  },
+  {
+   "w": "z",
+   "t": "強そうな名前なのだ。\nなにか動物なのだ？",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/021/roark.png",
+   "cap": "名前の由来は？",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "動物じゃないわ。\n植物のひょうたんよ",
+   "img": "wiki:ja:ヒョウタン",
+   "cap": "ひょうたん",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "t": "お父さんの\nトウガンは、\n野菜の冬瓜ね",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/021/byron.png",
+   "cap": "トウガン（ミオジム）"
+  },
+  {
+   "w": "z",
+   "t": "親子で、\n植物なのだ！",
+   "img": "row:wiki:ja:ヒョウタン|ひょうたん;wiki:ja:トウガン|冬瓜;commons:Half cut of Yubari melon.JPG|夕張メロン",
+   "face": "surprise"
+  },
+  {
+   "w": "m",
+   "t": "どちらも、\nウリの仲間なの",
+   "img": "row:wiki:ja:ヒョウタン|ひょうたん;wiki:ja:トウガン|冬瓜;commons:Half cut of Yubari melon.JPG|夕張メロン",
+   "cap": "どれもウリの仲間"
+  },
+  {
+   "w": "m",
+   "t": "そしてクロガネのモデルと\nファンに言われる夕張は、\nメロンの町",
+   "img": "row:wiki:ja:ヒョウタン|ひょうたん;wiki:ja:トウガン|冬瓜;commons:Half cut of Yubari melon.JPG|夕張メロン",
+   "cap": "夕張メロン",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "メロンの町に、\nウリの親子なのだ",
+   "img": "row:wiki:ja:ヒョウタン|ひょうたん;wiki:ja:トウガン|冬瓜;commons:Half cut of Yubari melon.JPG|夕張メロン",
+   "face": "happy"
+  },
+  {
+   "w": "m",
+   "t": "偶然かもしれないわ。\n夕張の本当の歴史は、\n本編よ",
+   "img": "web:https://i.ytimg.com/vi/xZAXVRWr59U/maxresdefault.jpg^web:https://i.ytimg.com/vi/xZAXVRWr59U/hqdefault.jpg^commons:Yubari City Hall.jpg"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/xZAXVRWr59U/maxresdefault.jpg^web:https://i.ytimg.com/vi/xZAXVRWr59U/hqdefault.jpg^commons:Yubari City Hall.jpg",
+   "face": "happy"
+  }
+ ]
+}
