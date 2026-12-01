@@ -1,0 +1,71 @@
+{
+ "no": 33,
+ "title": "クロガネシティのモデルとされる町は、ダイパ発売の3か月前に破産を表明した。【ポケモン雑学採掘場】",
+ "hook": [
+  "クロガネのモデルの町",
+  "ダイパの3か月前に",
+  "破産"
+ ],
+ "hl": "破産",
+ "lead": "ダイヤモンド・パールの炭鉱の町クロガネシティは、ファンのあいだで北海道の夕張市がモデルだと言われている（公式の発表はない）。夕張は2006年6月20日、353億円の借金で財政再建団体になると表明した。ダイパの発売は同じ年の9月28日だった。",
+ "video": "xZAXVRWr59U",
+ "experiment": "冒頭=A今まで",
+ "lines": [
+  {
+   "w": "m",
+   "t": "ダイパのクロガネシティ、\nモデルと言われる町が\n北海道にあるの",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/021/ore_city.jpg",
+   "cap": "クロガネシティ（ダイパのリメイク）"
+  },
+  {
+   "w": "z",
+   "t": "炭鉱の町なのだ？",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/021/ore_city.jpg",
+   "cap": "どこの町？",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "石炭で栄えた夕張よ。\n公式の発表はないけど、\nファンの説ね",
+   "img": "commons:Yubari in Hokkaido Prefecture Ja.svg",
+   "cap": "北海道の夕張市"
+  },
+  {
+   "w": "m",
+   "t": "人口は、多いときで\n11万人を超えていたわ",
+   "img": "commons:Yubarieki1918.JPG",
+   "cap": "1918年の夕張駅"
+  },
+  {
+   "w": "m",
+   "t": "でも炭鉱は閉じて、\n観光に賭けた借金が\nふくらんだの",
+   "img": "commons:Yubari-coalmine-museum.JPG",
+   "cap": "石炭博物館"
+  },
+  {
+   "w": "m",
+   "t": "2006年6月、\n353億円の借金で\n破産を表明したわ",
+   "img": "commons:Yubari City Hall.jpg",
+   "cap": "2006年6月20日",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "ダイパが出たのは、\nその年の9月なのだ！",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/021/box_diamond.png",
+   "cap": "2006年9月28日",
+   "face": "surprise"
+  },
+  {
+   "w": "m",
+   "t": "返し終わるのは、\n2027年3月。\nくわしくは本編よ",
+   "img": "web:https://i.ytimg.com/vi/xZAXVRWr59U/maxresdefault.jpg^web:https://i.ytimg.com/vi/xZAXVRWr59U/hqdefault.jpg^commons:Yubari City Hall.jpg"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/xZAXVRWr59U/maxresdefault.jpg^web:https://i.ytimg.com/vi/xZAXVRWr59U/hqdefault.jpg^commons:Yubari City Hall.jpg",
+   "face": "happy"
+  }
+ ]
+}
