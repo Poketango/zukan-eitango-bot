@@ -1,0 +1,1116 @@
+{
+ "no": 21,
+ "title": "クロガネ炭鉱のモデルとされる町は、ダイパ発売の3か月前に破産を表明した。",
+ "neta": "クロガネ炭鉱のモデルは夕張",
+ "thumb": {
+  "layout": "v2",
+  "pre": "クロガネシティのモデルの町",
+  "big": [
+   "353億円で",
+   "破産"
+  ],
+  "hl": 1,
+  "hl_color": "red",
+  "fonts": [
+   "mincho",
+   "mincho"
+  ],
+  "pre_font": "maru",
+  "pre_size": 56,
+  "back": "commons:Yubari city center area Aerial photograph.2015.jpg",
+  "photo": "commons:Yubari City Hall.jpg",
+  "photo_label": "北海道の夕張市",
+  "chara": null,
+  "big_w": 620,
+  "big_size": [
+   150,
+   230
+  ]
+ },
+ "lines": [
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ダイヤモンド・パールの、クロガネシティ。\nゲームの中で、こう紹介されているの。",
+   "img": "ore_city_dp.png",
+   "sec": "ポケモン雑学採掘場",
+   "label": "クロガネシティ（ダイパ）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "エネルギー、みなぎる、たんこうまち。",
+   "img": "ore_city.jpg",
+   "label": "エネルギー みなぎる たんこうまち",
+   "big": "エネルギー みなぎる たんこうまち",
+   "bf": "dot"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "炭鉱の町なのだ。\nボクたちの採掘場と、おんなじなのだ。",
+   "img": "ore_mine.jpg",
+   "label": "クロガネ炭鉱"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その町のモデルと言われる、\n北海道の夕張という町があるの。",
+   "img": "commons:Yubari in Hokkaido Prefecture Ja.svg",
+   "label": "北海道の夕張市"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ダイパが出る、3か月前。\n夕張は、破産すると発表したわ。",
+   "img": "commons:Yubari City Hall.jpg",
+   "label": "ダイパ発売の3か月前",
+   "big": "3か月前に破産を表明",
+   "bf": "mincho",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "町が、破産！？\nそんなこと、あるのだ！？",
+   "img": "commons:Yubari City Hall.jpg",
+   "label": "町が破産？"
+  },
+  {
+   "type": "op",
+   "w": "m",
+   "t": "ポケモンの深い雑学を掘り出す、\nポケモン雑学採掘場。",
+   "say": "ポケモンの深い雑学を掘り出す、ポケモン雑学さいくつじょう。"
+  },
+  {
+   "w": "z",
+   "face": "proud",
+   "t": "ダイパは、ボクがいちばん遊んだころなのだ。\nヒョウタのズガイドスに、苦戦したのだ。",
+   "img": "art:408",
+   "sec": "導入　クロガネのモデル",
+   "label": "ヒョウタのズガイドス"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "最初のジムね。\nそのジムがある町が、クロガネシティ。",
+   "img": "ore_gym.jpg",
+   "label": "クロガネジム"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2021年のリメイク、ブリリアントダイヤモンドと\nシャイニングパールでも、炭鉱の町のままね。",
+   "img": "ore_concept.jpg",
+   "label": "リメイク版のクロガネ（設定画）",
+   "kana": "ニセンニジュウイチ'ネンノ/リメ'イク、ブリリアントダイヤモ'ンドト、シャイニングパ'アルデモ、タンコオノ/マチノ/ママネ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "シンオウ地方は、北海道がもとになっているの。\n開発した増田順一さんも、そう話しているわ。",
+   "img": "sinnoh_map.jpg",
+   "label": "シンオウ地方＝北海道"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "じゃあ、クロガネも、\n北海道のどこかの町なのだ？",
+   "img": "sinnoh_map.jpg",
+   "label": "クロガネはどこ？",
+   "mark": [
+    0.357,
+    0.705,
+    0.045
+   ]
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "公式に、町の名前が\n発表されたことは、ないの。",
+   "img": "sinnoh_map.jpg",
+   "label": "公式の発表はない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、ファンのあいだでは、\n夕張だと言われているわ。",
+   "img": "commons:Yubari in Hokkaido Prefecture Ja.svg",
+   "label": "ファンの説は夕張"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "大きな町のコトブキシティを札幌とすると、\nクロガネは、その東にあるでしょ。",
+   "img": "sinnoh_map.jpg",
+   "label": "コトブキ＝札幌の東",
+   "mark": [
+    0.218,
+    0.71,
+    0.05
+   ]
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "現実でも、札幌の東に、\n炭鉱で栄えた夕張があるの。",
+   "img": "commons:Yubari in Hokkaido Prefecture Ja.svg",
+   "label": "札幌の東に夕張"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "それなら、夕張は、\n石炭で元気な町なのだ？",
+   "img": "row:ore_city.jpg|ゲームのクロガネ>commons:Yubari city center area Aerial photograph.2015.jpg|現実の夕張",
+   "label": "夕張は元気？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ゲームと現実で、\nいちばん違うのが、そこなの。",
+   "img": "row:ore_city.jpg|ゲームのクロガネ>commons:Yubari city center area Aerial photograph.2015.jpg|現実の夕張",
+   "label": "ゲームと現実の違い"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "今日は、クロガネのモデルとされる町が、\nなぜ破産したのかを掘るわ。",
+   "img": "commons:Yubari city center area Aerial photograph.2015.jpg",
+   "label": "夕張の町（2015年）"
+  },
+  {
+   "type": "title",
+   "sub": "本日の採掘",
+   "t": "クロガネのモデルの町は、なぜ破産した？",
+   "font": "mincho"
+  },
+  {
+   "type": "title",
+   "sub": "第一層",
+   "t": "石炭の都",
+   "sec": "第一層　11万人の石炭の町",
+   "font": "maru",
+   "x": {
+    "head": "クロガネシティのモデルとされる夕張\n最盛期の人口は\n11万人を超えていた",
+    "img": [
+     "commons:Yubarieki1918.JPG"
+    ],
+    "bubble": "今の20倍なのだ",
+    "who": "z",
+    "post": "ダイパのクロガネシティのモデルとファンのあいだで言われる、北海道の夕張市。石炭で栄え、1960年ごろの人口は11万6908人。今は5715人（2026年3月）です。ゲームの炭鉱の町は、今も石炭を掘っています。現実の夕張に、何があったと思いますか？"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "始まりは、1888年。北海道の役所の技師が、\n山で大きな石炭の層を見つけたの。",
+   "img": "commons:Yubari Coal Outcrop.jpg",
+   "label": "1888年　石炭の層の発見",
+   "kana": "ハジマリワ、セ'ンハッピャク/ハチジュウハ'チネン。ホッカ'イドオノ/ヤクショノ/ギ'シガ、ヤマデ/オオキ'ナ/セキタンノ/ソ'オオ/ミツケタノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "地面から、石炭の黒い層が、\nそのまま顔を出していたわ。",
+   "img": "commons:Yubari Coal Outcrop.jpg",
+   "label": "石炭の大露頭（今も残る）"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "石炭が、\n外から見えていたのだ！？",
+   "img": "commons:Yubari Coal Outcrop.jpg",
+   "label": "外から見える石炭"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "層の厚さは、24尺。\nおよそ7メートルもあったわ。",
+   "img": "commons:Yubari Coal Outcrop.jpg",
+   "label": "層の厚さ24尺（約7メートル）",
+   "kana": "ソオノ/アツサワ、ニジュウヨ'ンシャク。オヨソ/ナナメ'エトルモ/アッタワ"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "7メートル！？\n2階建ての家より高いのだ。",
+   "img": "commons:Yubari Coal Outcrop.jpg",
+   "label": "2階建てより高い"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "この石炭の層は、今も残っていて、\n北海道の天然記念物になっているの。",
+   "img": "commons:Yubari Coal Outcrop.jpg",
+   "label": "北海道の天然記念物"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこから、炭鉱がいくつも作られて、\n石炭を運ぶ鉄道もひかれたの。",
+   "img": "commons:Oyubari Coal Mine 1912.jpg",
+   "label": "大夕張炭鉱（1912年）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ゲームのクロガネにも、\n石炭を運ぶベルトコンベアがあるわね。",
+   "img": "ore_city_dp.png",
+   "label": "ゲームのベルトコンベア"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "夕張の石炭は、日本の工場や、\n汽車を動かす力になったわ。",
+   "img": "commons:Yubari.11.jpg",
+   "label": "石炭で走った汽車"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "北海道は、日本の産業を動かす石炭の、\n大きな産地だったの。",
+   "img": "commons:Coal mines 1955 in Japan Hokkaido.webp^commons:Coal mines 1964 in Japan Ishikari.webp",
+   "label": "北海道の炭鉱（1955年）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "シンオウの炭鉱の町は、そんな北海道の\n歴史を、思い出させるわね。",
+   "img": "ore_concept.jpg",
+   "label": "クロガネの設定画（リメイク版）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "いちばん多いときで、炭鉱は24。\n人口は、11万6908人。",
+   "img": "commons:Yubarieki1918.JPG",
+   "label": "1960年ごろ　人口11万6908人",
+   "big": "人口 11万6908人",
+   "bf": "mincho",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "11万人！？\nちょっとした都会なのだ。",
+   "img": "commons:Yubarieki1918.JPG",
+   "label": "11万人の町"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "今の夕張の人口は、5715人。\n20分の1よりも、少ないの。",
+   "img": "row:commons:Yubarieki1918.JPG|1918年の夕張駅>commons:Yubari Station 28-Aug-2016.jpg|2016年の夕張駅",
+   "label": "2026年3月　5715人",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "駅の前の景色が、\nぜんぜん違うのだ。",
+   "img": "row:commons:Yubarieki1918.JPG|1918年の夕張駅>commons:Yubari Station 28-Aug-2016.jpg|2016年の夕張駅",
+   "label": "駅の前の景色"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ゲームのクロガネには、炭鉱博物館もあるわね。",
+   "img": "ore_museum_in.jpg",
+   "label": "クロガネの炭鉱博物館"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "化石をもらえる、\nあの博物館なのだ。",
+   "img": "ore_museum_dp.png",
+   "label": "クロガネの炭鉱博物館（ダイパ）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "夕張にも、石炭博物館があるの。\n本物の坑道の中を、歩いて見られるのよ。",
+   "img": "commons:Yubari-coalmine-museum.JPG",
+   "label": "夕張市石炭博物館"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "使われていた坑道の中を見られるのは、\n日本でここだけ、と言われているわ。",
+   "img": "commons:Yubari Coal mine Tenryu minehead.jpg",
+   "label": "天竜坑の入り口の跡"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "ジムリーダーのヒョウタも、\n炭鉱で働いていたのだ。",
+   "img": "roark.png",
+   "label": "ヒョウタ（炭鉱の責任者）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そうね。ヒョウタは、炭鉱を安全に\n動かす役目も、まかされているの。",
+   "img": "roark.png",
+   "label": "炭鉱を安全に動かす役目"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ちなみに、ヒョウタの名前はひょうたん、\n父親のトウガンは冬瓜から来ているわ。",
+   "img": "row:wiki:ja:ヒョウタン|ヒョウタ＝ひょうたん;wiki:ja:トウガン^wiki:en:Wax gourd|トウガン＝冬瓜;commons:Half cut of Yubari melon.JPG|夕張メロン",
+   "label": "ひょうたんと冬瓜"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "どちらも、夕張メロンと同じ、\nウリの仲間なの。",
+   "img": "row:wiki:ja:ヒョウタン|ヒョウタ＝ひょうたん;wiki:ja:トウガン^wiki:en:Wax gourd|トウガン＝冬瓜;commons:Half cut of Yubari melon.JPG|夕張メロン",
+   "label": "どれもウリの仲間"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "親子そろって、\nメロンの親戚なのだ！？",
+   "img": "row:wiki:ja:ヒョウタン|ヒョウタ＝ひょうたん;wiki:ja:トウガン^wiki:en:Wax gourd|トウガン＝冬瓜;commons:Half cut of Yubari melon.JPG|夕張メロン",
+   "label": "メロンの親戚？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "メロンを意識したという説明は、\n公式には、ないけどね。",
+   "img": "commons:Half cut of Yubari melon.JPG",
+   "label": "公式の説明はない"
+  },
+  {
+   "type": "title",
+   "sub": "第二層",
+   "t": "93人の事故",
+   "sec": "第二層　坑道に水を入れた日",
+   "font": "mincho",
+   "x": {
+    "head": "1981年 夕張の炭鉱の事故\n93人が亡くなった",
+    "img": [
+     "commons:Hokutan yūbarishinkō01.JPG"
+    ],
+    "bubble": "重い話なのだ",
+    "who": "z",
+    "post": "1981年10月、北海道夕張市の北炭夕張新炭鉱で、地下からガスが噴き出す事故が起き、93人が亡くなりました。火を消すために、まだ人が残る坑道に水を入れる判断がされました。会社はその後に倒れ、炭鉱は閉山。ゲームの炭鉱の明るさとは、ずいぶん違います。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ここからは、少し重い話になるわ。",
+   "img": "commons:Hokutan yūbarishinkō01.JPG",
+   "label": "北炭夕張新炭鉱の跡"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "わかったのだ。\nまじめに聞くのだ。",
+   "img": "commons:Hokutan yūbarishinkō01.JPG",
+   "label": "北炭夕張新炭鉱の跡"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "石炭を掘る仕事は、いつも、天井が崩れる危険や、\nガスの危険と隣り合わせだったわ。",
+   "img": "ore_mine_dp.png",
+   "label": "炭鉱の仕事の危険"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "石炭の時代は、だんだん、\n石油の時代に変わっていったの。",
+   "img": "commons:Coal mines 1955 in Japan Hokkaido.webp^commons:Coal mines 1964 in Japan Ishikari.webp",
+   "label": "北海道の炭鉱（1955年）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "夕張の炭鉱も、地下の深いところまで\n掘らないと、石炭が取れなくなっていた。",
+   "img": "ore_mine_dp.png",
+   "label": "深く掘らないと取れない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして、1981年10月16日。\n北炭夕張新炭鉱で、事故が起きたわ。",
+   "img": "commons:Hokutan yūbarishinkō01.JPG",
+   "label": "1981年10月16日",
+   "kana": "ソシテ、セ'ンキュウヒャク/ハチジュウイチ'ネン/ジュウガツ/ジュウロク'ニチ。ホクタン/ユウバリシンタ'ンコオデ、ジ'コガ/オキタワ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "石炭の層には、メタンという燃えるガスが、\nたまっていることがあるの。",
+   "img": "ore_mine_dp.png",
+   "label": "石炭の層にたまるメタンガス"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "地下の石炭の中から、ガスが一気に噴き出して、\n火事になったの。",
+   "img": "commons:Hokutan yūbarishinkō02.JPG",
+   "label": "ガスが噴き出して火事に"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "亡くなった人は、93人。",
+   "img": "commons:Hokutan yūbarishinkō02.JPG",
+   "label": "亡くなった人　93人",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "そんなに、\nたくさんの人が……。",
+   "img": "commons:Hokutan yūbarishinkō02.JPG",
+   "label": "93人",
+   "v": "namida"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "火は、地下で燃え続けたわ。\n会社は、坑道に水を入れて消すと決めたの。",
+   "img": "commons:Hokutan yūbarishinkō01.JPG",
+   "label": "坑道に水を入れる"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこには、まだ59人が、\n取り残されたままだった。",
+   "img": "commons:Hokutan yūbarishinkō01.JPG",
+   "label": "まだ59人が残っていた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "家族の同意を得て、水が入れられたわ。\n全員が地上に戻るまで、163日かかったの。",
+   "img": "commons:Hokutan yūbarishinkō01.JPG",
+   "label": "163日かかった"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "火を消すには、それしか\nなかったのだ……。",
+   "img": "commons:Hokutan yūbarishinkō02.JPG",
+   "label": "火を消すために"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "この炭鉱を持っていた会社は、\n事故のあとに倒れて、炭鉱は閉じられたわ。",
+   "img": "commons:夕張炭鉱資料館 - panoramio.jpg",
+   "label": "会社が倒れ、閉山"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1985年には、別の会社の三菱南大夕張炭鉱で、\nガスの爆発が起きて、62人が亡くなったわ。",
+   "img": "commons:大夕張 - panoramio.jpg",
+   "label": "1985年　三菱南大夕張炭鉱の事故",
+   "kana": "セ'ンキュウヒャク/ハチジュウゴ'ネンニワ、ベツノ/カイシャノ/ミツビシ/ミナミオオユウバリタ'ンコオデ、ガスノ/バクハツガ/オキテ、ロクジュウニ'ニンガ/ナクナッタワ"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "炭鉱の仕事は、\n本当に命がけだったのだ。",
+   "img": "commons:大夕張 - panoramio.jpg",
+   "label": "命がけの仕事"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして1990年。夕張に残っていた\n最後の炭鉱も、閉じたの。",
+   "img": "commons:Minami-OYubari Station Ruins 20140919.jpg",
+   "label": "1990年　最後の炭鉱が閉山",
+   "ans": true,
+   "kana": "ソシテ/セ'ンキュウヒャク/キュウジュ'ウネン。ユウバリニ/ノコッテイタ/サ'イゴノ/タンコオモ、トジタノ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ゲームのクロガネ炭鉱は、\nまだ動いているのだ。",
+   "img": "ore_mine.jpg",
+   "label": "ゲームの炭鉱は動いている"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ダイパが出たのは、2006年。夕張の炭鉱は、\nその16年前に、もう全部閉じていたのよ。",
+   "img": "row:ore_city.jpg|ゲームのクロガネ>commons:Yubari city center area Aerial photograph.2015.jpg|現実の夕張",
+   "label": "ゲームより16年前に閉山"
+  },
+  {
+   "type": "title",
+   "sub": "第三層",
+   "t": "炭鉱から観光へ",
+   "sec": "第三層　石炭の歴史村と、隠れた借金",
+   "font": "reggae",
+   "x": {
+    "head": "炭鉱がなくなった町は\n観光に賭けて\n353億円の借金を背負った",
+    "img": [
+     "commons:Yubari-coalmine-museum.JPG"
+    ],
+    "bubble": "353億円なのだ",
+    "who": "z",
+    "post": "炭鉱がすべて閉じた北海道の夕張市は、石炭の歴史村や遊園地、ホテルなどの観光に力を入れました。でも赤字は会計のやりくりで見えなくされ、2006年6月に破産を表明したとき、借金は353億円。ダイパの発売の3か月前でした。あなたの町の観光地は元気ですか？"
+   }
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "炭鉱がなくなったら、\n町の人の仕事は、どうなるのだ？",
+   "img": "commons:Hokkaidodo 38 Yubari City1.JPG",
+   "label": "炭鉱がなくなった町"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "市が考えたのは、観光だったの。\n炭鉱から観光へ、が合言葉になったわ。",
+   "img": "commons:Yubari-coalmine-museum.JPG",
+   "label": "炭鉱から観光へ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1983年には、石炭博物館と遊園地をまとめた、\n石炭の歴史村が開かれたの。",
+   "img": "commons:Yubari-coalmine-museum.JPG",
+   "label": "1983年　石炭の歴史村",
+   "kana": "セ'ンキュウヒャク/ハチジュウサ'ンネンニワ、セキタンハクブ'ツカント/ユウエ'ンチオ/マトメタ、セキタンノ/レキシ'ムラガ/ヒラカレタノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ほかにも、スキー場やホテルを、\n市の会社が次々に買い取ったわ。",
+   "img": "commons:Yubari Hotel Shuparo 20140918.jpg",
+   "label": "ホテルやスキー場を買い取り"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "遊ぶところが、\nいっぱいなのだ。",
+   "img": "commons:Yubari Melon Castle 01.jpg",
+   "label": "遊ぶところがいっぱい"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "どれも、市が作った会社や、\n市のお金で動いていたのよ。",
+   "img": "commons:Yubari Melon Castle 01.jpg",
+   "label": "市のお金で動いていた"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "お客さんが来ないと、\n市が損をするのだ。",
+   "img": "commons:Yubari Hotel Shuparo 20140918.jpg",
+   "label": "来ないと市が損をする"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、お客さんは思ったほど来なくて、\n赤字が積み重なったの。",
+   "img": "commons:Yubari Hotel Shuparo 20140918.jpg",
+   "label": "赤字が積み重なった"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこで市は、会計のやりくりで、\n赤字を見えなくしていたのよ。",
+   "img": "commons:栄橋と夕張市役所 - panoramio.jpg",
+   "label": "赤字を見えなくした"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "見えなくするって、\nどうやるのだ？",
+   "img": "commons:栄橋と夕張市役所 - panoramio.jpg",
+   "label": "どうやって？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "年度の変わり目に、ある会計の赤字を、\n別の会計から借りたお金で、いったん埋めるの。",
+   "img": "commons:栄橋と夕張市役所 - panoramio.jpg",
+   "label": "別の会計から借りて埋める"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ジャンプ方式と呼ばれたわ。\n1992年から、続けられていたの。",
+   "img": "commons:栄橋と夕張市役所 - panoramio.jpg",
+   "label": "ジャンプ方式（1992年から）",
+   "kana": "ジャンプ'ホオシキト/ヨバレタワ。セ'ンキュウヒャク/キュウジュウ'ニネンカラ、ツヅケラレテ/イタノ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "借金を、借金で\n隠していたのだ。",
+   "img": "commons:栄橋と夕張市役所 - panoramio.jpg",
+   "label": "借金を借金で隠す"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "隠しきれなくなったのが、2006年6月20日。\n市長が、破産すると発表したわ。",
+   "img": "commons:Yubari City Hall.jpg",
+   "label": "2006年6月20日　破産を表明",
+   "kana": "カクシキレナク/ナ'ッタノガ、ニセンロク'ネン/ロクガツ/ハツカ。シ'チョオガ、ハサンスルト/ハッピョオ/シタワ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "借金は、353億円。\n市の1年の収入の、およそ8倍だったの。",
+   "img": "commons:Yubari City Hall.jpg",
+   "label": "借金353億円",
+   "big": "借金353億円",
+   "bf": "mincho",
+   "ans": true,
+   "kana": "シャッキンワ、サンビャクゴジュウサンオ'クエン。シ'ノ/イチネンノ/シュウニュウノ、オヨソ/ハチ'バイ/ダッタノ"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "8倍！？\nお小遣いの8年分の借金なのだ！？",
+   "img": "commons:Yubari City Hall.jpg",
+   "label": "1年の収入の約8倍"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "市の力だけでは、とても返せない額よ。\nだから、国が関わることになったの。",
+   "img": "commons:栄橋と夕張市役所 - panoramio.jpg",
+   "label": "国が関わることに"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして、2006年9月28日。\nダイヤモンド・パールが発売されたわ。",
+   "img": "row:box_diamond.png|ダイヤモンド;box_pearl.png|パール",
+   "label": "2006年9月28日　ダイパ発売",
+   "kana": "ソシテ、ニセンロク'ネン/クガツ/ニジュウハチ'ニチ。ダイヤモ'ンド、パ'アルガ/ハツバイ/サレタワ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ゲームの中のクロガネは、\nエネルギーみなぎる町のまま。",
+   "img": "row:ore_city.jpg|ゲームのクロガネ>commons:Yubari city center area Aerial photograph.2015.jpg|現実の夕張",
+   "label": "同じ年のゲームと現実"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "現実の夕張は、その3か月前に、\n破産を発表していたの。",
+   "img": "row:ore_city.jpg|ゲームのクロガネ>commons:Yubari city center area Aerial photograph.2015.jpg|現実の夕張",
+   "label": "現実は3か月前に破産を表明"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ゲームは何年もかけて作るから、\n破産を見て作ったわけではないわ。",
+   "img": "row:box_diamond.png|ダイパ;commons:Yubari City Hall.jpg|夕張市役所",
+   "label": "偶然に重なった"
+  },
+  {
+   "type": "title",
+   "sub": "第四層",
+   "t": "最高の負担、最低のサービス",
+   "sec": "第四層　最高の負担、最低のサービス",
+   "font": "fude",
+   "x": {
+    "head": "破産した夕張\n図書館は閉じ\n病院のベッドは171→19",
+    "img": [
+     "commons:Yubari Medical Center.jpg"
+    ],
+    "bubble": "町が縮んだのだ",
+    "who": "z",
+    "post": "2007年3月、北海道の夕張市は財政再建団体になりました。図書館は閉じ、小学校と中学校はそれぞれ1つにまとまり、市の病院は171床から19床の診療所に。税金やごみの料金は上がり、最高の負担、最低のサービスと言われました。あなたなら、この町に住み続けますか？"
+   }
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "町が破産したら、\n町がなくなるのだ？",
+   "img": "commons:Yubari city center area Aerial photograph.2015.jpg",
+   "label": "町はなくなる？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "なくならないわ。国が同意した計画のとおりに、\n何年もかけて借金を返していくの。",
+   "img": "commons:Yubari city center area Aerial photograph.2015.jpg",
+   "label": "計画どおりに返していく"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2007年3月、夕張は、財政再建団体になったわ。\n国の管理の下で、借金を返す町のことよ。",
+   "img": "commons:Yubari City Hall.jpg",
+   "label": "2007年3月　財政再建団体",
+   "kana": "ニセンナナ'ネン/サンガツ、ユウバリワ、ザイセエ/サイケンダ'ンタイニ/ナッタワ。クニノ/カ'ンリノ/モトデ、シャッキンオ/カエス/マチノ/コトヨ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "市の図書館は、閉じられたわ。\n市のプールも、なくなったの。",
+   "img": "commons:Yubari city center area Aerial photograph.2015.jpg",
+   "label": "図書館とプールがなくなった"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "小学校は1つに、中学校も1つに、\nまとめられたの。",
+   "img": "commons:Yubari city center area Aerial photograph.2015.jpg",
+   "label": "小学校も中学校も1つに"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "市の病院は、ベッドが171から19に減って、\n小さな診療所になったわ。",
+   "img": "commons:Yubari Medical Center.jpg",
+   "label": "病院のベッド171→19",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "171が19に！？\n10分の1くらいなのだ。",
+   "img": "commons:Yubari Medical Center.jpg",
+   "label": "ベッドは10分の1"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "市の職員は大きく減らされて、\nお給料も下げられたの。",
+   "img": "commons:栄橋と夕張市役所 - panoramio.jpg",
+   "label": "職員とお給料を減らした"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "市長のお給料は、7割も減らされたわ。",
+   "img": "commons:栄橋と夕張市役所 - panoramio.jpg",
+   "label": "市長の給料は7割減"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それなのに、住民税は上がって、\nごみを出すのにも、お金がかかるようになった。",
+   "img": "commons:Hokkaidodo 38 Yubari City1.JPG",
+   "label": "税金とごみの料金が上がった"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ごみ袋は、1リットルあたり2円。\n温泉に入る人からも、150円の税金を取ったの。",
+   "img": "commons:Hokkaidodo 38 Yubari City1.JPG",
+   "label": "ごみ1リットル2円、入湯税150円",
+   "kana": "ゴミブ'クロワ、イチリ'ットルアタリ/ニエン。オンセンニ/ハイル/ヒトカラモ、ヒャクゴジュ'ウエンノ/ゼエキンオ/トッタノ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "まちの人みんなで、\n借金を返すことになったのだ。",
+   "img": "commons:Hokkaidodo 38 Yubari City1.JPG",
+   "label": "みんなで借金を返す"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "全国でいちばん重い負担で、\nいちばん少ないサービス。そう言われたわ。",
+   "img": "commons:Hokkaidodo 38 Yubari City1.JPG",
+   "label": "最高の負担、最低のサービス",
+   "big": "最高の負担、最低のサービス",
+   "bf": "mincho"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "住んでいる人は、\nたまらないのだ。",
+   "img": "commons:Hokkaidodo 38 Yubari City1.JPG",
+   "label": "住んでいる人は"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2012年2月には、大雪の重みで、\n市の美術館の屋根が崩れたの。",
+   "img": "commons:Yubari Municipal Art Museum Collapse.JPG",
+   "label": "2012年2月　美術館の屋根が崩れた",
+   "kana": "ニセンジュウニ'ネン/ニガツニワ、オオユキノ/オモミデ、シ'ノ/ビジュ'ツカンノ/ヤネガ/クズレタノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "直すお金はなくて、\n美術館は、閉じたままよ。",
+   "img": "commons:Yubari Municipal Art Museum Collapse.JPG",
+   "label": "直せず、閉じたまま"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2010年には、法律が新しくなって、\n夕張は、全国で初めての財政再生団体になったわ。",
+   "img": "commons:Yubari City Hall.jpg",
+   "label": "全国で初めての財政再生団体",
+   "kana": "ニセンジュ'ウネンニワ、ホオリツガ/アタラシク/ナッテ、ユウバリワ、ゼンコクデ/ハジメテノ/ザイセエ/サイセエダ'ンタイニ/ナッタワ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ほかの町は、\nそこまでにならなかったのだ？",
+   "img": "commons:Yubari City Hall.jpg",
+   "label": "ほかの町は？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこまで追い込まれたのは、\n夕張が初めてだったの。",
+   "img": "commons:Yubari City Hall.jpg",
+   "label": "夕張が初めて"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "若い人は、仕事を探して町を出ていったわ。\n人口は、どんどん減っていったの。",
+   "img": "row:commons:Yubarieki1918.JPG|1918年の夕張駅>commons:Yubari Station 28-Aug-2016.jpg|2016年の夕張駅",
+   "label": "人が出ていった"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2025年の7月には、\nとうとう6000人を割ったわ。",
+   "img": "row:commons:Yubarieki1918.JPG|1918年の夕張駅>commons:Yubari Station 28-Aug-2016.jpg|2016年の夕張駅",
+   "label": "2025年7月　6000人を割る",
+   "kana": "ニセンニジュウゴ'ネンノ/シチガツニワ、トオトオ/ロクセ'ンニンオ/ワッタワ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "それでも、町に残って、\nがんばる人もいたのだ？",
+   "img": "commons:Yubari city center area Aerial photograph.2015.jpg",
+   "label": "町に残った人は？"
+  },
+  {
+   "type": "title",
+   "sub": "最深層",
+   "t": "返し終わる年",
+   "sec": "最深層　20年かけて返す借金",
+   "font": "train",
+   "x": {
+    "head": "夕張市の353億円\n返し終わるのは\n2027年3月",
+    "img": [
+     "commons:Yubari City Hall.jpg"
+    ],
+    "bubble": "20年かかったのだ",
+    "who": "z",
+    "post": "2006年に破産を表明した北海道の夕張市は、毎年およそ25億円ずつ国への借金を返してきました。返し終わるのは、2026年度の終わり、2027年3月の予定です。30歳で市長になった鈴木直道さんは、のちに北海道の知事になりました。20年は、長いと思いますか？"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "東京都から、夕張に手伝いに来た職員がいたの。\n鈴木直道さんという人よ。",
+   "img": "wiki:ja:東京都庁舎",
+   "label": "東京都から来た職員"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "鈴木さんは、2008年から2年間、\n夕張の市役所で働いたの。",
+   "img": "commons:栄橋と夕張市役所 - panoramio.jpg",
+   "label": "2008年から2年間、夕張へ",
+   "kana": "スズキサンワ、ニセンハチ'ネンカラ/ニネ'ンカン、ユウバリノ/シヤ'クショデ/ハタライタノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "東京に戻ったあと、鈴木さんは都の仕事をやめて、\n夕張の市長の選挙に出たの。",
+   "img": "commons:Naomichi Suzuki in 2019.jpg",
+   "label": "都をやめて市長選挙へ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "鈴木さんは、2011年に、\n30歳で夕張の市長になったわ。",
+   "img": "commons:Naomichi Suzuki in 2019.jpg",
+   "label": "2011年　30歳で市長に",
+   "kana": "スズキサンワ、ニセンジュウイチ'ネンニ、サンジュ'ッサイデ/ユウバリノ/シ'チョオニ/ナッタワ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そのころ、全国でいちばん若い市長だったの。",
+   "img": "commons:Naomichi Suzuki in 2019.jpg",
+   "label": "当時、全国で最年少の市長"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "30歳で、破産した町の\n市長になったのだ！？",
+   "img": "commons:Naomichi Suzuki in 2019.jpg",
+   "label": "30歳の市長"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "鈴木さんがしたことで有名なのが、夕張を走る\n鉄道の廃止を、市のほうから言い出したこと。",
+   "img": "commons:Yubari Station 28-Aug-2016.jpg",
+   "label": "市から鉄道の廃止を提案"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "鉄道をなくして、\nいいのだ？",
+   "img": "commons:Yubari Station 28-Aug-2016.jpg",
+   "label": "鉄道をなくす？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "夕張の線路は、炭鉱の石炭を運ぶために\nひかれた、127年の歴史がある線路だったわ。",
+   "img": "commons:Yubarieki1918.JPG",
+   "label": "127年の歴史の線路",
+   "kana": "ユウバリノ/センロワ、タンコオノ/セキタンオ/ハコブ/タメニ/ヒカレタ、ヒャクニジュウナナ'ネンノ/レキシガ/アル/センロダッタワ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "乗る人は、ほとんどいなかったの。\nだから、その代わりに、バスを充実させたわ。",
+   "img": "commons:Yubari station 199408.jpg",
+   "label": "代わりにバスを充実"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "攻めの廃線、と呼ばれたの。\n2019年4月1日、夕張の線路は、なくなったわ。",
+   "img": "commons:Yubari Station 28-Aug-2016.jpg",
+   "label": "2019年4月1日　夕張支線の廃止",
+   "kana": "セメノ/ハイセント/ヨバレタノ。ニセンジュウキュウ'ネン/シガツ/ツイタチ、ユウバリノ/センロワ、ナク'ナッタワ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "同じ年、鈴木さんは、\n北海道の知事になったの。",
+   "img": "commons:Naomichi Suzuki in 2019.jpg",
+   "label": "2019年　北海道の知事に"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "それで、借金は、\nどうなったのだ？",
+   "img": "commons:Yubari City Hall.jpg",
+   "label": "借金は？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "夕張は、毎年およそ25億円ずつ、\n国から借りたお金を返してきたわ。",
+   "img": "commons:Yubari City Hall.jpg",
+   "label": "毎年およそ25億円",
+   "kana": "ユウバリワ、マイトシ/オヨソ/ニジュウゴオ'クエンズツ、クニカラ/カリタ/オカネオ/カエシテ/キタワ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "返し終わるのは、2027年の3月。\nちょうど、今年度の終わりなの。",
+   "img": "commons:Yubari City Hall.jpg",
+   "label": "2027年3月に返し終わる予定",
+   "big": "返し終わるのは 2027年3月",
+   "bf": "mincho",
+   "ans": true,
+   "kana": "カエシオワ'ルノワ、ニセンニジュウナナ'ネンノ/サンガツ。チョオド、コンネ'ンドノ/オワリナノ"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "20年がかりで、\nもうすぐ返し終わるのだ！",
+   "img": "commons:Yubari City Hall.jpg",
+   "label": "20年がかり"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ただ、そのあとも、新しい市役所づくりなどで、\nお金の心配は続くと言われているわ。",
+   "img": "commons:栄橋と夕張市役所 - panoramio.jpg",
+   "label": "そのあとも心配は続く"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "石炭博物館の坑道も、2019年4月に、\n中の石炭が燃える火事を起こしたの。",
+   "img": "commons:Yubari Coal mine Tenryu minehead.jpg",
+   "label": "2019年4月　坑道の火事",
+   "kana": "セキタンハクブ'ツカンノ/コオドオモ、ニセンジュウキュウ'ネン/シガツニ、ナカノ/セキタンガ/モエル/カジオ/オコシタノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "直すのに6年かかって、\n2025年の4月に、また入れるようになったわ。",
+   "img": "commons:Yubari-coalmine-museum.JPG",
+   "label": "2025年4月　坑道の公開を再開",
+   "kana": "ナオスノニ/ロクネン/カ'カッテ、ニセンニジュウゴ'ネンノ/シガツニ、マタ/ハイレルヨオニ/ナッタワ"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "本物の坑道に、また入れるようになったのだ。\nボクも、行ってみたいのだ。",
+   "img": "commons:Yubari Coal mine Tenryu minehead.jpg",
+   "label": "本物の坑道に入れる"
+  },
+  {
+   "w": "m",
+   "face": "think",
+   "t": "今日の答え。夕張は、石炭が終わったあと、\n観光に賭けて、隠した借金で破産したの。",
+   "img": "commons:Yubari city center area Aerial photograph.2015.jpg",
+   "label": "今日の答え",
+   "sec": "まとめ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ゲームのクロガネには、今も、\n巨大な石炭が眠っている、と書いてあるわ。",
+   "img": "ore_mine.jpg",
+   "label": "いまも巨大な石炭が眠る"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ゲームの中では、\n炭鉱の町が、ずっと元気なのだ。",
+   "img": "row:ore_city.jpg|ゲームのクロガネ>commons:Yubari city center area Aerial photograph.2015.jpg|現実の夕張",
+   "label": "ゲームの中のクロガネ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "現実の夕張は、今は、\n夕張メロンの町として知られているわね。",
+   "img": "commons:Half cut of Yubari melon.JPG",
+   "label": "夕張メロン"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "メロンの町と、\nひょうたんと冬瓜の親子なのだ。",
+   "img": "row:wiki:ja:ヒョウタン|ヒョウタ＝ひょうたん;wiki:ja:トウガン^wiki:en:Wax gourd|トウガン＝冬瓜;commons:Half cut of Yubari melon.JPG|夕張メロン",
+   "label": "ウリの仲間がそろった"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "次にクロガネシティに行ったら、\n夕張のことを、思い出してみてね。",
+   "img": "ore_city.jpg",
+   "label": "次にクロガネに行ったら"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "今日の採掘はここまでなのだ。\nチャンネル登録も、よろしくなのだ。",
+   "img": "ore_mine.jpg",
+   "label": "クロガネ炭鉱"
+  },
+  {
+   "type": "ed"
+  }
+ ]
+}
