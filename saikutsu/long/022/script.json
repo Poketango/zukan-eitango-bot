@@ -17,7 +17,7 @@
   ],
   "pre_font": "maru",
   "pre_size": 66,
-  "back": "commons:Aerial view of Antwerp harbour.jpg",
+  "back": "commons:Port of Antwerp - 54779144289.jpg",
   "photo": "commons:Havenmarkt, Lillo, Belgie pic2.JPG",
   "photo_label": "ベルギーの村リロ",
   "chara": null,
@@ -159,8 +159,16 @@
    "w": "m",
    "face": "normal",
    "t": "1つめの舞台は、ベルギーのアントワープ。\nヨーロッパで2番目に大きな港の町よ。",
-   "img": "commons:Aerial view of Antwerp harbour.jpg",
+   "img": "commons:Port of Antwerp - 54779144289.jpg",
    "label": "アントワープの港（ベルギー）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "スヘルデ川に沿って、コンテナの船着き場が、\n何キロも続いているわ。",
+   "img": "commons:Port of Antwerp - 54779144289.jpg",
+   "label": "スヘルデ川沿いの港",
+   "kana": "スヘ'ルデガワニ/ソ'ッテ、コンテ'ナノ/フナツキバガ、ナンキ'ロモ/ツヅイテ/イ'ルワ"
   },
   {
    "w": "m",
@@ -434,7 +442,7 @@
    "w": "m",
    "face": "normal",
    "t": "アントワープ市の報道官も、最初は、\n現実的ではない、と答えたわ。",
-   "img": "commons:City Hall Antwerp July 2015-1.jpg^commons:Antwerp city hall.jpg",
+   "img": "commons:Antwerp city hall.jpg^commons:Stadhuis Grote Markt Antwerpen.jpg",
    "label": "市は最初「現実的でない」"
   },
   {
@@ -492,14 +500,14 @@
    "w": "m",
    "face": "normal",
    "t": "だから、決めるのは、村ではなくて、\n大きなアントワープ市のほうなの。",
-   "img": "commons:City Hall Antwerp July 2015-1.jpg^commons:Antwerp city hall.jpg",
+   "img": "commons:Stadhuis Grote Markt Antwerpen.jpg^commons:Antwerp city hall.jpg",
    "label": "決めるのはアントワープ市"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "とうとう2016年9月、村の頼みを受けて、\nアントワープ市議会が、決まりを認めたの。",
-   "img": "commons:City Hall Antwerp July 2015-1.jpg^commons:Antwerp city hall.jpg",
+   "img": "commons:Antwerp city hall.jpg^commons:Stadhuis Grote Markt Antwerpen.jpg",
    "label": "2016年9月　市議会",
    "kana": "トオトオ/ニセンジュウロ'クネン/クガツ、ム'ラノ/タノミオ/ウケテ、アントワ'アプ/シギ'カイガ、キマリオ/ミトメタノ"
   },
@@ -627,6 +635,20 @@
    "w": "m",
    "face": "normal",
    "t": "2つめの舞台は、オランダのハーグ。\n国の政治の中心の町よ。",
+   "img": "commons:Den Haag, het Binnenhof diverse RM met de Hofvijver op de voorgrond foto8 2015-08-05 18.56.jpg",
+   "label": "ハーグの国会の建物"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "オランダの首都はアムステルダムだけど、\n国会や政府の建物は、ハーグにあるの。",
+   "img": "commons:Den Haag, het Binnenhof diverse RM met de Hofvijver op de voorgrond foto8 2015-08-05 18.56.jpg",
+   "label": "国会と政府はハーグに"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "首都と、政治の町が、\n別々なのだ。",
    "img": "commons:The Hague location map (Den Haag).svg",
    "label": "オランダのハーグ市"
   },
@@ -634,21 +656,21 @@
    "w": "m",
    "face": "normal",
    "t": "その海辺に、キックダウンという地区があるの。",
-   "img": "commons:Kijkduin Beach.jpg",
-   "label": "ハーグの海辺のキックダウン"
+   "img": "commons:Luchtfoto Kijkduin.jpg",
+   "label": "キックダウン（2016年5月）"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "2016年の8月、キックダウンは、\n自分からこう名乗ったの。",
-   "img": "commons:Deltaplein Kijkduin 2020.jpg",
-   "label": "2016年8月のキックダウン"
+   "img": "commons:Kijkduin boulevard 2016.jpg",
+   "label": "2016年のキックダウンの海辺"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "オランダの、ポケモンの首都。",
-   "img": "commons:Deltaplein Kijkduin 2020.jpg",
+   "img": "commons:Kijkduin Beach.jpg",
    "label": "オランダのポケモンの首都",
    "big": "オランダの ポケモンの首都",
    "bf": "potta"
@@ -702,7 +724,7 @@
    "w": "m",
    "face": "normal",
    "t": "市は、警備員を増やして、柵を高くして、\n仮設のトイレも置いたの。",
-   "img": "commons:Deltaplein Kijkduin 2020.jpg",
+   "img": "commons:Pokemon go kijkduin deltaplein 2016.jpg",
    "label": "警備員、柵、仮設トイレ",
    "say": "市は、警備員を増やして、さくを高くして、仮設のトイレも置いたの。"
   },
@@ -710,7 +732,7 @@
    "w": "z",
    "face": "think",
    "t": "市のお金で、\n後片付けをしているのだ。",
-   "img": "commons:Deltaplein Kijkduin 2020.jpg",
+   "img": "commons:Kijkduin boulevard 2016.jpg",
    "label": "市が後片付け"
   },
   {
@@ -724,28 +746,42 @@
    "w": "z",
    "face": "think",
    "t": "ナイアンティックって、\nどんな会社なのだ？",
-   "img": "commons:Pokémon GO logo.svg",
+   "img": "commons:Googleplex HQ (cropped).jpg",
    "label": "ナイアンティックとは？"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "グーグルの社内から独立した、\nアメリカの会社よ。当時、\nポケモンGOを動かしていたのが、この会社。",
-   "img": "commons:Pokémon GO logo.svg",
-   "label": "アメリカの会社ナイアンティック"
+   "img": "commons:Googleplex HQ (cropped).jpg",
+   "label": "グーグルから独立した会社"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "社長は、ジョン・ハンケさん。グーグルで、\n地図のサービスを作っていた人よ。",
+   "img": "commons:John Hanke by Gage Skidmore.jpg",
+   "label": "ジョン・ハンケ社長（2016年）"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "地図を作っていた人が、\n地図のゲームを作ったのだ。",
+   "img": "commons:John Hanke by Gage Skidmore.jpg",
+   "label": "地図の人が作ったゲーム"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "でも、市には、\n返事がなかったわ。",
-   "img": "commons:Pokémon GO logo.svg",
+   "img": "commons:Kijkduin from the dunes.jpg",
    "label": "返事がなかった"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "そこで、9月28日。市は裁判所に、\n急ぎの命令を出してほしいと訴えたの。",
-   "img": "commons:The Hague location map (Den Haag).svg",
+   "img": "commons:Paleis van Justitie Prins Clauslaan.jpg",
    "label": "2016年9月28日　裁判所へ",
    "kana": "ソコデ、クガツ/ニジュウハチ'ニチ。シ'ワ/サイバ'ンショニ、イソギノ/メエレエオ/ダシテ/ホシ'イト/ウッタエタノ"
   },
@@ -753,7 +789,7 @@
    "w": "m",
    "face": "normal",
    "t": "コルト・ヘディングという、オランダの\n急ぎの裁判よ。ふつうの裁判より早く、\n裁判所が命令を出せるの。",
-   "img": "commons:The Hague location map (Den Haag).svg",
+   "img": "commons:Paleis van Justitie Prins Clauslaan.jpg",
    "label": "急ぎの裁判（コルト・ヘディング）"
   },
   {
@@ -782,7 +818,7 @@
    "w": "z",
    "face": "think",
    "t": "裁判で、会社は\nどうなったのだ？",
-   "img": "commons:The Hague location map (Den Haag).svg",
+   "img": "commons:Paleis van Justitie Prins Clauslaan.jpg",
    "label": "裁判はどうなった？"
   },
   {
@@ -812,7 +848,7 @@
    "w": "m",
    "face": "normal",
    "t": "それで市は、訴えをいったん止めたの。\nだから、判決は出ていないわ。",
-   "img": "commons:The Hague location map (Den Haag).svg",
+   "img": "commons:Paleis van Justitie Prins Clauslaan.jpg",
    "label": "訴えを止めた　判決はなし"
   },
   {
@@ -826,7 +862,7 @@
    "w": "m",
    "face": "normal",
    "t": "町がゲームの会社を訴えたことは、\nAFP通信などで、世界にも伝えられたわ。",
-   "img": "commons:Pokemon go kijkduin deltaplein 2016.jpg",
+   "img": "commons:Luchtfoto Kijkduin.jpg",
    "label": "世界中のニュースに"
   },
   {
@@ -864,15 +900,22 @@
    "w": "z",
    "face": "shock",
    "t": "線路に、\nポケモンが出ていたのだ！？",
-   "img": "commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
    "label": "線路にポケモン？"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "配信されてすぐの7月、オランダの\nハッテムという町で、騒ぎがあったの。",
-   "img": "commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg",
+   "img": "commons:Hattem.jpg^commons:Dijkpoort Hattem P1570699.jpg",
    "label": "2016年7月　ハッテム"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ハッテムは、オランダの東のほうにある、\n古くて小さな町よ。",
+   "img": "commons:Hattem.jpg^commons:Dijkpoort Hattem P1570699.jpg",
+   "label": "オランダの町ハッテム"
   },
   {
    "w": "m",
@@ -892,14 +935,14 @@
    "w": "m",
    "face": "normal",
    "t": "線路を管理する会社のプロレイルは、\nすぐに、ゲームを変えてほしいと頼んだわ。",
-   "img": "commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg",
+   "img": "commons:ProRail logo op bouwkeet.jpg",
    "label": "線路の会社がゲームの変更を求めた"
   },
   {
    "w": "z",
    "face": "sad",
    "t": "線路でポケモンを探すのは、\n本当に危ないのだ。",
-   "img": "commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg",
+   "img": "commons:ProRail logo op bouwkeet.jpg",
    "label": "線路は危ない"
   },
   {
@@ -913,8 +956,8 @@
    "w": "m",
    "face": "normal",
    "t": "アムステルダムの大きな病院でも、\n入ってはいけない場所にプレイヤーが入って、\n来ないでほしい、と呼びかけたわ。",
-   "img": "commons:Pokemon Go sign, no trespassing.jpg",
-   "label": "病院も呼びかけた"
+   "img": "commons:Academisch Medisch Centrum Amsterdam 001.jpg",
+   "label": "アムステルダムの大学病院"
   },
   {
    "w": "m",
@@ -949,7 +992,7 @@
    "w": "m",
    "face": "normal",
    "t": "アプリの中からも、ポケストップの\n問題を知らせることができたわ。",
-   "img": "commons:Pokestop bern 1.jpg",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
    "label": "アプリから問題を知らせる"
   },
   {
