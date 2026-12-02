@@ -269,9 +269,10 @@ script = {
     "no": 22,
     "title": "人口35人の村で、ポケモンGOが夜に禁止された。",
     "neta": "人口35人の村が夜のポケモンGOを禁止",
-    "thumb": {"layout": "v2", "top": "人口35人の村で", "lines": ["夜の", "ポケGO禁止"], "accent": 1,
-              "accent_color": "red", "photo": LILLO_NIGHT, "photo_label": "ベルギーの村リロ", "chara": None,
-              "sticker": {"img": "art:149", "h": 330, "x": 700, "y": 380}, "big_w": 640},
+    "thumb": {"layout": "v2", "pre": "人口35人の村で", "big": ["夜のポケGO", "禁止"], "hl": 1, "hl_color": "red",
+              "fonts": ["mincho", "mincho"], "pre_font": "maru", "pre_size": 66, "back": PORT,
+              "photo": LILLO_NIGHT, "photo_label": "ベルギーの村リロ", "chara": None,
+              "sticker": {"img": "art:149", "h": 300, "x": 700, "y": 400}, "big_w": 640},
     "lines": L,
 }
 here = os.path.dirname(os.path.abspath(__file__))
