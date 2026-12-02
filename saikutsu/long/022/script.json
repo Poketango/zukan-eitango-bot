@@ -1,0 +1,1043 @@
+{
+ "no": 22,
+ "title": "人口35人の村で、ポケモンGOが夜に禁止された。",
+ "neta": "人口35人の村が夜のポケモンGOを禁止",
+ "thumb": {
+  "layout": "v2",
+  "top": "人口35人の村で",
+  "lines": [
+   "夜の",
+   "ポケGO禁止"
+  ],
+  "accent": 1,
+  "accent_color": "red",
+  "photo": "commons:Havenmarkt, Lillo, Belgie pic2.JPG",
+  "photo_label": "ベルギーの村リロ",
+  "chara": null,
+  "sticker": {
+   "img": "art:149",
+   "h": 330,
+   "x": 700,
+   "y": 380
+  },
+  "big_w": 640
+ },
+ "lines": [
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ベルギーの港の中に、\n人口わずか35人ほどの村があるの。",
+   "img": "commons:Lillo ID10880.jpg",
+   "sec": "ポケモン雑学採掘場",
+   "label": "ベルギーの村リロ",
+   "kana": "ベルギイノ/ミナトノ/ナカニ、ジ'ンコオ/ワズカ/サンジュウゴニンホドノ/ム'ラガ/ア'ルノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2016年、この村で、\n夜のポケモンGOが禁止されたわ。",
+   "img": "commons:Havenmarkt, Lillo, Belgie pic2.JPG",
+   "label": "2016年　夜のポケGO禁止",
+   "big": "夜10時から朝7時まで ポケモンGO禁止",
+   "bf": "mincho",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "村で、ポケモンGOが禁止！？\nいったい何があったのだ！？",
+   "img": "commons:Havenmarkt, Lillo, Belgie pic2.JPG",
+   "label": "何があった？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "となりのオランダでは、市が、\nポケモンGOの会社を、裁判に訴えたの。",
+   "img": "commons:Pokemon go kijkduin deltaplein 2016.jpg",
+   "label": "オランダのキックダウン"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "ゲームの会社を、\n町が訴えたのだ！？",
+   "img": "commons:Pokemon go kijkduin deltaplein 2016.jpg",
+   "label": "町がゲームの会社を訴えた"
+  },
+  {
+   "type": "op",
+   "w": "m",
+   "t": "ポケモンの深い雑学を掘り出す、\nポケモン雑学採掘場。",
+   "say": "ポケモンの深い雑学を掘り出す、ポケモン雑学さいくつじょう。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2016年の夏、ポケモンGOが、\n世界中で遊べるようになったわね。",
+   "img": "commons:Pokémon GO - London Massive Lure Party - July 23, 2016 01.jpg",
+   "sec": "導入　2016年の夏",
+   "label": "2016年7月　ロンドンの集まり"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "覚えているのだ。\nみんな、スマホを持って外を歩いていたのだ。",
+   "img": "commons:Pokemon Go Trainers Groningen (28980332695).jpg",
+   "label": "2016年8月　オランダ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ゲームの地図は、現実の地図そのもの。\n実際にその場所まで歩かないと、\nポケモンに会えないゲームだったわね。",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "label": "現実の地図で遊ぶゲーム"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケストップのある場所や、\n珍しいポケモンが出る場所に、人が集まったの。",
+   "img": "commons:Pokestop bern 1.jpg",
+   "label": "ポケストップの場所に人が集まる"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、人が集まりすぎて、\n困ってしまった町も出てきたのよ。",
+   "img": "commons:Pokemon Go sign, no trespassing.jpg",
+   "label": "2016年7月の看板"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ポケモンGOの人に向けた、\n立ち入り禁止の看板なのだ。",
+   "img": "commons:Pokemon Go sign, no trespassing.jpg",
+   "label": "ポケモンGOの人へ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "今日は、ベルギーとオランダ。\n夜のポケモンGOを止めようとした、2つの町の話よ。",
+   "img": "commons:Benelux location map.svg^commons:Benelux-map.svg",
+   "label": "ベルギーとオランダ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ベルギーのリロ村と、\nオランダのハーグ市のキックダウン。",
+   "img": "row:commons:Havenmarkt, Lillo, Belgie pic2.JPG|ベルギーのリロ;commons:Pokemon go kijkduin deltaplein 2016.jpg|オランダのキックダウン",
+   "label": "2つの町"
+  },
+  {
+   "type": "title",
+   "sub": "本日の採掘",
+   "t": "町はなぜ、夜のポケモンGOを止めたのか？",
+   "font": "mincho"
+  },
+  {
+   "type": "title",
+   "sub": "第一層",
+   "t": "港の中の要塞の村",
+   "sec": "第一層　港に取り残された村",
+   "font": "deco",
+   "x": {
+    "head": "ベルギーのリロは\n港の中に残った\n人口約35人の要塞の村",
+    "img": [
+     "commons:Lillo plattegrond.JPG"
+    ],
+    "bubble": "星の形なのだ",
+    "who": "z",
+    "post": "ベルギーのアントワープ港の中にあるリロは、16世紀の終わりに作られた星形の要塞の中の村です。港を広げるために周りの4つの村が取り壊され、要塞の中だけが残りました。2016年の報道で人口は約35人。この静かな村に、ポケモンGOの人が押し寄せました。行ってみたいですか？"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1つめの舞台は、ベルギーのアントワープ。\nヨーロッパで2番目に大きな港の町よ。",
+   "img": "commons:Aerial view of Antwerp harbour.jpg",
+   "label": "アントワープの港（ベルギー）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その広い港の中に、\nリロという小さな村があるの。",
+   "img": "commons:District Berendrecht-Zandvliet-Lillo Location 2025.svg^commons:Antwerpen Districten 2025.svg",
+   "label": "アントワープの北の港の地区"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "村は、川のそばの、\n星の形をした要塞の中にあるわ。",
+   "img": "commons:Lillo plattegrond.JPG",
+   "label": "村の案内板の地図"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "ほんとに、星の形なのだ。\nまわりが堀で囲まれているのだ。",
+   "img": "commons:Fort Lillo (Atlas van Loon).jpg",
+   "label": "1649年の地図のリロ要塞",
+   "kana": "ホ'ントニ、ホシノ/カタチナ'ノダ。マワリガ/ホ'リデ/カコマレテ/イ'ルノダ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "16世紀の終わりに、オランダの独立を率いた\nウィレム沈黙公が、作らせた要塞なの。",
+   "img": "commons:William I, Prince of Orange by Adriaen Thomasz. Key Rijksmuseum Amsterdam SK-A-3148.jpg",
+   "label": "ウィレム沈黙公（オラニエ公）",
+   "kana": "ジュウロク'セイキノ/オワリニ、オランダノ/ドクリツオ/ヒキイタ、ウィレム/チンモ'クコオガ、ツクラセタ/ヨオサイナノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "スペインの軍から、\nアントワープを守るためよ。",
+   "img": "commons:Lillo vestinggracht.JPG",
+   "label": "スペインの軍から守る要塞"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "400年以上前の要塞に、\n人が住んでいるのだ。",
+   "img": "commons:Tolhuisstraat, Lillo, Belgie pic1.JPG",
+   "label": "要塞の中の家",
+   "kana": "ヨンヒャクネン/イジョオ/マエノ/ヨオサイニ、ヒトガ/ス'ンデ/イ'ルノダ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、村がこんなに小さくなったのは、\n要塞のせいではないの。",
+   "img": "commons:Lillo kerk en plein.jpg",
+   "label": "リロの教会と広場"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1950年代から60年代にかけて、\n港を広げるために、まわりの村が取り壊されたの。",
+   "img": "commons:De Afbraak Van Wilmarsdonk 1966 (groot).jpg",
+   "label": "1966年　取り壊される村",
+   "kana": "セ'ンキュウヒャク/ゴジュウネンダイカラ/ロクジュウネンダイニ/カ'ケテ、ミナトオ/ヒロゲル/タメニ、マワリノ/ムラガ/トリコワサレタノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "消えた村は、4つ。\n要塞の外にあった、昔のリロの村もそうよ。",
+   "img": "row:commons:De Afbraak Van Wilmarsdonk 1966 (groot).jpg|1966年　取り壊し中の村>commons:Wilmarsdonk - Sint-Laurentiuskerk.jpg|今は教会の塔だけ",
+   "label": "港のために消えた4つの村",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "教会の塔だけが、\nぽつんと残っているのだ。",
+   "img": "commons:Wilmarsdonk - Sint-Laurentiuskerk.jpg",
+   "label": "今は教会の塔だけ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "要塞の中の村だけが、\n港の中に、取り残されたの。",
+   "img": "commons:Lillo haven laagtij.JPG",
+   "label": "要塞の中の村だけが残った"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2016年の報道では、\n人口は、35人ほどと書かれているわ。",
+   "img": "commons:Lillo ID10880.jpg",
+   "label": "2016年　人口約35人",
+   "kana": "ニセンジュウロ'クネンノ/ホオドオデワ、ジ'ンコオワ、サンジュウゴニンホドト/カカレテ/イ'ルワ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "川の向こう岸のドゥールという村も、\n取り壊しの計画で、人がほとんどいなくなったの。",
+   "img": "commons:Doel - Village 1.jpg",
+   "label": "向こう岸の村ドゥール"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ドゥールのすぐ横には、\n原子力発電所まで建っているのよ。",
+   "img": "commons:Doel - Village 1.jpg",
+   "label": "ドゥールの村と原子力発電所"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "リロとドゥールのあいだは、\n川を渡る小さな船で行き来できるの。",
+   "img": "commons:Lillo-Doel - Ferry 1.jpg",
+   "label": "リロとドゥールを結ぶ船"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "住民たちは、村を残してと訴え続けて、\n2022年に、村を残すことが決まったわ。",
+   "img": "commons:Doel - Doel moet blijven 1.jpg",
+   "label": "ドゥールを残せ、の看板",
+   "kana": "ジューミンタチワ、ム'ラオ/ノコシテト/ウッタエツヅケテ、ニセンニジュウニ'ネンニ、ム'ラオ/ノコス/コトガ/キマッタワ"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "港のために、\n村がいくつも消えたのだ。",
+   "img": "commons:Port of Antwerp - 54779144289.jpg",
+   "label": "広がり続けた港"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そんな、静かな要塞の村に、\n2016年の夏、人が押し寄せたの。",
+   "img": "commons:Havenmarkt, Lillo, Belgie pic1.JPG",
+   "label": "2016年の夏のリロ"
+  },
+  {
+   "type": "title",
+   "sub": "第二層",
+   "t": "夜中の3時まで",
+   "sec": "第二層　35人の村に押し寄せた人たち",
+   "font": "maru",
+   "x": {
+    "head": "人口35人の村リロに\n珍しいポケモンを求めて\n毎晩プレイヤーが押し寄せた",
+    "img": [
+     "commons:Havenmarkt, Lillo, Belgie pic2.JPG"
+    ],
+    "bubble": "夜中の3時までなのだ",
+    "who": "z",
+    "post": "2016年の夏、ベルギーのリロ村には、ポケストップと珍しいポケモンが集まっていました。カメックスやカイリューが出るとSNSで広まり、何百人ものプレイヤーが、夜中の3時、4時まで集まりました。住民は騒がしさとごみに悩みました。あなたなら、夜中でもカイリューを取りに行きますか？"
+   }
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "どうして、そんな小さな村に、\n人が来たのだ？",
+   "img": "commons:Havenmarkt, Lillo, Belgie pic1.JPG",
+   "label": "どうして小さな村に？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "通りが数本しかない村に、ポケストップと、\n珍しいポケモンが、集まっていたの。",
+   "img": "commons:Tolhuisstraat, Lillo, Belgie pic1.JPG",
+   "label": "通りが数本しかない村"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケストップは、教会や風車、記念碑のような、\n目印になる場所に置かれることが多いの。",
+   "img": "commons:Molen \"De Eenhoorn\", Lillo (Antwerpen).jpg^commons:A Lillo, De Eenhoorn, stellingmolen 07W.JPG",
+   "label": "リロの風車"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "古い要塞の村には、\nそういう目印が、ぎゅっと詰まっていたのね。",
+   "img": "commons:Lillo kerk en plein.jpg",
+   "label": "目印が詰まった村"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "歩かなくても、\nポケストップが回せる村なのだ。",
+   "img": "commons:Tolhuisstraat, Lillo, Belgie pic1.JPG",
+   "label": "歩かずに回せる村"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "カメックスやカイリューが出る、と、\nSNSで広まったのよ。",
+   "img": "row:art:9|カメックス;art:149|カイリュー",
+   "label": "出ると広まったポケモン",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "配信されたころのカイリューは、\nめったに会えなかったのだ。",
+   "img": "art:149",
+   "label": "カイリュー"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ミニリュウから育てると、\nカイリューへの最後の進化だけで、\nアメが100個も要ったのだ。",
+   "img": "row:art:147|ミニリュウ>art:148|ハクリュー>art:149|カイリュー",
+   "label": "カイリューまでの進化",
+   "kana": "ミニリュ'ウカラ/ソダテルト、カイリュ'ウエノ/サ'イゴノ/シンカダケデ、ア'メガ/ヒャッコモ/イッタノダ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "だから、野生のカイリューに\n会えるなら、それだけで大事件ね。",
+   "img": "art:149",
+   "label": "野生のカイリューは大事件"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "出るとわかったら、\nボクも夜中でも行っちゃうのだ。",
+   "img": "art:149",
+   "label": "夜中でも行きたくなる"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そう思った人が、何百人もいたの。\n毎日のように、村に来たわ。",
+   "img": "commons:Pokemon Go Player (28492023276).jpg",
+   "label": "何百人ものプレイヤー"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "しかも、夜中の3時、4時まで、\n人がいなくならなかったの。",
+   "img": "commons:Havenmarkt, Lillo, Belgie pic2.JPG",
+   "label": "夜中の3時、4時まで",
+   "big": "夜中の3時、4時まで",
+   "bf": "potta",
+   "kana": "シカモ、ヨナカノ/サ'ンジ、ヨ'ジマデ、ヒトガ/イナクナラナカ'ッタノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "話し声や車の音、\n瓶やたばこのごみ。",
+   "img": "commons:Lillo kerk en plein.jpg",
+   "label": "騒がしさとごみ"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "35人の村に、何百人。\n住んでいる人は、眠れないのだ。",
+   "img": "commons:Havenmarkt, Lillo, Belgie pic1.JPG",
+   "label": "住民は眠れない",
+   "kana": "サンジュウゴニンノ/ム'ラニ、ナンビャクニン。ス'ンデ/イル/ヒトワ、ネムレナ'イノダ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "住民たちは、夜の外出禁止を、\n市に求めたの。",
+   "img": "commons:Lillo Kazerneplein.JPG",
+   "label": "住民が夜の外出禁止を求めた"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ゲームのせいで、\n外出禁止になるのだ？",
+   "img": "commons:Lillo Kazerneplein.JPG",
+   "label": "ゲームのせいで外出禁止？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "アントワープ市の報道官も、最初は、\n現実的ではない、と答えたわ。",
+   "img": "commons:City Hall Antwerp July 2015-1.jpg^commons:Antwerp city hall.jpg",
+   "label": "市は最初「現実的でない」"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "代わりに、警察の見回りを増やして、\nごみの回収を、週2回から毎日にしたの。",
+   "img": "commons:Tolhuisstraat, Lillo, Belgie pic1.JPG",
+   "label": "見回りとごみの回収を増やした"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "それでも、人は\n減らなかったのだ？",
+   "img": "commons:Havenmarkt, Lillo, Belgie pic2.JPG",
+   "label": "それでも減らない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ええ。夜の騒ぎは、\n何週間も続いたの。",
+   "img": "commons:Havenmarkt, Lillo, Belgie pic1.JPG",
+   "label": "何週間も続いた"
+  },
+  {
+   "type": "title",
+   "sub": "第三層",
+   "t": "夜10時から朝7時",
+   "sec": "第三層　村の夜のポケモンGO禁止",
+   "font": "reggae",
+   "x": {
+    "head": "ベルギーのリロ村\n夜10時〜朝7時の\nポケモンGOを禁止",
+    "img": [
+     "commons:Havenmarkt, Lillo, Belgie pic1.JPG"
+    ],
+    "bubble": "期限つきなのだ",
+    "who": "z",
+    "post": "2016年9月、ベルギーのアントワープ市議会は、港の中の村リロで、夜10時から朝7時まで外でポケモンGOを遊ぶことを禁じる決まりを認めました。期限は2016年の大みそかまで。人口約35人の村の頼みで決まりました。ゲームを、時間と場所で止める。あなたはどう思いますか？"
+   }
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "村の決まりを、\n村で決めればいいのだ。",
+   "img": "commons:Lillo Kazerneplein.JPG",
+   "label": "村で決めればいい？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それが、リロは、ひとつの町ではないの。\nアントワープ市の中の、1つの地区なのよ。",
+   "img": "commons:District Berendrecht-Zandvliet-Lillo Location 2025.svg^commons:Antwerpen Districten 2025.svg",
+   "label": "リロはアントワープ市の一部"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "だから、決めるのは、村ではなくて、\n大きなアントワープ市のほうなの。",
+   "img": "commons:City Hall Antwerp July 2015-1.jpg^commons:Antwerp city hall.jpg",
+   "label": "決めるのはアントワープ市"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "とうとう2016年9月、村の頼みを受けて、\nアントワープ市議会が、決まりを認めたの。",
+   "img": "commons:City Hall Antwerp July 2015-1.jpg^commons:Antwerp city hall.jpg",
+   "label": "2016年9月　市議会",
+   "kana": "トオトオ/ニセンジュウロ'クネン/クガツ、ム'ラノ/タノミオ/ウケテ、アントワ'アプ/シギ'カイガ、キマリオ/ミトメタノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "夜10時から朝7時まで、村の通りや広場で、\nポケモンGOを遊ぶのは、禁止。",
+   "img": "commons:Havenmarkt, Lillo, Belgie pic2.JPG",
+   "label": "夜10時〜朝7時は禁止",
+   "ans": true,
+   "big": "夜10時〜朝7時 ポケモンGO禁止",
+   "bf": "mincho",
+   "kana": "ヨ'ルジュウジカラ/ア'サシチジマデ、ム'ラノ/トオリヤ/ヒロバデ、ポケモンゴ'オオ/アソブノワ、キ'ンシ"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "ほんとに、\n禁止になったのだ！？",
+   "img": "commons:Havenmarkt, Lillo, Belgie pic2.JPG",
+   "label": "ほんとに禁止"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "期限は、2016年の、\n大みそかまでだったわ。",
+   "img": "commons:Lillo kerk en plein.jpg",
+   "label": "期限は2016年12月31日まで",
+   "kana": "キ'ゲンワ、ニセンジュウロ'クネンノ、オオミソカマデ/ダッタワ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "市は、決まりが守られているか、\n見て回るとも言ったの。",
+   "img": "commons:Lillo Kazerneplein.JPG",
+   "label": "市は見て回ると発表"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ゲームを遊ぶのを、\n町が止められるのだ？",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "label": "ゲームを町が止められる？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "止めたのは、ゲームそのものではないの。\nその場所で、その時間に遊ぶこと、だけ。",
+   "img": "row:commons:Havenmarkt, Lillo, Belgie pic2.JPG|その場所で;commons:App-augmented-reality-game-gps-163042.jpg|夜に遊ぶこと",
+   "label": "場所と時間だけを止めた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "家の中や、昼間なら、\nいつもどおり遊べたのよ。",
+   "img": "commons:Lillo ID10880.jpg",
+   "label": "昼間はいつもどおり"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ベルギーでは、ほかにも、画面を見ながら\n車道を渡ると、55ユーロの罰金になりうる、\nと報じられていたわ。",
+   "img": "commons:Pokemon Go Player (28492023276).jpg",
+   "label": "歩きスマホに55ユーロの罰金も",
+   "kana": "ベルギイデワ、ホカニモ、ガメンオ/ミナガラ/シャドオオ/ワタルト、ゴジュウゴユ'ウロノ/バッキンニ/ナリウル、ト/ホオジラレテ/イタワ"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "歩きスマホで、\n罰金なのだ！？",
+   "img": "commons:Pokemon Go Player (28492023276).jpg",
+   "label": "歩きスマホで罰金"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "もとからある交通の決まりよ。\nポケモンGOで、あらためて注意されたの。",
+   "img": "commons:Pokemon Go Player (28492023276).jpg",
+   "label": "もとからある交通の決まり"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "夜の村で、スマホを見ながら\nうろうろしなければいいのだ。",
+   "img": "commons:Havenmarkt, Lillo, Belgie pic1.JPG",
+   "label": "夜にうろうろしない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、本当は、ゲームの中の地図から、\n村のポケモンを消すのが、いちばん早いでしょ。",
+   "img": "commons:Pokémon GO logo.svg",
+   "label": "ゲームの地図から消せば早い"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ゲームの会社に、\n頼めばいいのだ。",
+   "img": "commons:Pokémon GO logo.svg",
+   "label": "会社に頼めば？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その会社に、裁判で迫った町が、\nとなりのオランダにあるの。",
+   "img": "commons:The Hague location map (Den Haag).svg",
+   "label": "オランダのハーグ"
+  },
+  {
+   "type": "title",
+   "sub": "第四層",
+   "t": "ポケモンの首都",
+   "sec": "第四層　ハーグ市、ナイアンティックを訴える",
+   "font": "potta",
+   "x": {
+    "head": "オランダのハーグ市は\nポケモンGOの会社を\n裁判に訴えた",
+    "img": [
+     "commons:Pokemon go kijkduin deltaplein 2016.jpg"
+    ],
+    "bubble": "町が会社を訴えたのだ",
+    "who": "z",
+    "post": "2016年、オランダのハーグ市の海辺のキックダウンは「オランダのポケモンの首都」を名乗り、数千人が来ました。保護区の砂丘が荒らされ、市はナイアンティックに連絡しても返事がなかったため、9月28日に裁判所へ急ぎの命令を求めました。審理の4日前、会社は保護区からポケモンを消すと約束しました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2つめの舞台は、オランダのハーグ。\n国の政治の中心の町よ。",
+   "img": "commons:The Hague location map (Den Haag).svg",
+   "label": "オランダのハーグ市"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その海辺に、キックダウンという地区があるの。",
+   "img": "commons:Kijkduin Beach.jpg",
+   "label": "ハーグの海辺のキックダウン"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2016年の8月、キックダウンは、\n自分からこう名乗ったの。",
+   "img": "commons:Deltaplein Kijkduin 2020.jpg",
+   "label": "2016年8月のキックダウン"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "オランダの、ポケモンの首都。",
+   "img": "commons:Deltaplein Kijkduin 2020.jpg",
+   "label": "オランダのポケモンの首都",
+   "big": "オランダの ポケモンの首都",
+   "bf": "potta"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "自分から呼んだのだ！？\nそれは、人が来るのだ。",
+   "img": "commons:Pokemon go kijkduin deltaplein 2016.jpg",
+   "label": "自分から名乗った"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "来たのは、数千人。\nこれが、2016年9月のキックダウンの写真よ。",
+   "img": "commons:Pokemon go kijkduin deltaplein 2016.jpg",
+   "label": "2016年9月3日のキックダウン",
+   "ans": true,
+   "kana": "キタノワ、スウセ'ンニン。コレガ、ニセンジュウロ'クネン/クガツノ/キックダ'ウンノ/シャシンヨ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "海辺の砂丘は、ナチュラ2000という、\nヨーロッパの自然の保護区なの。",
+   "img": "commons:Kijkduin from the dunes.jpg",
+   "label": "自然の保護区の砂丘",
+   "kana": "ウミベノ/サキュウワ、ナチュラ/ニセ'ント/ユウ、ヨオロ'ッパノ/シゼンノ/ホゴ'クナノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ヨーロッパの国々が、守るべき自然を\n選んで登録した、保護区の集まりなの。",
+   "img": "commons:Kijkduin from the dunes.jpg",
+   "label": "ヨーロッパの自然の保護区"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "砂丘の中にも、\nポケモンが出たのだ？",
+   "img": "commons:Kijkduin from the dunes.jpg",
+   "label": "砂丘にもポケモン"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこにプレイヤーが入り込んで、\n砂丘を踏み荒らし、ごみも増えたわ。",
+   "img": "commons:Kijkduin from the dunes.jpg",
+   "label": "砂丘への立ち入りとごみ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "市は、警備員を増やして、柵を高くして、\n仮設のトイレも置いたの。",
+   "img": "commons:Deltaplein Kijkduin 2020.jpg",
+   "label": "警備員、柵、仮設トイレ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "市のお金で、\n後片付けをしているのだ。",
+   "img": "commons:Deltaplein Kijkduin 2020.jpg",
+   "label": "市が後片付け"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "市は、8月の半ばから、\nポケモンGOを作ったナイアンティックに、\n電話や手紙で、頼み続けたの。",
+   "img": "commons:Pokémon GO logo.svg",
+   "label": "ナイアンティックに連絡"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ナイアンティックって、\nどんな会社なのだ？",
+   "img": "commons:Pokémon GO logo.svg",
+   "label": "ナイアンティックとは？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "グーグルの社内から独立した、\nアメリカの会社よ。当時、\nポケモンGOを動かしていたのが、この会社。",
+   "img": "commons:Pokémon GO logo.svg",
+   "label": "アメリカの会社ナイアンティック"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、市には、\n返事がなかったわ。",
+   "img": "commons:Pokémon GO logo.svg",
+   "label": "返事がなかった"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこで、9月28日。市は裁判所に、\n急ぎの命令を出してほしいと訴えたの。",
+   "img": "commons:The Hague location map (Den Haag).svg",
+   "label": "2016年9月28日　裁判所へ",
+   "kana": "ソコデ、クガツ/ニジュウハチ'ニチ。シ'ワ/サイバ'ンショニ、イソギノ/メエレエオ/ダシテ/ホシ'イト/ウッタエタノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "コルト・ヘディングという、オランダの\n急ぎの裁判よ。ふつうの裁判より早く、\n裁判所が命令を出せるの。",
+   "img": "commons:The Hague location map (Den Haag).svg",
+   "label": "急ぎの裁判（コルト・ヘディング）"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "市が、ゲームの会社に、\n本気で裁判なのだ！",
+   "img": "commons:Pokemon go kijkduin deltaplein 2016.jpg",
+   "label": "市が本気で裁判"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "求めたのは、2つ。夜11時から朝7時まで、\nポケモンを出さないこと。",
+   "img": "commons:Pokemon go kijkduin deltaplein 2016.jpg",
+   "label": "夜11時〜朝7時は出さない",
+   "kana": "モトメタノワ、フタ'ツ。ヨ'ルジュウイチジカラ/ア'サシチジマデ、ポケモンオ/ダサナ'イ/コト"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それと、保護区の砂丘には、\n一切、出さないこと。",
+   "img": "commons:Kijkduin from the dunes.jpg",
+   "label": "保護区には一切出さない"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "裁判で、会社は\nどうなったのだ？",
+   "img": "commons:The Hague location map (Den Haag).svg",
+   "label": "裁判はどうなった？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "審理の日は、10月11日。\nその4日前の10月7日に、会社が約束したの。",
+   "img": "commons:Pokémon GO logo.svg",
+   "label": "2016年10月7日　会社が約束",
+   "kana": "シ'ンリノ/ヒワ、ジュウガツ/ジュウイチ'ニチ。ソノ/ヨッカマエノ/ジュウガツ/ナノカニ、カ'イシャガ/ヤクソク/シタノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "保護区から、ポケモンと、\nポケストップと、ジムを消します、って。",
+   "img": "commons:Kijkduin from the dunes.jpg",
+   "label": "保護区から消すと約束",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "夜だけ消すのは、技術的に難しい。\nでも、取り組む、とも答えたわ。",
+   "img": "commons:Pokemon go kijkduin deltaplein 2016.jpg",
+   "label": "夜だけ消すのは難しい"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それで市は、訴えをいったん止めたの。\nだから、判決は出ていないわ。",
+   "img": "commons:The Hague location map (Den Haag).svg",
+   "label": "訴えを止めた　判決はなし"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "裁判になる前に、\n会社のほうが動いたのだ。",
+   "img": "commons:Kijkduin Beach.jpg",
+   "label": "審理の前に会社が動いた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "町がゲームの会社を訴えたことは、\nAFP通信などで、世界にも伝えられたわ。",
+   "img": "commons:Pokemon go kijkduin deltaplein 2016.jpg",
+   "label": "世界中のニュースに"
+  },
+  {
+   "type": "title",
+   "sub": "最深層",
+   "t": "出てはいけない場所",
+   "sec": "最深層　線路と記念碑からポケモンを消す",
+   "font": "train",
+   "x": {
+    "head": "線路でポケモンを探す人が\n警察に連れ出された\nオランダの鉄道会社の頼み",
+    "img": [
+     "commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg"
+    ],
+    "bubble": "線路は危ないのだ",
+    "who": "z",
+    "post": "2016年7月、オランダで線路に入ってポケモンを探す人が出て、警察が2人を連れ出しました。線路を管理するProRailはゲームを変えるよう求め、10月にナイアンティックは線路のまわりにポケモンを出さないと約束しました。広島の平和記念公園からもポケストップは外されました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "10月7日に、会社はもう1つ、\n約束をしているの。",
+   "img": "commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg",
+   "label": "もう1つの約束"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "線路のまわりに、\nポケモンを出さない。",
+   "img": "commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg",
+   "label": "線路のまわりに出さない",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "線路に、\nポケモンが出ていたのだ！？",
+   "img": "commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg",
+   "label": "線路にポケモン？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "配信されてすぐの7月、オランダの\nハッテムという町で、騒ぎがあったの。",
+   "img": "commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg",
+   "label": "2016年7月　ハッテム"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "線路に入っていた2人を、\n警察が連れ出したわ。",
+   "img": "commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg",
+   "label": "線路から2人を連れ出した"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ハーグの南の、デルフトとスキーダムの\nあいだでは、線路の人のために、\n列車が速度を落としたの。",
+   "img": "commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg",
+   "label": "列車が速度を落とした"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "線路を管理する会社のプロレイルは、\nすぐに、ゲームを変えてほしいと頼んだわ。",
+   "img": "commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg",
+   "label": "線路の会社がゲームの変更を求めた"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "線路でポケモンを探すのは、\n本当に危ないのだ。",
+   "img": "commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg",
+   "label": "線路は危ない"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ゲームのせいで、\n列車まで遅くなったのだ。",
+   "img": "commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg",
+   "label": "列車まで遅くなった"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "アムステルダムの大きな病院でも、\n入ってはいけない場所にプレイヤーが入って、\n来ないでほしい、と呼びかけたわ。",
+   "img": "commons:Pokemon Go sign, no trespassing.jpg",
+   "label": "病院も呼びかけた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ゲームの中にも、出てはいけない場所がある。\n2016年の夏に、それがはっきりしたの。",
+   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "label": "出てはいけない場所"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "広島の平和記念公園や、ナチスに殺された\nユダヤの人たちを悼む、ベルリンの記念碑。",
+   "img": "row:commons:Hiroshima Peace Memorial Park cenotaph.jpg|広島の平和記念公園;commons:Memorial to the Murdered Jews of Europe Berlin 2014-07-13.jpg|ベルリンの記念碑",
+   "label": "祈りの場所"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そういう場所からも、\nポケストップは外されたわ。",
+   "img": "row:commons:Hiroshima Peace Memorial Park cenotaph.jpg|広島の平和記念公園;commons:Memorial to the Murdered Jews of Europe Berlin 2014-07-13.jpg|ベルリンの記念碑",
+   "label": "ポケストップが外された",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ナイアンティックは、2016年の7月には、\nポケストップを消してほしい、という\n申し出を受け付けていたの。",
+   "img": "commons:Pokestop bern 1.jpg",
+   "label": "消してほしい、の申し出の窓口"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "アプリの中からも、ポケストップの\n問題を知らせることができたわ。",
+   "img": "commons:Pokestop bern 1.jpg",
+   "label": "アプリから問題を知らせる"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "8月には、株式会社ポケモンも、\n消してほしいという申し出は、\nナイアンティックが受けると説明したわ。",
+   "img": "commons:Pokémon GO logo.svg",
+   "label": "申し出はナイアンティックへ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ゲームの地図が、\n現実の町に合わせていったのだ。",
+   "img": "row:commons:Pokémon GO logo.svg|ゲームの地図>commons:Lillo plattegrond.JPG|現実の町",
+   "label": "ゲームが現実に合わせる"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そう。町の決まりと、裁判と、鉄道の会社が、\nゲームの地図を、書きかえさせたの。",
+   "img": "row:commons:Havenmarkt, Lillo, Belgie pic2.JPG|町の決まり;commons:Pokemon go kijkduin deltaplein 2016.jpg|裁判;commons:Delft DDM1 met NS 1858 als trein 5130 Dordrecht-Den Haag Centraal bocht (24743449053).jpg|鉄道",
+   "label": "ゲームの地図を書きかえさせた"
+  },
+  {
+   "w": "m",
+   "face": "think",
+   "t": "今日の答え。ゲームが集めた人の数が、\n小さな町の夜が受け止められる量を、こえたのよ。",
+   "img": "row:commons:Havenmarkt, Lillo, Belgie pic2.JPG|ベルギーのリロ;commons:Pokemon go kijkduin deltaplein 2016.jpg|オランダのキックダウン",
+   "label": "今日の答え",
+   "sec": "まとめ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ゲームが悪いのか、\n夜中に行く人が悪いのか、\nむずかしいのだ。",
+   "img": "commons:Pokemon Go Player (28492023276).jpg",
+   "label": "どっちが悪い？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "どちらの町も、遊ぶ人を\n罰したかったわけではないの。\n夜の静けさと、自然を守りたかっただけ。",
+   "img": "row:commons:Havenmarkt, Lillo, Belgie pic2.JPG|ベルギーのリロ;commons:Pokemon go kijkduin deltaplein 2016.jpg|オランダのキックダウン",
+   "label": "守りたかったもの"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "今のリロは、\nどうなっているのだ？",
+   "img": "commons:Lillo ID10880.jpg",
+   "label": "今のリロ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "今も、要塞の中の、静かな村よ。\n統計では、40人ほどが住んでいるわ。",
+   "img": "commons:Lillo Schelde.jpg",
+   "label": "今も静かな要塞の村",
+   "kana": "イ'マモ、ヨオサイノ/ナカノ、シ'ズカナ/ム'ラヨ。トオケエデワ、ヨンジュウニンホドガ/ス'ンデ/イ'ルワ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "珍しいポケモンが出る場所にも、\nそこで眠っている人がいる、ってことね。",
+   "img": "commons:Havenmarkt, Lillo, Belgie pic1.JPG",
+   "label": "そこで眠っている人がいる"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "行くなら、昼間に、\n静かに遊ぶのだ。",
+   "img": "commons:Lillo kerk en plein.jpg",
+   "label": "行くなら昼間に静かに"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "要塞の堀と、川の景色も、\nゆっくり見てきてね。",
+   "img": "commons:Lillo vestinggracht.JPG",
+   "label": "要塞の堀"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "カイリューが出なくても、\nいい村なのだ。",
+   "img": "commons:Lillo Schelde.jpg",
+   "label": "川のそばの村"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "今日の採掘はここまでなのだ。\nチャンネル登録も、よろしくなのだ。",
+   "img": "commons:Lillo-Doel - Ferry 1.jpg",
+   "label": "リロとドゥールを結ぶ船"
+  },
+  {
+   "type": "ed"
+  }
+ ]
+}
