@@ -330,7 +330,8 @@
    "face": "normal",
    "t": "ポケストップは、教会や風車、記念碑のような、\n目印になる場所に置かれることが多いの。",
    "img": "commons:Molen \"De Eenhoorn\", Lillo (Antwerpen).jpg^commons:A Lillo, De Eenhoorn, stellingmolen 07W.JPG",
-   "label": "リロの風車"
+   "label": "リロの風車",
+   "say": "ポケストップは、教会やふうしゃ、記念碑のような、目印になる場所に置かれることが多いの。"
   },
   {
    "w": "m",
@@ -349,7 +350,7 @@
   {
    "w": "m",
    "face": "normal",
-   "t": "カメックスやカイリューが出る、と、\nSNSで広まったのよ。",
+   "t": "カメックスやカイリューが出ると、\nSNSで広まったのよ。",
    "img": "row:art:9|カメックス;art:149|カイリュー",
    "label": "出ると広まったポケモン",
    "ans": true
@@ -702,7 +703,8 @@
    "face": "normal",
    "t": "市は、警備員を増やして、柵を高くして、\n仮設のトイレも置いたの。",
    "img": "commons:Deltaplein Kijkduin 2020.jpg",
-   "label": "警備員、柵、仮設トイレ"
+   "label": "警備員、柵、仮設トイレ",
+   "say": "市は、警備員を増やして、さくを高くして、仮設のトイレも置いたの。"
   },
   {
    "w": "z",
