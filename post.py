@@ -622,6 +622,8 @@ def slot_now(now):
 KINDS = ["name", "plus", "scary", "real3", "speed5", "which", "rank"]
 # 2026-11-25 1回目の判断：中央値が上位2つの rank（1,056回）と scary（999回）を2回ずつ出す。外す型はなし
 KINDS = ["rank", "name", "scary", "plus", "real3", "rank", "speed5", "scary", "which"]
+# 2026-12-02 2回目の判断：中央値の上位2つが rank（1,068回）と speed5（1,004回）に入れ替わったので、この2つを2回ずつにし、scary は1回に戻す。外す型はなし
+KINDS = ["rank", "name", "speed5", "plus", "real3", "rank", "scary", "speed5", "which"]
 STYLE = None
 LOG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "shorts_log.jsonl")   # 型の比べ用の記録
 

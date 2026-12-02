@@ -9,13 +9,13 @@ NOTE = {n: i for i, n in enumerate(["C", "C#", "D", "D#", "E", "F", "F#", "G", "
 SCALES = {"major": [0, 2, 4, 5, 7, 9, 11], "minor": [0, 2, 3, 5, 7, 8, 10], "dorian": [0, 2, 3, 5, 7, 9, 10],
           "mixolydian": [0, 2, 4, 5, 7, 9, 10], "penta": [0, 2, 4, 7, 9], "minpenta": [0, 3, 5, 7, 10], "lydian": [0, 2, 4, 6, 7, 9, 11]}
 # コード進行（音階の何番目を根音にするか。0始まり）
-PROGS = {"major": [[0, 4, 5, 3], [0, 5, 3, 4], [3, 4, 2, 5], [0, 3, 4, 4], [5, 3, 0, 4]],
+PROGS = {"major": [[0, 4, 5, 3], [0, 5, 3, 4], [3, 4, 2, 5], [0, 3, 4, 4], [5, 3, 0, 4], [0, 5, 1, 4]],   # 2026-12-02 [0,5,1,4]（I-vi-ii-V）を追加
          "minor": [[0, 5, 2, 6], [0, 3, 4, 0], [0, 6, 5, 6], [5, 6, 0, 0]],
          "dorian": [[0, 3, 0, 3], [0, 6, 3, 0]], "mixolydian": [[0, 6, 3, 0], [0, 3, 6, 0]],
          "lydian": [[0, 1, 0, 1], [0, 1, 4, 3]]}
 LEADS = ["square", "pulse25", "triangle", "pluck", "bell", "saw", "organ", "marimba", "vibes"]   # 2026-11-25 vibes を追加
 BASSES = ["triangle", "square", "saw", "sine", "pluck"]
-DRUMS = ["four", "rock", "half", "shuffle", "bossa", "breaks", "disco", "none"]   # 2026-11-25 disco を追加（none は最後に置く）
+DRUMS = ["four", "rock", "half", "shuffle", "bossa", "breaks", "disco", "dembow", "none"]   # 2026-11-25 disco、2026-12-02 dembow を追加（none は最後に置く）
 MOODS = {  # 型ごとに合う雰囲気
     "quiz": dict(tempo=(118, 152), scales=["major", "mixolydian", "penta", "lydian"]),
     "fast": dict(tempo=(140, 172), scales=["major", "minor", "dorian", "minpenta"]),
@@ -110,6 +110,7 @@ PATTERNS = {  # 16分音符16個ぶん：k=キック s=スネア h=ハット o=�
     "bossa": ["k..k..k.k..k..k.", "c.c.ccc.c.c.ccc."],
     "breaks": ["k.h.s.hkh.k.s.h.", "........c......."],
     "disco": ["k.o.k.o.k.o.k.o.", "....s.......s..c"],   # 2026-11-25 追加：裏拍のオープンハット
+    "dembow": ["k..sk.s.k..sk.s.", "h.h.h.h.h.h.h.h."],   # 2026-12-02 追加：はねるラテンのリズム（3+3+2）
 }
 
 
