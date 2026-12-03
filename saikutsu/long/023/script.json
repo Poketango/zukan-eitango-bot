@@ -1,0 +1,1116 @@
+{
+ "no": 23,
+ "title": "強盗より、カビゴン。警官2人はクビになり、裁判でも負けた。",
+ "neta": "強盗の応援要請を無視してカビゴンを追ったロサンゼルスの警察官2人が解雇された",
+ "thumb": {
+  "layout": "v2",
+  "pre": "ロサンゼルス市警の2人",
+  "big": [
+   "強盗より",
+   "カビゴン"
+  ],
+  "hl": 1,
+  "hl_color": "yellow",
+  "fonts": [
+   "mincho",
+   "potta"
+  ],
+  "pre_font": "maru",
+  "pre_size": 62,
+  "back": "commons:Lapd cars.jpg",
+  "photo": "commons:LAPD Crownvic patrol.jpg",
+  "photo_label": "ロサンゼルス市警のパトカー",
+  "chara": null,
+  "sticker": {
+   "img": "art:143",
+   "h": 300,
+   "x": 470,
+   "y": 400
+  },
+  "big_w": 640
+ },
+ "lines": [
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2017年、ロサンゼルスの警察官2人が、\n強盗の応援に行かずに、\nカビゴンを追いかけたの。",
+   "img": "art:143",
+   "sec": "ポケモン雑学採掘場",
+   "label": "2017年4月　ロサンゼルス"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "警察官が、カビゴン！？\n仕事中に、なのだ！？",
+   "img": "commons:LAPD Crownvic patrol.jpg",
+   "label": "ロサンゼルス市警のパトカー"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "しかも、パトカーの中の会話は、\nカメラに全部、録られていたの。",
+   "img": "commons:Inside of a Cop Car (3241206987).jpg",
+   "label": "パトカーの中のカメラ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その会話は、のちに裁判所の判決文に、\nそのまま書き写されたわ。",
+   "img": "commons:LAPD Crownvic patrol.jpg",
+   "label": "判決文の一節",
+   "ans": true,
+   "big": "判決文に「Snorlax」",
+   "bf": "mincho"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "判決文に、\nカビゴンが出てくるのだ！？",
+   "img": "doc_snorlax.png",
+   "label": "Snorlax＝カビゴン"
+  },
+  {
+   "type": "op",
+   "w": "m",
+   "t": "ポケモンの深い雑学を掘り出す、\nポケモン雑学採掘場。",
+   "say": "ポケモンの深い雑学を掘り出す、ポケモン雑学さいくつじょう。"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "めたん、聞いてほしいのだ。\n昼休みに、ポケモンGOで\nレイドに行ってきたのだ。",
+   "img": "commons:Pokemon Go (28446147981).jpg",
+   "sec": "導入　仕事中のポケモンGO",
+   "label": "ポケモンGO"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "昼休みなら、いいじゃない。\n仕事中に遊んで、クビになった人もいるのよ。",
+   "img": "commons:GER Oberhausen Centro PokemonGo 02.jpg",
+   "label": "ポケモンGOのプレイヤー"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "クビ！？\nそれは、どんな仕事の人なのだ？",
+   "img": "commons:GER Oberhausen Centro PokemonGo 02.jpg",
+   "label": "どんな仕事の人？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "警察官よ。それも、\nアメリカのロサンゼルス市警。",
+   "img": "commons:Badge of a Los Angeles Police Department officer.png",
+   "label": "ロサンゼルス市警のバッジ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ロサンゼルス市警は、英語の頭文字で、\nLAPDと呼ばれる、大きな警察なの。",
+   "img": "commons:New LAPD Headquarters 2012.jpg",
+   "label": "ロサンゼルス市警（LAPD）の本部",
+   "say": "ロサンゼルス市警は、英語の頭文字で、エル・エー・ピー・ディーと呼ばれる、大きな警察なの。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2人はクビを取り消してほしいと、\n裁判を起こしたの。",
+   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "label": "クビの取り消しを求めて裁判へ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ポケモンで遊んだだけで、\nクビは重すぎる、ってことなのだ？",
+   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "label": "重すぎる？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2人が裁判でいちばん争ったのは、\nもっと別のことなの。",
+   "img": "commons:2011 Ford Crown Victoria PI - LAPD (Front-Left).jpg",
+   "label": "争ったのは別のこと"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "パトカーの中の録音を、\n使ってよかったのか、よ。",
+   "img": "commons:Inside of a Cop Car (3241206987).jpg",
+   "label": "録音を使ってよかったのか"
+  },
+  {
+   "type": "title",
+   "sub": "本日の採掘",
+   "t": "カビゴンを追った警官は、なぜ裁判でも負けたのか？",
+   "font": "mincho"
+  },
+  {
+   "type": "title",
+   "sub": "第一層",
+   "t": "土曜日のクレンショー",
+   "sec": "第一層　強盗の通報",
+   "font": "deco",
+   "x": {
+    "head": "2017年4月15日\nロサンゼルスのモールで\n強盗の通報があった",
+    "img": [
+     "commons:Baldwin Hills Crenshaw Plaza and neighborhood signage (close).jpg"
+    ],
+    "bubble": "忙しい土曜日なのだ",
+    "who": "z",
+    "post": "2017年4月15日の土曜日、ロサンゼルス市警の南西署は、パトカーより通報のほうが多い忙しい日でした。夕方、クレンショーのモールのメイシーズで、複数の犯人による強盗の通報が入ります。近くの路地には、1台のパトカーが止まっていました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "舞台は、アメリカの西の海岸、\nカリフォルニア州のロサンゼルス。",
+   "img": "commons:USA California location map.svg",
+   "label": "カリフォルニア州"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その南のほうに、クレンショー通りという、\n大きな通りがあるの。",
+   "img": "commons:Aerial view of Crenshaw Boulevard, Los Angeles County, California.jpg",
+   "label": "クレンショー通り（空から）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "となりのライマート・パークは、\nロサンゼルスの黒人の文化の中心として\n知られる地区よ。",
+   "img": "commons:Leimertparksign.jpg",
+   "label": "ライマート・パーク"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "駅前の広場は、\n人が集まる、町の真ん中よ。",
+   "img": "commons:Leimert Plaza Park 2026 March 03.jpg",
+   "label": "ライマート・パークの広場"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2017年4月15日、土曜日。\n2人の警察官は、この地区の\n見回りの係だったわ。",
+   "img": "commons:LAPD Mission Hills.jpg",
+   "label": "2017年4月15日（土）",
+   "kana": "ニセンジュウナナ'ネン/シガツ/ジュウゴ'ニチ、ドヨ'オビ。フタリノ/ケエサ'ツカンワ、コノ/チ'クノ/ミマワリノ/カカリ/ダ'ッタワ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "地域の人や、お店の人と顔をつないで、\n暮らしの困りごとに応える係なの。",
+   "img": "commons:Documenting Life In Leimert Park (49539702868).jpg",
+   "label": "地域とつながる見回りの係"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "係の名前は、フットビート。\n歩いて見回るという意味だけど、\n2人はパトカーで動いていたわ。",
+   "img": "commons:2001 Ford Crown Victoria PI - LAPD, Panorama Mall Footbeat (Front-Right).jpg",
+   "label": "フットビート係のパトカー（別の地区）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その日の南西署は、とても忙しかったの。\nすでに、殺人事件も起きていたわ。",
+   "img": "commons:Police Line Curb Police Tape 3912300267 8c2b94756f o.jpg",
+   "label": "その日は殺人事件も"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "通報の数が、出せるパトカーの数より\n多いくらいだったのよ。",
+   "img": "commons:Lapd cars.jpg",
+   "label": "通報がパトカーより多い"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "夕方、無線に、強盗の通報が入るの。\n場所は、クレンショーのモールの、\nメイシーズ。",
+   "img": "commons:Baldwin Hills Crenshaw Plaza and neighborhood signage (close).jpg",
+   "label": "クレンショーのモールのメイシーズ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "メイシーズは、アメリカの大きな百貨店よ。\n犯人は、複数だったわ。",
+   "img": "commons:Baldwin Hills Crenshaw Plaza and neighborhood signage (wide).jpg",
+   "label": "百貨店メイシーズ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "無線では、強盗のことを、211と呼ぶの。\nカリフォルニア州の刑法で、\n強盗を決めた条文の番号よ。",
+   "img": "commons:Baldwin Hills Crenshaw Plaza and neighborhood signage (close).jpg",
+   "label": "211＝強盗",
+   "big": "211 強盗",
+   "bf": "reggae",
+   "kana": "ムセンデワ、ゴオトオノ/コトオ、ニイ/イチ/イチ'ト/ヨブノ。カリフォ'ルニアシュウノ/ケ'エホオデ、ゴオトオオ/キメタ/ジョオブンノ/バンゴオヨ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "この通報を聞いたのが、南西署の\nパトロールを率いる、ダベンポート警部。",
+   "img": "commons:LAPD HQ Flags.jpg",
+   "label": "南西署のパトロールの責任者"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "警部は、殺人事件の現場に\n向かうところだったわ。",
+   "img": "commons:Crenshaw Boulevard.jpg",
+   "label": "殺人事件の現場へ向かう途中"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ちょうどメイシーズが見える場所にいて、\n自分が現場に行く、と無線で伝えたの。",
+   "img": "commons:Baldwin Hills Crenshaw Plaza and neighborhood signage (close).jpg",
+   "label": "警部が現場へ向かう"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そのとき、警部は、すぐ右の路地に、\n止まっているパトカーを見つけたの。",
+   "img": "commons:LAPD Crownvic patrol.jpg",
+   "label": "路地に止まっていたパトカー"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "近くに仲間がいるなら、\n心強いのだ。",
+   "img": "commons:LAPD Crownvic patrol.jpg",
+   "label": "近くに仲間が"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、そのパトカーは、通報に答えない。\nそして、バックで路地を出て、\nモールと逆のほうへ曲がっていったわ。",
+   "img": "commons:Crenshaw Slauson intersection.jpg",
+   "label": "モールと逆のほうへ",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "えっ、\n離れていったのだ！？",
+   "img": "commons:Crenshaw Slauson intersection.jpg",
+   "label": "離れていった"
+  },
+  {
+   "type": "title",
+   "sub": "第二層",
+   "t": "聞こえなかった？",
+   "sec": "第二層　返事のない無線",
+   "font": "maru",
+   "x": {
+    "head": "強盗の応援を求める無線に\n返事をしなかった2人は\n公園の音楽のせいにした",
+    "img": [
+     "commons:711 at Maplewood and Western Los Angeles.jpg"
+    ],
+    "bubble": "聞こえなかったのだ？",
+    "who": "z",
+    "post": "上司のゴメス巡査部長は、無線で2人にモールへの応援を求めましたが、返事はありませんでした。その夜、セブン-イレブンの駐車場で理由を聞くと、2人は「公園の音楽がうるさくて聞こえなかった」と答えます。次の日、巡査部長はパトカーの録画を見ることにしました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "署にいた、ゴメス巡査部長も、\nこの騒ぎを、聞いていたの。",
+   "img": "commons:New LAPD Headquarters 2012.jpg",
+   "label": "ゴメス巡査部長　2人の上司"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "巡査部長は、その日の\n2人の、直接の上司よ。",
+   "img": "commons:LAPD Mission Hills.jpg",
+   "label": "2人の直接の上司"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "署の表示板を見ると、2人の車は、\nクレンショーの通りにいる、となっていたわ。",
+   "img": "commons:Crenshaw Boulevard.jpg",
+   "label": "表示板では近くにいる"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "巡査部長は、無線で2人を呼んだの。\nモールに行って、警部を手伝ってくれ、って。",
+   "img": "commons:LAPD on MVA.jpg",
+   "label": "モールへ応援に行ってくれ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "それで、\n2人は行ったのだ？",
+   "img": "commons:LAPD on MVA.jpg",
+   "label": "2人は行った？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "返事は、なかったわ。",
+   "img": "commons:2011 Ford Crown Victoria PI - LAPD (Front-Left).jpg",
+   "label": "返事はなかった",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "通信の係に、返事はあったか聞くと、\n答えは、ひとこと。ノー、だったそうよ。",
+   "img": "commons:2011 Ford Crown Victoria PI - LAPD (Front-Left).jpg",
+   "label": "通信の係の答え「No」"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "代わりに、殺人事件の現場から、\n別のパトカーが、サイレンを鳴らして\nモールへ走ったわ。",
+   "img": "commons:Lapd cars.jpg",
+   "label": "別のパトカーがサイレンで向かった"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "遠くから来た車のほうが、\n先に行ったのだ。",
+   "img": "commons:Lapd cars.jpg",
+   "label": "遠くの車が先に"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その夜、巡査部長は2人と、\nセブン-イレブンの駐車場で会ったの。",
+   "img": "commons:711 at Maplewood and Western Los Angeles.jpg",
+   "label": "セブン-イレブンの駐車場（ロサンゼルス）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "強盗の応援の無線、聞いたか、と聞くと、\n1人は聞いていない、もう1人は、\n警部が行ったのは聞いた、と答えたわ。",
+   "img": "commons:711 at Maplewood and Western Los Angeles.jpg",
+   "label": "無線は聞いたか？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "公園は、音楽がうるさかった。\n特に土曜日は、とね。",
+   "img": "commons:Leimert Plaza Park 2026 March 03.jpg",
+   "label": "「公園は音楽がうるさかった」"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "週末の広場は、\nにぎやかって言ってたのだ。",
+   "img": "commons:Leimert Plaza Park 2026 March 03.jpg",
+   "label": "週末はにぎやか"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "巡査部長も、それには反論できなかったの。\n無線が聞こえる場所にいなさい、\nと注意して、終わりにしたわ。",
+   "img": "commons:711 at Maplewood and Western Los Angeles.jpg",
+   "label": "無線が聞こえる場所にいなさい"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、巡査部長は引っかかっていたの。\n2人が場所を知らせた時刻が、\n警部とほぼ同じだったから。",
+   "img": "commons:Crenshaw Boulevard.jpg",
+   "label": "場所を知らせた時刻が同じ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "次の日、巡査部長は、2人のパトカーの\n録画を見ることにしたわ。",
+   "img": "commons:Inside of a Cop Car (3241206987).jpg",
+   "label": "次の日　パトカーの録画を見る"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ロサンゼルス市警は、2010年ごろから、\nサウスロサンゼルスのパトカー300台に、\n車内のカメラを付けていたの。",
+   "img": "commons:2011 Ford Crown Victoria PI - LAPD (Front-Left).jpg",
+   "label": "2010年　300台に車内カメラ",
+   "kana": "ロサンゼルスシ'ケエワ、ニセンジュウネンゴロカラ、サウスロサンゼルスノ/パトカア/サンビャクダ'イニ、シャナイノ/カ'メラオ/ツケテ/イタノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "前の道だけでなく、\n車の中の声も、録れるのよ。",
+   "img": "commons:Inside of a Cop Car (3241206987).jpg",
+   "label": "車の中の声も録れる"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "車の中の話も、\n全部、残るのだ！？",
+   "img": "commons:Inside of a Cop Car (3241206987).jpg",
+   "label": "車の中の話も残る"
+  },
+  {
+   "type": "title",
+   "sub": "第三層",
+   "t": "カビゴンが出た",
+   "sec": "第三層　録画に残っていた会話",
+   "font": "potta",
+   "x": {
+    "head": "パトカーの録画に\n「カビゴンが出た」\nの声が残っていた",
+    "img": [
+     "doc_snorlax.png"
+    ],
+    "bubble": "判決文に書いてあるのだ",
+    "who": "z",
+    "post": "パトカーの録画には、強盗の無線を聞いた2人が「あの人の手伝いはしたくない」と話し、別の場所にいると知らせたうえで、モールから離れていく様子が残っていました。そして5分後、「カビゴンが出た」。そこから約20分、2人はカビゴンとトゲチックを追いかけます。会話は判決文にそのまま書かれています。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "録画には、2人が無線を聞いて、\n話し合う声が、残っていたの。",
+   "img": "doc_help.png",
+   "label": "判決文　録画でわかったこと"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1人が、いまいる場所を、\nクレンショーの通りと伝えようか、\nモールのそばの角と伝えようか、と聞くの。",
+   "img": "doc_help.png",
+   "label": "どこにいると伝える？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして、少し笑ってから、\n警部のことを、こう言ったわ。",
+   "img": "doc_help.png",
+   "label": "笑ってから"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "あの人の手伝いは、したくない。",
+   "img": "commons:LAPD on MVA.jpg",
+   "label": "判決文の引用",
+   "big": "あの人の手伝いは したくない",
+   "bf": "mincho",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "わざと、\n行かなかったのだ！？",
+   "img": "doc_help.png",
+   "label": "わざと行かなかった"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2人は、モールのそばではなく、\n通りにいると、無線で知らせたの。\nそして、モールから離れたわ。",
+   "img": "doc_help.png",
+   "label": "通りにいると知らせて離れた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そのあと、通信の係から\n2回目の呼び出しが来たとき。",
+   "img": "doc_screwit.png",
+   "label": "2回目の呼び出し"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1人が、メッセージがあるか聞いてみる？\nと言うと、相方は、\n無線を聞いてないと思われたくない、と答えたの。",
+   "img": "doc_screwit.png",
+   "label": "聞いてないと思われたくない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "最初の1人の答えは、こうよ。\nああ、もういいや。",
+   "img": "commons:2011 Ford Crown Victoria PI - LAPD (Front-Left).jpg",
+   "label": "判決文　Aw, screw it.",
+   "big": "ああ、もういいや。",
+   "bf": "fude"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "無線に、\n返事しなかったのだ。",
+   "img": "doc_screwit.png",
+   "label": "返事はしなかった"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それから、5分後。夕方の6時9分ごろ。\nこんな声が、録られていたの。",
+   "img": "doc_snorlax.png",
+   "label": "5分後　午後6時9分ごろ",
+   "kana": "ソレカラ、ゴフンゴ。ユウガタノ/ロ'クジ/キュ'ウフンゴロ。コンナ/コ'エガ、トラレテ/イタノ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "カビゴンが出た。\n46丁目と、ライマート通りの角。",
+   "img": "art:143",
+   "label": "判決文「Snorlax just popped up」",
+   "ans": true,
+   "big": "カビゴンが出た",
+   "bf": "potta",
+   "kana": "カビ'ゴンガ/デ'タ。ヨンジュウロクチョ'オメト、ライマアトドオリノ/カド"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "カビゴン！？\n強盗の、5分後になのだ！？",
+   "img": "art:143",
+   "label": "強盗の5分後に"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "もう1人は、すぐに道順を考えたわ。\nこの通りを下って、クレンショーに上がれば、\nたどり着ける、ってね。",
+   "img": "doc_snorlax.png",
+   "label": "すぐに道順を考えた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして相方が、あと4分しかない。",
+   "img": "commons:LAPD Crownvic patrol.jpg",
+   "label": "判決文「We got four minutes.」",
+   "big": "あと4分",
+   "bf": "reggae",
+   "kana": "ソシテ/アイカタガ、ア'ト/ヨ'ンプンシカ/ナ'イ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "4分って、\n何の時間なのだ？",
+   "img": "art:143",
+   "label": "4分って何？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケモンGOの野生のポケモンは、\n決まった時間がたつと、消えてしまうの。\n消えるまで、あと4分ってことね。",
+   "img": "commons:Pokemon Go (28446147981).jpg",
+   "label": "野生のポケモンは時間で消える"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "わかるのだ。\n珍しいポケモンが出たら、\nみんな走るのだ。",
+   "img": "commons:Pokémon Go players in Anchorage, Alaska.jpg",
+   "label": "珍しいポケモンが出たら"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "当時のポケモンGOでは、カビゴンは、\n珍しいポケモンとして知られていたわ。",
+   "img": "art:143",
+   "label": "珍しかったカビゴン"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "カビゴンに向かう途中で、\nもう1匹、知らせが来るの。",
+   "img": "doc_20min.png",
+   "label": "向かう途中でもう1匹"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "トゲチックが出た。\nクレンショー通りの、50丁目のすぐ南。",
+   "img": "art:176",
+   "label": "トゲチック（金銀のポケモン）",
+   "kana": "トゲ'チックガ/デ'タ。クレンショオドオリノ、ゴジュッチョ'オメノ/ス'グ/ミナミ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "金銀のポケモンが、ポケモンGOに\nたくさん加わったのは、2017年2月。\n事件の、2か月前よ。",
+   "img": "row:art:143|カビゴン;art:176|トゲチック",
+   "label": "2017年2月　金銀のポケモンが追加",
+   "kana": "キ'ンギンノ/ポケモンガ、ポケモンゴ'オニ/タクサン/クワワ'ッタノワ、ニセンジュウナナ'ネン/ニガツ。ジ'ケンノ、ニカゲツ'マエヨ"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "出たばかりの\nポケモンなのだ。",
+   "img": "art:176",
+   "label": "出たばかり"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "カビゴンを捕まえると、\n捕まえた、と声を上げて、\nトゲチックのほうへ向かったの。",
+   "img": "doc_togetic.png",
+   "label": "判決文「Got 'em」"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1人が、逃げるな、逃げるな。\nもう1人は、ハイパーボールで捕まえた。",
+   "img": "doc_togetic.png",
+   "label": "判決文「ultra-balled」"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "こいつ、めちゃくちゃ暴れる。\n……やっと捕まえた。",
+   "img": "art:176",
+   "label": "判決文「fighting the crap out of me」"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "トゲチックは、\nなかなか捕まらないのだ。",
+   "img": "art:176",
+   "label": "なかなか捕まらない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして、こう言ったの。\nみんな、うらやましがるぞ。",
+   "img": "art:176",
+   "label": "判決文「so jealous」",
+   "ans": true,
+   "big": "みんな、 うらやましがるぞ",
+   "bf": "magic"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "帰り道には、今日は新しいポケモンを\n取ってやったぜ、とまで言っていたわ。",
+   "img": "doc_togetic.png",
+   "label": "判決文「I got you a new Pokémon today」"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケモンを追っていたのは、\nおよそ20分。",
+   "img": "commons:Aerial view of Crenshaw Boulevard, Los Angeles County, California.jpg",
+   "label": "判決文　およそ20分",
+   "big": "およそ20分",
+   "bf": "reggae"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "強盗の通報の、\nすぐあとの20分なのだ。",
+   "img": "commons:Baldwin Hills Crenshaw Plaza and neighborhood signage (close).jpg",
+   "label": "強盗のすぐあとの20分"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "判決文の注には、カビゴンは\nいねむりポケモン、と説明まで書いてあるの。",
+   "img": "doc_snorlax.png",
+   "label": "判決文の注「the Sleeping Pokémon」"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "裁判所が、\nカビゴンの分類を書いたのだ。",
+   "img": "art:143",
+   "label": "カビゴン　いねむりポケモン"
+  },
+  {
+   "type": "title",
+   "sub": "第四層",
+   "t": "ゲームではない",
+   "sec": "第四層　2人の言い分と処分",
+   "font": "reggae",
+   "x": {
+    "head": "警官2人の言い分\n「ポケモンGOはゲームではなく\nソーシャルメディアのイベント」",
+    "img": [
+     "doc_board.png"
+    ],
+    "bubble": "苦しいのだ",
+    "who": "z",
+    "post": "懲戒の審査会で、2人はポケモンGOで遊んでいたことを否定しました。「ゲームではなくソーシャルメディアのイベント」「ゲームとして宣伝されていない」「出現を知らせるアプリを見ていただけ」。審査会は全員一致で解雇を勧め、2人は2018年に解雇されました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "巡査部長は、上に報告して、\n刑事が、調べることになったの。",
+   "img": "commons:New LAPD Headquarters 2012.jpg",
+   "label": "刑事による調べ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "刑事は、録画を何度も聞いて、\n2人がゲームをしていたことにも、気づいたわ。",
+   "img": "commons:Inside of a Cop Car (3241206987).jpg",
+   "label": "録画を何度も聞いた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、2人は、ゲームはしていない、\nポケモンGOの話をしていただけ、と答えたの。",
+   "img": "commons:Pokemon GO players in México City.jpg",
+   "label": "ゲームはしていない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ロサンゼルス市警には、ボード・オブ・ライツ\nという、懲戒の審査会があるの。\n警察官のクビを決める、話し合いの場よ。",
+   "img": "commons:LAPD HQ Flags.jpg",
+   "label": "懲戒の審査会"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2人が問われたのは、6つ。\n強盗の通報に行かなかったこと、\n無線に答えなかったこと。",
+   "img": "doc_board.png",
+   "label": "問われた6つのこと"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "巡査部長に、まぎらわしいことを言ったこと、\n刑事にうそを言ったこと、\nパトカーでポケモンGOをしたこと、などよ。",
+   "img": "doc_board.png",
+   "label": "うそ、ポケモンGO　など"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "2人は、\nどう言い訳したのだ？",
+   "img": "doc_board.png",
+   "label": "どう言い訳した？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "応援に行かなかったのは、判断の誤り。\n受け持ちの区域を、出てはいけない\nと思ったから、と言ったわ。",
+   "img": "commons:Baldwin Hills Crenshaw Plaza and neighborhood signage (wide).jpg",
+   "label": "受け持ちの区域を出られない？"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "でも、カビゴンを追って、\n区域の外に出ているのだ。",
+   "img": "commons:Map of the Leimert Park neighborhood of Los Angeles California.jpg",
+   "label": "ライマート・パークの地図"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それも認めたの。区域を出たのは、\n見回りの追加と、この伝説の生き物を\n追いかけるため、だって。",
+   "img": "art:143",
+   "label": "「この伝説の生き物を追うため」"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "カビゴンが、\n伝説の生き物なのだ！？",
+   "img": "art:143",
+   "label": "伝説の生き物？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ゲームのことは、こう言ったの。\nポケモンGOは、ゲームではなく、\nソーシャルメディアのイベントだ。",
+   "img": "commons:GER Oberhausen Centro PokemonGo 02.jpg",
+   "label": "「ソーシャルメディアのイベント」",
+   "big": "ゲームではなく イベント",
+   "bf": "mincho"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "もう1人は、ゲームとして\n宣伝されていないから、\nゲームだとは思っていない、とね。",
+   "img": "commons:Pokemon Go (28446147981).jpg",
+   "label": "「ゲームとして宣伝されていない」"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "ポケモンGOは、どう見ても\nゲームなのだ……。",
+   "img": "commons:Pokemon Go (28446147981).jpg",
+   "label": "どう見てもゲーム"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "捕まえた、はアプリで画像を撮ったこと。\n暴れる、は、写真を撮るときに\nたまにポケモンが暴れること、だって。",
+   "img": "art:176",
+   "label": "「写真を撮るとき暴れる」"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "審査会の判断は、全員一致。\n6つのうち、5つで、2人の非を認めたわ。",
+   "img": "doc_board.png",
+   "label": "判決文　審査会は全員一致"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "審査会は、2人の言葉を、\n不誠実で、人をあざむくもの、と書いたの。",
+   "img": "doc_board.png",
+   "label": "「不誠実で人をあざむく」"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "勤務中のゲームは、市民の信頼を裏切る、\n恥ずかしい行い、とまで言われたわ。",
+   "img": "doc_board.png",
+   "label": "「市民の信頼を裏切る」"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "審査会は、クビを勧めて、\n本部長がそれを受け入れたの。\n2人は、2018年に解雇されたわ。",
+   "img": "commons:New LAPD Headquarters 2012.jpg",
+   "label": "2018年　解雇",
+   "ans": true,
+   "big": "2018年 解雇",
+   "bf": "mincho",
+   "kana": "シ'ンサカイワ、ク'ビオ/ススメテ、ホンブ'チョオガ/ソレオ/ウケイレタノ。フタリワ、ニセンジュウハチ'ネンニ/カイコ/サレタワ"
+  },
+  {
+   "type": "title",
+   "sub": "最深層",
+   "t": "録音はプライバシーか",
+   "sec": "最深層　車内の録音は使えるのか",
+   "font": "train",
+   "x": {
+    "head": "クビになった警官2人\n「車内の録音は私的な会話」\nと訴えて控訴審でも負けた",
+    "img": [
+     "doc_preposterous.png"
+    ],
+    "bubble": "ばかげている、なのだ",
+    "who": "z",
+    "post": "2人は「車内のカメラは犯罪の記録のための道具で、職員同士の私的な会話を見張るためではない」という市警の決まりを持ち出し、解雇の取り消しを求めました。2022年1月7日、カリフォルニア州の控訴裁判所は「重大な非行の証拠を、たまたま録れたからといって無視しろというのはばかげている」と退けました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2人は、解雇の取り消しを求めて、\n裁判所に訴えたの。",
+   "img": "commons:Stanley Mosk Courthouse.jpg",
+   "label": "ロサンゼルス郡の上級裁判所（本庁舎）"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "あの録画が\nある以上、勝てないのだ。",
+   "img": "commons:Inside of a Cop Car (3241206987).jpg",
+   "label": "録画がある以上"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "だから2人は、録画そのものを、\n使ってはいけない、と言ったの。",
+   "img": "commons:Inside of a Cop Car (3241206987).jpg",
+   "label": "録画を使ってはいけない？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "車内のカメラを入れたとき、\n市警は、決まりにこう書いていたわ。",
+   "img": "commons:2011 Ford Crown Victoria PI - LAPD (Front-Left).jpg",
+   "label": "カメラを入れたときの決まり"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "カメラは、犯罪を記録するための道具。\n職員どうしの、私的な会話を\n見張るためのものではない。",
+   "img": "commons:Inside of a Cop Car (3241206987).jpg",
+   "label": "特別命令45号",
+   "big": "私的な会話を 見張るためではない",
+   "bf": "mincho"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "それなら、2人の\n言う通りな気もするのだ。",
+   "img": "commons:Inside of a Cop Car (3241206987).jpg",
+   "label": "2人の言う通り？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、その6年後に、市警は\nもう1つ、決まりを出していたの。",
+   "img": "commons:LAPD HQ Flags.jpg",
+   "label": "6年後の新しい決まり"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "たまたま録れた私的な会話でも、\n犯罪や、ひどい非行の証拠になるなら、\n使ってよい、ってね。",
+   "img": "commons:LAPD HQ Flags.jpg",
+   "label": "ひどい非行の証拠なら使える"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2人は、カリフォルニア州の刑法の、\n盗み聞きの禁止にも反する、と訴えたわ。",
+   "img": "commons:USA California location map.svg",
+   "label": "刑法の盗み聞きの禁止"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それに、セブン-イレブンでの話は、\n弁護する人を呼べない取り調べだった、とも。",
+   "img": "commons:711 at Maplewood and Western Los Angeles.jpg",
+   "label": "弁護する人のいない取り調べ？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "まず、ロサンゼルスの裁判所が、\n訴えを退けたの。",
+   "img": "commons:Stanley Mosk Courthouse.jpg",
+   "label": "1つめの裁判所は退けた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2人は、さらに上の、\nカリフォルニア州の控訴裁判所に訴えたわ。",
+   "img": "commons:California Courts of Appeal district map.svg",
+   "label": "カリフォルニア州の控訴裁判所の地区"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "判決は、2022年1月7日。\n事件から、5年近くたっていたわ。",
+   "img": "doc_caption.png",
+   "label": "判決文の表紙　2022年1月7日",
+   "kana": "ハンケツワ、ニセンニジュウニ'ネン/イチガツ/ナノカ。ジ'ケンカラ、ゴネンチカク/タ'ッテ/イタワ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "答えは、解雇はそのまま。\n2人の負けよ。",
+   "img": "commons:Ronald Reagan State Building, North Tower.jpg^commons:Ronald Reagan State Office Building.jpg",
+   "label": "控訴棄却　解雇はそのまま",
+   "ans": true,
+   "big": "解雇は そのまま",
+   "bf": "fude"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "裁判所は、こう書いたわ。",
+   "img": "doc_preposterous.png",
+   "label": "判決文の一節"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ひどい非行の証拠を、たまたま録れたから\nというだけで、見なかったことにしろ、\nというのは、ばかげている。",
+   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "label": "判決文「preposterous」",
+   "big": "ばかげている",
+   "bf": "mincho"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "録画のおかげで、\n本当のことがわかったのだ。",
+   "img": "commons:Inside of a Cop Car (3241206987).jpg",
+   "label": "録画でわかった本当のこと"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "盗み聞きの話は、あとから出したので\n認められなかったの。刑法が禁じるのは、\nわざと盗み聞きすること、とも書いたわ。",
+   "img": "commons:Ronald Reagan State Building, North Tower.jpg^commons:Ronald Reagan State Office Building.jpg",
+   "label": "控訴裁判所がある州の庁舎"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "セブン-イレブンでの話も、\nふつうの上司の注意で、\n取り調べではない、と判断したの。",
+   "img": "commons:711 at Maplewood and Western Los Angeles.jpg",
+   "label": "ふつうの上司の注意"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2人の弁護士は、目的が正しくても、\n手段は正当化されない、と残念がったわ。",
+   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "label": "弁護士「目的は手段を正当化しない」"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "録られる側の気持ちも、\nちょっとだけ、わかるのだ。",
+   "img": "commons:Inside of a Cop Car (3241206987).jpg",
+   "label": "録られる側の気持ち"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこは、大事な問いよね。\nだから裁判所も、私的な会話を見張らない、\nという決まり自体は、否定していないの。",
+   "img": "commons:New LAPD Headquarters 2012.jpg",
+   "label": "私的な会話を見張らない決まり"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2023年10月、ロサンゼルス市警は、\nこの日の車内の映像を、公開したわ。",
+   "img": "commons:LAPD Crownvic patrol.jpg",
+   "label": "2023年10月　映像を公開",
+   "kana": "ニセンニジュウサ'ンネン/ジュウガツ、ロサンゼルスシ'ケエワ、コノ/ヒ'ノ/シャナイノ/エ'エゾオオ、コオカイ/シ'タワ"
+  },
+  {
+   "w": "m",
+   "face": "think",
+   "t": "今日の答え。2人が負けたのは、\nポケモンで遊んだから、だけではないの。",
+   "img": "row:art:143|カビゴン;art:176|トゲチック",
+   "label": "今日の答え",
+   "sec": "まとめ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "応援に行かないと決めて、\nいる場所をごまかして、うそをついた。\nそれが全部、録音に残っていたからよ。",
+   "img": "doc_help.png",
+   "label": "全部、録音に残っていた"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "カビゴンは捕まえたけど、\n仕事は、なくしたのだ。",
+   "img": "art:143",
+   "label": "カビゴンは捕まえた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "強盗の現場には、\nほかのパトカーが向かったわ。",
+   "img": "commons:Lapd cars.jpg",
+   "label": "現場にはほかのパトカーが"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "ボクは、ポケモンGOは、\n昼休みだけにするのだ。",
+   "img": "commons:Pokemon Go (28446147981).jpg",
+   "label": "ポケモンGOは昼休みに"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それがいいわ。\nカビゴンは、逃げても、また出るもの。",
+   "img": "art:143",
+   "label": "カビゴンはまた出る"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "今日の採掘はここまでなのだ。\nチャンネル登録も、よろしくなのだ。",
+   "img": "commons:Leimert Plaza Park 2026 March 03.jpg",
+   "label": "ライマート・パークの広場"
+  },
+  {
+   "type": "ed"
+  }
+ ]
+}
