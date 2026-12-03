@@ -710,7 +710,7 @@
    "w": "m",
    "face": "normal",
    "t": "判決文の注には、カビゴンは\nいねむりポケモン、と説明まで書いてあるの。",
-   "img": "doc_snorlax.png",
+   "img": "doc_note3.png",
    "label": "判決文の注「the Sleeping Pokémon」"
   },
   {
@@ -740,7 +740,7 @@
    "w": "m",
    "face": "normal",
    "t": "巡査部長は、上に報告して、\n刑事が、調べることになったの。",
-   "img": "commons:New LAPD Headquarters 2012.jpg",
+   "img": "commons:LAPD Mission Hills.jpg",
    "label": "刑事による調べ"
   },
   {
@@ -917,7 +917,7 @@
    "w": "m",
    "face": "normal",
    "t": "車内のカメラを入れたとき、\n市警は、決まりにこう書いていたわ。",
-   "img": "commons:2011 Ford Crown Victoria PI - LAPD (Front-Left).jpg",
+   "img": "doc_special45.png",
    "label": "カメラを入れたときの決まり"
   },
   {
@@ -947,7 +947,7 @@
    "w": "m",
    "face": "normal",
    "t": "たまたま録れた、私的な会話でも、\n犯罪や、ひどい非行の証拠になるなら、\n使ってよい、ってね。",
-   "img": "commons:LAPD HQ Flags.jpg",
+   "img": "doc_notice.png",
    "label": "ひどい非行の証拠なら使える"
   },
   {
@@ -1054,7 +1054,7 @@
    "w": "m",
    "face": "normal",
    "t": "そこは、大事な問いよね。\nだから裁判所も、私的な会話を見張らないという\n決まり自体は、否定していないの。",
-   "img": "commons:New LAPD Headquarters 2012.jpg",
+   "img": "doc_special45.png",
    "label": "私的な会話を見張らない決まり"
   },
   {
