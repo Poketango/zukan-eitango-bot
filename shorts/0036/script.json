@@ -1,0 +1,76 @@
+{
+ "no": 36,
+ "title": "強盗の応援に行かず、警官2人はカビゴンを追いかけた。【ポケモン雑学採掘場】",
+ "hook": [
+  "強盗の5分後",
+  "カビゴンが出た"
+ ],
+ "hl": "カビゴンが出た",
+ "lead": "2017年4月15日、ロサンゼルス市警の警察官2人は、モールの強盗の応援を求める無線に答えず、その約5分後にカビゴンを追いかけ始めた。パトカーの車内の録画に会話が残り、2人は解雇された。会話はカリフォルニア州の控訴裁判所の判決文（2022年1月7日、B307412）に書き写されている。",
+ "video": "Xt-SZ12YZYo",
+ "experiment": "冒頭=B驚きから／タイトル=S言い切り",
+ "lines": [
+  {
+   "w": "m",
+   "t": "強盗の通報の5分後、\n警官2人は、カビゴンを\n追いかけていたの",
+   "img": "art:143",
+   "cap": "2017年　ロサンゼルス"
+  },
+  {
+   "w": "z",
+   "t": "警官が、\nカビゴンを！？",
+   "img": "art:143",
+   "cap": "カビゴン",
+   "face": "shock"
+  },
+  {
+   "w": "m",
+   "t": "モールのメイシーズで、\n強盗の通報が入ったの",
+   "img": "commons:Baldwin Hills Crenshaw Plaza and neighborhood signage (close).jpg",
+   "cap": "クレンショーのモール"
+  },
+  {
+   "w": "m",
+   "t": "上司が無線で、\n応援に行ってと\n呼んだのに、返事なし",
+   "img": "commons:LAPD Crownvic patrol.jpg",
+   "cap": "返事のない無線"
+  },
+  {
+   "w": "m",
+   "t": "パトカーの録画には、\nあの人の手伝いは\nしたくない、の声",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/023/doc_help.png",
+   "cap": "判決文の一節"
+  },
+  {
+   "w": "m",
+   "t": "そして5分後。\nカビゴンが出た、\nあと4分しかない",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/023/doc_snorlax.png",
+   "cap": "判決文「Snorlax」",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "完全に、\n遊んでいるのだ……",
+   "img": "art:176",
+   "cap": "トゲチックも追った",
+   "face": "sad"
+  },
+  {
+   "w": "m",
+   "t": "2人は2018年に\nクビになったわ",
+   "img": "commons:New LAPD Headquarters 2012.jpg",
+   "cap": "ロサンゼルス市警"
+  },
+  {
+   "w": "m",
+   "t": "その日の録音の中身は、\n本編で掘ったわ",
+   "img": "web:https://i.ytimg.com/vi/Xt-SZ12YZYo/maxresdefault.jpg^web:https://i.ytimg.com/vi/Xt-SZ12YZYo/hqdefault.jpg^commons:LAPD Crownvic patrol.jpg"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/Xt-SZ12YZYo/maxresdefault.jpg^web:https://i.ytimg.com/vi/Xt-SZ12YZYo/hqdefault.jpg^commons:LAPD Crownvic patrol.jpg",
+   "face": "happy"
+  }
+ ]
+}
