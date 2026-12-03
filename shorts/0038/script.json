@@ -1,0 +1,70 @@
+{
+ "no": 38,
+ "title": "カビゴンを追ってクビになった警官の裁判、裁判所が書いた強い一言。【ポケモン雑学採掘場】",
+ "hook": [
+  "車内の録音は",
+  "私的な会話？"
+ ],
+ "hl": "私的な会話？",
+ "lead": "カビゴンを追って解雇されたロサンゼルス市警の2人は、パトカーの車内の録音は「職員どうしの私的な会話」で、懲戒に使ってはいけないと訴えた。2022年1月7日、カリフォルニア州の控訴裁判所は、ひどい非行の証拠をたまたま録れたからといって無視しろというのは「ばかげている（preposterous）」と書き、解雇を支持した。",
+ "video": "Xt-SZ12YZYo",
+ "experiment": "冒頭=B驚きから／タイトル=T続き",
+ "lines": [
+  {
+   "w": "m",
+   "t": "車内の録音は、\n私的な会話だから使えない。\nクビの警官はそう訴えたの",
+   "img": "commons:Inside of a Cop Car (3241206987).jpg",
+   "cap": "パトカーの中のカメラ"
+  },
+  {
+   "w": "z",
+   "t": "録音が使えないなら、\n勝てるのだ？",
+   "img": "commons:Inside of a Cop Car (3241206987).jpg",
+   "cap": "使えない？",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "録音には、強盗の応援に\n行かず、カビゴンを\n追う会話が残っていたの",
+   "img": "art:143",
+   "cap": "2017年　ロサンゼルス"
+  },
+  {
+   "w": "m",
+   "t": "警察の決まりには、\n私的な会話を見張らない、\nと書いてあったわ",
+   "img": "commons:New LAPD Headquarters 2012.jpg",
+   "cap": "カメラの決まり"
+  },
+  {
+   "w": "m",
+   "t": "でも、2022年。\n控訴裁判所は\nこう書いたの",
+   "img": "commons:Ronald Reagan State Building, North Tower.jpg^commons:Ronald Reagan State Office Building.jpg",
+   "cap": "カリフォルニア州の控訴裁判所"
+  },
+  {
+   "w": "m",
+   "t": "たまたま録れたから\n見なかったことにしろ、\nは、ばかげている",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/023/doc_preposterous.png",
+   "cap": "判決文「preposterous」",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "ばかげている、\nって書いたのだ！？",
+   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "cap": "解雇はそのまま",
+   "face": "surprise"
+  },
+  {
+   "w": "m",
+   "t": "その日の録音の中身は、\n本編で掘ったわ",
+   "img": "web:https://i.ytimg.com/vi/Xt-SZ12YZYo/maxresdefault.jpg^web:https://i.ytimg.com/vi/Xt-SZ12YZYo/hqdefault.jpg^commons:LAPD Crownvic patrol.jpg"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/Xt-SZ12YZYo/maxresdefault.jpg^web:https://i.ytimg.com/vi/Xt-SZ12YZYo/hqdefault.jpg^commons:LAPD Crownvic patrol.jpg",
+   "face": "happy"
+  }
+ ]
+}
