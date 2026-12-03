@@ -19,15 +19,15 @@
   "pre_size": 62,
   "back": "commons:Lapd cars.jpg",
   "photo": "commons:LAPD Crownvic patrol.jpg",
-  "photo_label": "ロサンゼルス市警のパトカー",
+  "photo_label": "LAPDのパトカー",
   "chara": null,
   "sticker": {
    "img": "art:143",
-   "h": 300,
-   "x": 470,
-   "y": 400
+   "h": 250,
+   "x": 560,
+   "y": 455
   },
-  "big_w": 640
+  "big_w": 600
  },
  "lines": [
   {

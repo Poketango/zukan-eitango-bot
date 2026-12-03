@@ -290,8 +290,8 @@ script = {
     "neta": "強盗の応援要請を無視してカビゴンを追ったロサンゼルスの警察官2人が解雇された",
     "thumb": {"layout": "v2", "pre": "ロサンゼルス市警の2人", "big": ["強盗より", "カビゴン"], "hl": 1, "hl_color": "yellow",
               "fonts": ["mincho", "potta"], "pre_font": "maru", "pre_size": 62, "back": CARS_NIGHT,
-              "photo": CAR, "photo_label": "ロサンゼルス市警のパトカー", "chara": None,
-              "sticker": {"img": "art:143", "h": 300, "x": 470, "y": 400}, "big_w": 640},
+              "photo": CAR, "photo_label": "LAPDのパトカー", "chara": None,
+              "sticker": {"img": "art:143", "h": 250, "x": 560, "y": 455}, "big_w": 600},
     "lines": L,
 }
 BIGPHOTO = {D_SNOR: CAR, D_HELP: CAR_STREET, D_SCREW: CAR2, D_TOGE: TOGETIC, D_20: CREN_AIR, D_CAP: REAGAN, D_PRE: GAVEL}
