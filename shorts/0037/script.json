@@ -1,0 +1,75 @@
+{
+ "no": 37,
+ "title": "クビになった警官は「ポケモンGOはゲームではない」と言い張った。【ポケモン雑学採掘場】",
+ "hook": [
+  "ポケモンGOは",
+  "ゲームではない"
+ ],
+ "hl": "ゲームではない",
+ "lead": "2017年、強盗の応援に行かずにカビゴンとトゲチックを追ったロサンゼルス市警の警察官2人は、懲戒の審査会で「ポケモンGOはゲームではなくソーシャルメディアのイベント」「ゲームとして宣伝されていない」と言い、遊んでいたことを否定した。審査会は全員一致で解雇を勧めた（判決文 B307412）。",
+ "video": "Xt-SZ12YZYo",
+ "experiment": "冒頭=A今まで／タイトル=S言い切り",
+ "lines": [
+  {
+   "w": "m",
+   "t": "ポケモンGOって、\nゲームかしら？",
+   "img": "commons:Pokemon Go (28446147981).jpg",
+   "cap": "ポケモンGO"
+  },
+  {
+   "w": "z",
+   "t": "どう見ても、\nゲームなのだ",
+   "img": "commons:Pokemon Go (28446147981).jpg",
+   "cap": "ゲーム？",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "それを、ゲームじゃないと\n言い張った警官が\nいたのよ",
+   "img": "commons:LAPD Crownvic patrol.jpg",
+   "cap": "ロサンゼルス市警",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "t": "強盗の応援に行かず、\nカビゴンを追ったことが、\n録画でばれた2人よ",
+   "img": "art:143",
+   "cap": "2017年4月"
+  },
+  {
+   "w": "m",
+   "t": "ポケモンGOは、\nソーシャルメディアの\nイベントだ",
+   "img": "commons:GER Oberhausen Centro PokemonGo 02.jpg",
+   "cap": "言い分1"
+  },
+  {
+   "w": "m",
+   "t": "ゲームとして\n宣伝されていないから、\nゲームではない",
+   "img": "commons:Pokemon Go (28446147981).jpg",
+   "cap": "言い分2"
+  },
+  {
+   "w": "z",
+   "t": "苦しいのだ……",
+   "img": "art:176",
+   "face": "sad"
+  },
+  {
+   "w": "m",
+   "t": "審査会は全員一致で、\nクビを勧めたわ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/023/doc_board.png",
+   "cap": "判決文　審査会の判断"
+  },
+  {
+   "w": "m",
+   "t": "その日の録音の中身は、\n本編で掘ったわ",
+   "img": "web:https://i.ytimg.com/vi/Xt-SZ12YZYo/maxresdefault.jpg^web:https://i.ytimg.com/vi/Xt-SZ12YZYo/hqdefault.jpg^commons:LAPD Crownvic patrol.jpg"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/Xt-SZ12YZYo/maxresdefault.jpg^web:https://i.ytimg.com/vi/Xt-SZ12YZYo/hqdefault.jpg^commons:LAPD Crownvic patrol.jpg",
+   "face": "happy"
+  }
+ ]
+}
