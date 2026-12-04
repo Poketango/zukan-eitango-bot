@@ -35,6 +35,9 @@ def ease(x):
 
 
 # ---------- 読み上げ ----------
+KANA_FAIL = []   # kana が読めなかった行（第021回の無音の原因）
+
+
 def tts(line, speaker):
     """kana（AquesTalk風の読みとアクセント）があればそれで読む。エンジンが無ければ None"""
     vv = P.VV
@@ -51,7 +54,13 @@ def tts(line, speaker):
             if k2 != q.get("kana", ""): kana = k2
             for s in yomi.issues(vv, text, k2): print("【読みの要確認】", text.replace("\n", ""), "|", k2, "|", s)
         if kana:
-            q["accent_phrases"] = json.loads(req("/accent_phrases?" + urllib.parse.urlencode({"text": kana, "speaker": speaker, "is_kana": "true"})))
+            # 2026-12-04 第021回で冒頭などの声が抜けた。kana の書式が崩れていると（句にアクセント記号 ' が無い、「。」がある）
+            # エンジンが拒否し、以前はここで行ごと無音になっていた。今は kana を諦めて元の読みで必ず声を出す。
+            try:
+                q["accent_phrases"] = json.loads(req("/accent_phrases?" + urllib.parse.urlencode({"text": kana, "speaker": speaker, "is_kana": "true"})))
+            except Exception as e:
+                KANA_FAIL.append((text.replace("\n", ""), kana, repr(e)[:80]))
+                print("【kana が読めないので元の読みで出す】", text.replace("\n", ""), "|", kana, "|", repr(e)[:80])
         q.update(speedScale=SPEED, outputSamplingRate=SR, volumeScale=1.25, prePhonemeLength=0.05, postPhonemeLength=0.12)
         yomi.set_pauses(q, text, SPEED)            # 2026-11-20 読点の間は短く、文の切れ目は長く
         wav = req(f"/synthesis?speaker={speaker}", json.dumps(q).encode())

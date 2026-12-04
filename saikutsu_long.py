@@ -810,6 +810,13 @@ def build(d, out_dir):
         k = fixed_kana(ln, style_id(ln))
         if k: FIXLOG.append(f"{len(vs)}\t{k}")
         vs.append(SS.tts(dict(ln, kana=k) if k else ln, style_id(ln)))
+    # 2026-12-04 声の出なかった行があれば、無音のまま動画を作らずに止める（第021回は約30行が無音のまま公開された）
+    mute = [i for i, ln in enumerate(L) if ln.get("type") not in ("title", "ed") and ln.get("t") and vs[i] is None]
+    if SS.KANA_FAIL:
+        open(os.path.join(out_dir, "kana_fail.txt"), "w", encoding="utf-8").write("\n".join("\t".join(x) for x in SS.KANA_FAIL))
+    if mute:
+        open(os.path.join(out_dir, "mute_lines.txt"), "w", encoding="utf-8").write("\n".join(str(i) for i in mute))
+        raise SystemExit(f"声が出なかった行が {len(mute)} 行ある: {mute[:20]}")
     segs, voices, total = durations(L, vs)
     os.makedirs("_l", exist_ok=True); parts = []
     for k, (i, dur, talk) in enumerate(segs):
