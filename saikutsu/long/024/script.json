@@ -193,15 +193,15 @@
    "w": "z",
    "face": "surprise",
    "t": "1兆なんて、\n想像もつかないのだ。",
-   "img": "commons:U.S. hundred dollar bill, 1999.jpg",
+   "img": "commons:US Capitol July 2020.jpg",
    "label": "1兆2千億ドル"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "とにかく急いで配るために、\n審査は、申請した人の\n自己申告に頼ったの。",
-   "img": "commons:Euphorbia Kava Bar closed New Orleans March 2020 - sign in door.jpg",
-   "label": "急いで配るための自己申告"
+   "img": "commons:SARS-CoV-2 (CDC-23312).png",
+   "label": "新型コロナウイルス（アメリカ疾病予防管理センターの図）"
   },
   {
    "w": "m",
@@ -214,7 +214,7 @@
    "w": "m",
    "face": "normal",
    "t": "税金の申告書を出すことも、\n求められなかったの。",
-   "img": "commons:Euphorbia Kava Bar closed New Orleans March 2020 - sign in door.jpg",
+   "img": "commons:U.S. hundred dollar bill, 1999.jpg",
    "label": "税金の申告書もいらなかった"
   },
   {
@@ -468,6 +468,13 @@
    "t": "2021年10月、男は罪を認めたわ。",
    "img": "commons:Federal Building and US Courthouse, Dublin, GA, US.jpg",
    "label": "ダブリンの連邦の建物と裁判所"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "調べたのは、FBIと、\n中小企業庁を見張る役所よ。",
+   "img": "commons:Seal of the US Small Business Administration Office of Inspector General.svg",
+   "label": "FBIと監察総監室が捜査"
   },
   {
    "w": "m",
@@ -857,7 +864,7 @@
    "w": "m",
    "face": "normal",
    "t": "その男の刑は、6年あまり。\n金額は45倍以上でも、\n刑は2倍ほどなのよ。",
-   "img": "commons:Lamborghini Huracan Evo, GIMS 2019, Le Grand-Saconnex (GIMS1010).jpg",
+   "img": "commons:Cell Alcatraz Federal Prison.JPG",
    "label": "390万ドルで6年あまり"
   },
   {
@@ -915,9 +922,23 @@
   {
    "w": "m",
    "face": "normal",
-   "t": "そうね。そのリザードンは、\n今は、国のものよ。",
+   "t": "そうね。そのリザードンは、\n国に没収されたわ。",
    "img": "web:https://images.pokemontcg.io/base1/4_hires.png^art:6",
    "label": "カードは国に没収"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "そのカードは、\nそのあと、どうなったのだ？",
+   "img": "web:https://images.pokemontcg.io/base1/4_hires.png^art:6",
+   "label": "カードのその後は？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこまでは、発表されていないの。\n司法省の発表には、没収を、資産を取り戻す係が\n受け持ったとだけ、書いてあるわ。",
+   "img": "doj_charizard.png",
+   "label": "カードの没収に同意（司法省の発表）"
   },
   {
    "w": "z",
