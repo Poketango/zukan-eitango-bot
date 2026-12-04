@@ -200,7 +200,8 @@ class Short:
         im = Image.new("RGBA", (VW, 430), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
         d.rounded_rectangle([40, 34, 400, 92], 29, fill=(20, 16, 12, 230))
         d.text((220, 63), "ポケモン雑学採掘場", font=font(F_SMALL, 34), fill=(255, 214, 90), anchor="mm")
-        pre, l1, l2 = self.s["hook"]; hl = self.s.get("hl", "")
+        hk = list(self.s["hook"]); hk = [""] * (3 - len(hk)) + hk if len(hk) < 3 else hk[:3]   # 2つだけの見出し（前置きなし）も描けるように（2026-12-05、0034〜0038 で落ちた）
+        pre, l1, l2 = hk; hl = self.s.get("hl", "")
         stroked(d, (VW // 2, 150), pre, font(F_SMALL, 52), (255, 214, 90), 8, (0, 0, 0))
         for i, (txt, y) in enumerate(((l1, 250), (l2, 360))):
             f = font(F_HOOK, 96)
