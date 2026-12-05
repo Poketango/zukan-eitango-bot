@@ -10,6 +10,7 @@
 #     csearch:検索語      コモンズの画像検索の1件目
 #     row:A|札;B|札      画像を横に並べる（「>」で区切ると矢印でつなぐ）。A は上の書き方
 #     table:左=右;左=右   文字の表（技・持ち物・用語の説明用）
+#     rel:A=画像|札@x,y;B=画像|札@x,y;A>B:矢印の言葉   人と物の関係の図（裁判の原告・被告・お金の流れなど。x,y は中心の位置の割合）
 #     tiers:強調する階級  Smogon の階級の階段の図
 #     sil:A              A を黒いシルエットにして「？」を重ねる（答えを言う前）
 #     ファイル名          台本と同じフォルダの画像
@@ -152,6 +153,60 @@ def fig_row(spec):
     return im
 
 
+def fig_rel(spec):
+    """関係の図（2026-12-05 プロデューサーの依頼「裁判の話は関係性が複雑になりがち。対応図を作れると見やすい」）。
+    rel:A=画像|札@x,y;B=画像|札@x,y;A>B:矢印の言葉 。画像の書き方は img と同じ。札は「　」（全角の空白）で2行に分けられる"""
+    W, H = 1800, 1100
+    nodes, edges = {}, []
+    for e in [e for e in spec.split(";") if e]:
+        if "=" in e.split("|")[0] and "@" in e:
+            nid, _, rest = e.partition("="); ref_lab, _, pos = rest.rpartition("@")
+            ref, _, lab = ref_lab.partition("|"); x, y = [float(v) for v in pos.split(",")]
+            nodes[nid] = (load(ref), lab, int(x * W), int(y * H))
+        else:
+            ab, _, txt = e.partition(":"); a, _, b = ab.partition(">"); edges.append((a, b, txt))
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    BW, BH = 460, 290                     # 画像の箱
+    def box(n):
+        _, lab, cx, cy = nodes[n]; nl = len(lab.split("　")) if lab else 0
+        return cx - BW // 2, cy - BH // 2 - 30, cx + BW // 2, cy + BH // 2 + 30 + 52 * nl
+    for a, b, txt in edges:               # 矢印（箱のふちから箱のふちへ）
+        _, _, ax, ay = nodes[a]; _, _, bx, by = nodes[b]
+        ang = math.atan2(by - ay, bx - ax)
+        def edge(n, sgn):
+            x0, y0, x1, y1 = box(n); cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+            hw, hh = (x1 - x0) / 2 + 14, (y1 - y0) / 2 + 14
+            t = min(hw / max(abs(math.cos(ang)), 1e-6), hh / max(abs(math.sin(ang)), 1e-6))
+            return cx + sgn * t * math.cos(ang), cy + sgn * t * math.sin(ang)
+        sx, sy = edge(a, 1); ex, ey = edge(b, -1)
+        if any(e2[0] == b and e2[1] == a for e2 in edges):       # 行きと帰りの矢印は左右にずらして重ねない
+            ox, oy = -math.sin(ang) * 46, math.cos(ang) * 46
+            sx, sy, ex, ey = sx + ox, sy + oy, ex + ox, ey + oy
+        L = 78; bx, by = ex - L * 0.8 * math.cos(ang), ey - L * 0.8 * math.sin(ang)     # 矢じりの付け根まで線を引く
+        d.line([(sx, sy), (bx, by)], fill=(0, 0, 0, 255), width=24)
+        d.line([(sx, sy), (bx, by)], fill=(255, 214, 90, 255), width=14)
+        p1 = (ex - L * math.cos(ang - 0.45), ey - L * math.sin(ang - 0.45)); p2 = (ex - L * math.cos(ang + 0.45), ey - L * math.sin(ang + 0.45))
+        d.polygon([(ex, ey), p1, p2], fill=(255, 214, 90, 255), outline=(0, 0, 0, 255), width=6)
+        if txt:
+            f = font(F_SUB, 46); mx, my = (sx + ex) / 2, (sy + ey) / 2
+            tw = d.textlength(txt, font=f)
+            d.rounded_rectangle([mx - tw / 2 - 18, my - 36, mx + tw / 2 + 18, my + 36], 14, fill=(150, 30, 30, 240), outline=(255, 255, 255, 255), width=4)
+            d.text((mx, my), txt, font=f, fill=(255, 255, 255), anchor="mm")
+    for n, (src, lab, cx, cy) in nodes.items():
+        x0, y0, x1, y1 = box(n)
+        d.rounded_rectangle([x0, y0, x1, y1], 22, fill=(250, 244, 230, 245), outline=(0, 0, 0, 255), width=6)
+        if src is not None:
+            s = min((BW - 30) / src.width, (BH - 10) / src.height); w, h = int(src.width * s), int(src.height * s)
+            pic = src.resize((w, h), Image.LANCZOS); im.paste(pic, (cx - w // 2, y0 + 20 + (BH - 10 - h) // 2), pic)
+        for k, ln in enumerate(lab.split("　") if lab else []):
+            f = font(F_SUB, 44)
+            while d.textlength(ln, font=f) > BW - 24 and f.size > 26: f = font(F_SUB, f.size - 2)
+            d.text((cx, y0 + BH + 40 + 52 * k), ln, font=f, fill=(40, 30, 20), anchor="mm")
+    bb = im.getchannel("A").getbbox()                 # 余白を切り落とす（2つだけの図で下半分が空くため）
+    if bb: im = im.crop((max(0, bb[0] - 20), max(0, bb[1] - 20), min(W, bb[2] + 20), min(H, bb[3] + 20)))
+    return im
+
+
 def fig_table(spec):
     rows = [r.split("=", 1) for r in spec.split(";")]
     f1, f2 = font(F_SUB, 60), font(F_SMALL, 56)
@@ -236,6 +291,7 @@ def load(ref):
             elif kind == "csearch": im = csearch(arg)
             elif kind == "row": im = fig_row(arg)
             elif kind == "table": im = fig_table(arg)
+            elif kind == "rel": im = fig_rel(arg)
             elif kind == "tiers": im = fig_tiers(arg)
             elif kind == "sil": im = fig_sil(arg)
             elif kind == "paper": im = fig_paper(arg)

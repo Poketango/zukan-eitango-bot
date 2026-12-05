@@ -34,9 +34,9 @@
    "w": "m",
    "face": "normal",
    "t": "ポケモンGOのせいで、\n家の庭に知らない人が押しかけた。",
-   "img": "commons:Backyard of New Jersey suburban house in Autumn 20121021 152943.jpg",
+   "img": "commons:Callinstraße Ecke Hahnenstraße in Hannover, Pokémon Go-Spielende.jpg",
    "sec": "ポケモン雑学採掘場",
-   "label": "アメリカの家の庭（ニュージャージー州）"
+   "label": "ポケモンGOに集まる人たち（ドイツ・ハノーファー）"
   },
   {
    "w": "m",
@@ -52,7 +52,7 @@
    "w": "z",
    "face": "think",
    "t": "11万円……。まあ、\nもらえただけ、いいのだ？",
-   "img": "commons:U.S. hundred dollar bill, 1999.jpg",
+   "img": "commons:Pile of coins.jpg",
    "label": "もらえただけいい？"
   },
   {
@@ -68,7 +68,7 @@
    "w": "z",
    "face": "shock",
    "t": "桁が3つも\n違うのだ！？",
-   "img": "commons:Money - Flickr - Tracy O.jpg",
+   "img": "commons:Citizen SLD-100NR calculator.jpg",
    "label": "桁が3つ違う"
   },
   {
@@ -81,15 +81,15 @@
    "w": "z",
    "face": "happy",
    "t": "めたん、ぼくは引っ越すなら、\n目の前がポケストップの家がいいのだ。",
-   "img": "commons:Pokestop bern 1.jpg",
+   "img": "commons:PokeStop sign Ohio.jpg",
    "sec": "導入　家の前がポケストップだったら",
-   "label": "ポケストップ（スイス・ベルン）"
+   "label": "ポケストップの看板（アメリカ・オハイオ州）"
   },
   {
    "w": "z",
    "face": "happy",
    "t": "寝ながら、\n道具がもらえるのだ。",
-   "img": "commons:Pokestop bern 1.jpg",
+   "img": "commons:Pokémon GO Plus.svg",
    "label": "寝ながら道具"
   },
   {
@@ -104,14 +104,14 @@
    "face": "think",
    "t": "ポケストップが近いのが、\n迷惑なのだ？",
    "img": "commons:Pokestop bern 1.jpg",
-   "label": "ポケストップが迷惑？"
+   "label": "ポケストップ（スイス・ベルン）"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "ポケストップだけじゃないわ。\nポケモンを探す人が、家の庭にまで\n入ってこようとしたのよ。",
-   "img": "commons:Pokemon GO players in México City.jpg",
-   "label": "ポケモンGOのプレイヤー（メキシコシティ）"
+   "img": "commons:Moscow Pokemon GO lure point (27902119964).jpg",
+   "label": "ポケモンを探す人たち（モスクワ）"
   },
   {
    "type": "title",
@@ -128,7 +128,7 @@
    "x": {
     "head": "ポケモンGOの配信の週\n知らない5人が\n裏庭に入れてと頼んだ",
     "img": [
-     "commons:Backyard of New Jersey suburban house in Autumn 20121021 152943.jpg"
+     "commons:USA New Jersey location map.svg"
     ],
     "bubble": "怖いのだ",
     "who": "z",
@@ -139,8 +139,8 @@
    "w": "m",
    "face": "normal",
    "t": "ポケモンGOがアメリカで始まったのは、\n2016年の7月。",
-   "img": "commons:Pokémon GO logo.svg",
-   "label": "ポケモンGO（2016年7月）"
+   "img": "commons:Pokémon GO - London Massive Lure Party - July 23, 2016 01.jpg",
+   "label": "ポケモンGOに集まる人（ロンドン、2016年7月）"
   },
   {
    "w": "m",
@@ -183,7 +183,7 @@
    "w": "z",
    "face": "shock",
    "t": "知らない人に、\n裏庭を貸すのは怖いのだ。",
-   "img": "commons:Backyard of New Jersey suburban house in Autumn 20121021 152943.jpg",
+   "img": "commons:Ring video doorbell.jpg",
    "label": "知らない人に裏庭を？"
   },
   {
@@ -197,29 +197,29 @@
    "w": "m",
    "face": "normal",
    "t": "配信から1か月もたたない7月29日に、\nカリフォルニアの連邦裁判所に\n訴えを出したの。",
-   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
-   "label": "2016年7月29日に提訴"
+   "img": "commons:Phillip Burton Federal Building & United States Courthouse.jpg",
+   "label": "サンフランシスコの連邦裁判所の建物"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "ポケモンGOをめぐる民事の裁判では、\nこれが最初の1件と報じられたわ。",
-   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "img": "commons:A stack of newspapers.jpg",
    "label": "最初の民事裁判"
   },
   {
    "w": "z",
    "face": "think",
    "t": "訴えた相手は、\nだれなのだ？",
-   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "img": "commons:Statua Iustitiae.jpg",
    "label": "訴えた相手は？"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "ゲームを作ったナイアンティック、\nそれに任天堂と、株式会社ポケモンよ。",
-   "img": "commons:Nintendo Headquarters in Kyoto.jpg",
-   "label": "任天堂の本社（京都）",
+   "img": "rel:P=commons:USA New Jersey location map.svg|原告　マーダー@0.5,0.17;N=commons:Pokémon GO logo.svg|ナイアンティック@0.17,0.76;T=commons:Nintendo logo.svg|任天堂@0.5,0.76;C=commons:The Pokémon Company International logo.svg|株式会社ポケモン@0.83,0.76;P>N:;P>T:訴えた;P>C:",
+   "label": "原告と被告",
    "kana": "ゲ'エムオ/_ツク'ッタ/ナイアンティ'ック、ソレニ'/ニンテンドオト'、カブ_シキガ'イシャ/ポケモンヨ'"
   },
   {
@@ -233,7 +233,7 @@
    "w": "m",
    "face": "normal",
    "t": "その結果起きることを、\nあからさまに無視している。",
-   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "img": "commons:Callinstraße Ecke Hahnenstraße in Hannover, Pokémon Go-Spielende (61855).jpg",
    "label": "訴えの言葉（2）"
   },
   {
@@ -245,7 +245,7 @@
    "x": {
     "head": "ポケモンを探す人は\nホロコースト記念博物館にも\n明け方のマンションにも",
     "img": [
-     "commons:Vilas of Positano Condominium (50818870131).jpg"
+     "commons:Hollywood Beach, Hollywood, FL 33019, USA - panoramio (12).jpg"
     ],
     "bubble": "ゾンビなのだ",
     "who": "z",
@@ -256,21 +256,21 @@
    "w": "z",
    "face": "think",
    "t": "でも、それはその家の場所が、\nたまたま悪かっただけなのだ？",
-   "img": "commons:Essex County New Jersey incorporated and unincorporated areas West Orange highlighted.svg",
+   "img": "commons:Pokémon GO - London Massive Lure Party - July 23, 2016 12.jpg",
    "label": "たまたま悪かった？"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "それが、そうでもないの。\nマーダーは、集団訴訟という形で\n訴えていたのよ。",
-   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "img": "commons:Courtroom, Thomas F. Eagleton U.S. Courthouse (2012).png",
    "label": "集団訴訟"
   },
   {
    "w": "z",
    "face": "think",
    "t": "集団訴訟って、\nなんなのだ？",
-   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "img": "commons:Triple Lure Pokemon Go at Lustgarten (28792147036).jpg",
    "label": "集団訴訟とは？"
   },
   {
@@ -284,7 +284,7 @@
    "w": "m",
    "face": "normal",
    "t": "勝てば、名前を出していない人たちにも\n効き目があるの。",
-   "img": "commons:Pokemon GO players in México City.jpg",
+   "img": "commons:Pokemon Go Setagaya Park Tokio.jpg",
    "label": "名前を出していない人にも効く"
   },
   {
@@ -298,36 +298,50 @@
    "w": "z",
    "face": "think",
    "t": "ホロコースト記念博物館って、\nなんなのだ？",
-   "img": "commons:United States Holocaust Memorial Museum.jpeg",
+   "img": "commons:The United States Holocaust Memorial Museum (USHMM) (53831937253).jpg",
    "label": "ホロコースト記念博物館"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "第二次世界大戦の時代に、\nナチス・ドイツに殺されたユダヤ人たちを\n悼む博物館よ。",
-   "img": "commons:United States Holocaust Memorial Museum.jpeg",
-   "label": "ナチス・ドイツに殺されたユダヤ人を悼む"
+   "img": "commons:HallOfRemembrance.jpg",
+   "label": "博物館の追悼の間"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "そこで、スマホを向けて\nポケモンを探す人がいたの。",
-   "img": "commons:United States Holocaust Memorial Museum.jpeg",
-   "label": "博物館でポケモン探し"
+   "img": "commons:Texting While Walking (218065947).jpeg",
+   "label": "スマホでポケモン探し（イメージ）"
   },
   {
    "w": "z",
    "face": "sad",
    "t": "それは、さすがに\n場所を選んでほしいのだ……。",
-   "img": "commons:United States Holocaust Memorial Museum.jpeg",
+   "img": "commons:Sign that Don't Use Smartphones while Walking in Pokémon GO PARK, Yokohama (2017).jpg",
    "label": "場所を選んで"
   },
   {
    "w": "m",
    "face": "normal",
+   "t": "博物館も、ゲームから外してほしいと\n動いたわ。このゲームは、追悼の場には\nまったく合わないって。",
+   "img": "commons:United States Holocaust Memorial Museum interior.JPG",
+   "label": "博物館はゲームから外してほしい"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ナイアンティックの答えは、\nおかしな場所は、サポートのサイトから\n申し込んでください、だったの。",
+   "img": "rel:N=commons:Pokémon GO logo.svg|ナイアンティック@0.14,0.42;H=commons:United States Holocaust Memorial Museum logo.svg|ホロコースト　記念博物館@0.86,0.42;N>H:サポートから申し込んで",
+   "label": "ナイアンティックの答え"
+  },
+  {
+   "w": "m",
+   "face": "normal",
    "t": "ミシガンやフロリダの住人も、\nあとから訴えに加わったわ。",
-   "img": "commons:USA Florida location map.svg",
-   "label": "フロリダ州"
+   "img": "row:commons:USA Michigan location map.svg|ミシガン州;commons:USA Florida location map.svg|フロリダ州",
+   "label": "ミシガン州とフロリダ州"
   },
   {
    "w": "m",
@@ -340,14 +354,14 @@
    "w": "m",
    "face": "normal",
    "t": "何百人ものプレイヤーが、\n敷地を歩き回っていたそうよ。",
-   "img": "commons:Vilas of Positano Condominium (50818870131).jpg",
-   "label": "何百人ものプレイヤー"
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 10 (36116078921).jpg",
+   "label": "何百人ものプレイヤー（イメージ）"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "住人の言い方だと、ゾンビみたいに\n歩き回って、物にぶつかっていた。",
-   "img": "commons:Pokemon Go Player (28492023276).jpg",
+   "img": "commons:Beware of smartphone zombies.svg",
    "label": "ゾンビのよう、と住人",
    "big": "ゾンビのよう",
    "bf": "mincho"
@@ -363,8 +377,8 @@
    "w": "m",
    "face": "normal",
    "t": "こういう訴えは、最後に\nサンフランシスコの連邦裁判所で、\nひとつの裁判にまとめられたの。",
-   "img": "commons:Phillip Burton Federal Building & United States Courthouse.jpg",
-   "label": "サンフランシスコの連邦裁判所"
+   "img": "rel:A=commons:USA New Jersey location map.svg|ニュージャージー@0.17,0.17;B=commons:USA Michigan location map.svg|ミシガン@0.5,0.17;C=commons:USA Florida location map.svg|フロリダ@0.83,0.17;D=commons:Phillip Burton Federal Building & United States Courthouse.jpg|サンフランシスコの　連邦裁判所@0.5,0.76;A>D:;B>D:ひとつにまとめる;C>D:",
+   "label": "ひとつの裁判にまとめられた"
   },
   {
    "type": "title",
@@ -375,7 +389,7 @@
    "x": {
     "head": "画面の中のポケモンを\n人の家に置いたら\n不法侵入？",
     "img": [
-     "commons:Posted - No Trespassing sign, US.jpg"
+     "commons:Private Property Sign - Buena Park.jpg"
     ],
     "bubble": "本物じゃないのだ",
     "who": "z",
@@ -386,22 +400,22 @@
    "w": "z",
    "face": "think",
    "t": "でも、庭に入ったのはプレイヤーなのだ。\nゲームの会社が、悪いのだ？",
-   "img": "commons:Pokémon Go players in Anchorage, Alaska.jpg",
+   "img": "commons:Pokémon Go players gathering at Mr.Mime spawn point in Pokémon GO PARK (Yokohama, 2017).jpg",
    "label": "悪いのはだれ？"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "そこが、この裁判の\nいちばん大事なところよ。",
-   "img": "commons:Phillip Burton Federal Building & United States Courthouse.jpg",
-   "label": "いちばん大事なところ"
+   "img": "row:commons:Pokestop bern 1.jpg|会社が置いた目印>commons:Pokemon go stang alar.jpg|集まるプレイヤー>commons:Backyard of New Jersey suburban house in Autumn 20121021 152943.jpg|人の庭",
+   "label": "だれの責任？"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "ポケモンもポケストップも、\nスマホの画面の中にしかない。",
-   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
-   "label": "画面の中にしかない"
+   "img": "commons:Pokemon Go in Praia de Mira. The guys who hold this gym at... (28365077731).jpg",
+   "label": "ジムのある像（ポルトガル）　ジムは画面の中だけ"
   },
   {
    "w": "m",
@@ -417,56 +431,196 @@
    "w": "z",
    "face": "think",
    "t": "本物のポケモンが、\n入ったわけじゃないのだ。",
-   "img": "art:25",
+   "img": "sil:art:25",
    "label": "本物じゃない"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "ナイアンティックも、そう言ったわ。\n場所を決めても、それは、プレイヤーの\nスマホに道具が表示されるだけ。",
-   "img": "commons:App-augmented-reality-game-gps-163042.jpg",
+   "img": "commons:Black smartphone in hand (Unsplash).jpg",
    "label": "スマホに表示されるだけ"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "どこへ歩くかを決めるのはプレイヤーで、\n利用規約でも、\n私有地に入るのは禁じている。",
-   "img": "commons:Posted - No Trespassing sign, US.jpg",
+   "img": "commons:Legal Contract & Signature - Warm Tones.jpg",
    "label": "利用規約で私有地は立ち入り禁止"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "たしかに、ぼくが勝手に庭に入っても、\nゲームのせいには、できないのだ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 04 (36116084351).jpg",
+   "label": "歩く場所を決めるのはプレイヤー"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "住人の側は、こう考えたわ。\n人が集まる目印を勝手に置けば、\n人が入ってくるのは、わかっていたはずだ。",
-   "img": "commons:Pokestop bern 1.jpg",
+   "img": "commons:Berliner Stadtbibliothek Pokestop (28822923555).jpg",
    "label": "目印を置けば人は来る"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それに住人たちは、消してほしいと頼んでも、\nなかなか消してもらえなかったの。",
+   "img": "commons:Stopwatch.jpg",
+   "label": "頼んでも消えない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ミシガン州の夫婦の家の向かいの公園には、\nジムがひとつと、ポケストップが\n少なくとも7つ置かれていたわ。",
+   "img": "commons:Map of Michigan highlighting Macomb County.svg",
+   "label": "ミシガン州マコーム郡（赤）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "毎日、何百人ものプレイヤーが集まって、\n家の前の道に車を止めて、\n出入り口までふさいだそうよ。",
+   "img": "commons:DSC 6624 Quiet residential street under a cloudy sky with low-town houses and parked cars lining the road.jpg",
+   "label": "家の前の道に車（イメージ）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "窓をのぞき込んだり、\n植え込みを踏み荒らしたり、\n夫婦に悪態をついたりもしたって。",
+   "img": "commons:Peeking Through Blinds (Unsplash LdHwBux6 mc).jpg",
+   "label": "窓をのぞき込む（イメージ）"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "それは、怒るのも\nわかるのだ。",
+   "img": "commons:Shore Club Apartment Tower Saint Clair Shores Michigan.jpeg",
+   "label": "夫婦の町（ミシガン州セントクレアショアーズ）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "夫婦は、ナイアンティックのサイトの\n申し込みフォームから、消してほしいと\n何度も頼んだ。社長にまでメールしたわ。",
+   "img": "rel:D=commons:Shore Club Apartment Tower Saint Clair Shores Michigan.jpeg|ミシガンの夫婦@0.14,0.42;N=commons:Pokémon GO logo.svg|ナイアンティック@0.86,0.42;D>N:消して（何度も）",
+   "label": "消してほしいと何度も頼んだ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、返ってきたのは、\n決まった文の返事ばかりだったと、\n訴えに書いているの。",
+   "img": "rel:D=commons:Shore Club Apartment Tower Saint Clair Shores Michigan.jpeg|ミシガンの夫婦@0.14,0.42;N=commons:Pokémon GO logo.svg|ナイアンティック@0.86,0.42;D>N:消して（何度も）;N>D:決まった文の返事",
+   "label": "決まった文の返事ばかり"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "日本でも、同じようなことが起きていたわ。\n広島の、平和記念公園よ。",
+   "img": "commons:A-Bomb Dome.jpg",
+   "label": "原爆ドーム（広島）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "原爆の子の像や慰霊碑など、\n公園の中の30か所以上が、\nポケストップやジムになっていたの。",
+   "img": "commons:Children's Peace Monument - Hiroshima - Japan - Sarah Stierch.jpg",
+   "label": "原爆の子の像（ポケストップになっていた）"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "そこは、ゲームをする場所じゃ\nないのだ。",
+   "img": "commons:Hiroshima Peace Memorial Park cenotaph.jpg",
+   "label": "原爆死没者慰霊碑"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "広島市は7月26日に、8月6日の式典までに\n全部消してほしいと、\nナイアンティックにメールで頼んだわ。",
+   "img": "commons:Peace Memorial Park and Cenotaph, Hiroshima, South view 20190417 1.jpg",
+   "label": "平和記念公園"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "市の担当者によると、話し合おうにも、\nナイアンティックの窓口は、\n問い合わせのフォームしかなかったそうよ。",
+   "img": "sil:commons:Pokémon GO logo.svg",
+   "label": "窓口はフォームだけ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケストップとジムは、式典の2日前に\n消えたけど、ポケモンは、\nまだ出てきていたの。",
+   "img": "art:1",
+   "label": "ポケモンは、まだ出ていた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "対応したというメールが届いたのは、\n8月6日の午前2時前。\n式典が始まる、6時間前だったわ。",
+   "img": "commons:Hiroshima Peace Ceremony (20265969699).jpg",
+   "label": "平和記念式典"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "ぎりぎり\nなのだ！",
+   "img": "commons:Wooden hourglass 3.jpg",
+   "label": "ぎりぎり"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "頼めば、消してもらえることもある。\nでも、いつ、どう答えるかは、\nナイアンティックしだいだったのよ。",
+   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 33 (36116087921).jpg",
+   "label": "いつ答えるかは会社しだい"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それに、ミシガンの夫婦は、\nポケモンGOの売り上げの一部を、\n住人に払えとも求めていたわ。",
+   "img": "commons:Download on the App Store Badge.svg",
+   "label": "売り上げの一部を住人に"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "庭を使わせたんだから、\n場所代を払えってことなのだ？",
+   "img": "art:52",
+   "label": "場所代を払え？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "訴えによると、ポケモンGOはダウンロードが\n3000万回を超えて、3500万ドル以上を\n稼いでいたそうよ。",
+   "img": "commons:Pokemon go fest.jpg",
+   "label": "3000万ダウンロード・3500万ドル以上（訴えより）"
   },
   {
    "w": "z",
    "face": "think",
    "t": "どっちの言うことも、\nわかる気がするのだ。",
-   "img": "commons:Phillip Burton Federal Building & United States Courthouse.jpg",
+   "img": "commons:Courtroom, Hannibal Federal Building and U.S. Courthouse (2013).jpg",
    "label": "どっちもわかる"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "この裁判、一度は止まりかけたの。\n2017年の夏、担当の、ドナート判事が、\n住人の側の弁護士に問いただしたのよ。",
-   "img": "commons:Phillip Burton Federal Building & United States Courthouse.jpg",
+   "img": "commons:En Banc Courtroom, Thomas F. Eagleton U.S. Courthouse (2014).jpg",
    "label": "2017年7月　ドナート判事"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "アメリカの連邦裁判所で集団訴訟をするには、\n争う金額が、500万ドルを\n超えていないといけない。",
-   "img": "commons:Money - Flickr - Tracy O.jpg",
+   "img": "commons:Gold coins in a stack jo 01.svg",
    "label": "集団訴訟は500万ドル超から"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "判事は、迷惑や不法侵入の被害に、\nひとつも値段がついていないじゃないか、\nと言ったの。",
-   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "img": "commons:2021-06-28 E-ink price tag in Sydney supermarket.jpg",
    "label": "被害に値段がついていない",
    "big": "500万ドルを超えるのか",
    "bf": "mincho",
@@ -476,28 +630,28 @@
    "w": "z",
    "face": "think",
    "t": "庭をノックされた被害が、\nいくらになるのか、ってことなのだ？",
-   "img": "commons:A Delivery Driver Knocking on a Door to Deliver Packages.jpg",
+   "img": "commons:Balance scale IMGP9755.jpg",
    "label": "ノックの被害はいくら？"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "そう。このときは訴えがいったん退けられて、\n住人の側は、訴えを書き直したわ。",
-   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
-   "label": "訴えをいったん退ける"
+   "img": "commons:Books on shelf at the Ghalib Chamber Law Library.jpg",
+   "label": "訴えを書き直す"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "そして2018年、ナイアンティックが\n訴えをやめさせようとしたとき、\n判事は、それを認めなかった。",
-   "img": "commons:Phillip Burton Federal Building & United States Courthouse.jpg",
+   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
    "label": "2018年　訴えは続く"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "仮想の不法侵入は、新しい問題。\n答えの出ていない問いがあるのに、\n裁判所の扉を閉めるべきではない。",
-   "img": "commons:Phillip Burton Federal Building & United States Courthouse.jpg",
+   "img": "commons:Madison Parish Courthouse door 01.jpg",
    "label": "判事の言葉",
    "kana": "カソオノ'/フホオシ'ンニュウワ、アタラシ'イ/モンダイ'、コタ'エノ/デ'テイナイ/トイガ'/ア'ルノニ、サイバンショ'ノ/トビラオ'/シメ'ルベキデワナイ"
   },
@@ -505,14 +659,14 @@
    "w": "z",
    "face": "happy",
    "t": "じゃあ、とうとう\n答えが出るのだ？",
-   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "img": "commons:Question mark road sign, Australia.jpg",
    "label": "答えが出る？"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "それが、出ないまま終わったの。\n2019年に、話し合いで決着したのよ。\n和解ね。",
-   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "img": "commons:Business agreement handshake at coffee shop.jpg",
    "label": "2019年　和解"
   },
   {
@@ -524,7 +678,7 @@
    "x": {
     "head": "ポケモンGOの和解\n家から40メートル以内の\nポケストップは消せる",
     "img": [
-     "commons:Pokestop bern 1.jpg"
+     "commons:Pokemon Go League Logo.png"
     ],
     "bubble": "住人の勝ちなのだ",
     "who": "z",
@@ -542,7 +696,7 @@
    "w": "m",
    "face": "normal",
    "t": "ひとつ目。一戸建ての家から\n40メートル以内のポケストップやジムは、\n持ち主が頼めば消す。",
-   "img": "commons:Pokestop bern 1.jpg",
+   "img": "commons:Real Gym in Pokémon GO PARK (Yokohama, 2017).jpg",
    "label": "家から40メートル以内は消せる",
    "big": "40メートル",
    "bf": "mincho"
@@ -551,7 +705,7 @@
    "w": "z",
    "face": "think",
    "t": "40メートルって、\nどれくらいなのだ？",
-   "img": "commons:Portree Community Swimming Pool - geograph.org.uk - 978002.jpg",
+   "img": "commons:Signpost at road junction - geograph.org.uk - 1569772.jpg",
    "label": "40メートルは？"
   },
   {
@@ -565,8 +719,15 @@
    "w": "m",
    "face": "normal",
    "t": "ふたつ目。苦情が来たら、毎年、\n苦情の95パーセントに、\n15日以内に答えを出す。",
-   "img": "commons:Pokestop bern 1.jpg",
+   "img": "rel:D=commons:Shore Club Apartment Tower Saint Clair Shores Michigan.jpeg|苦情を出した住人@0.14,0.42;N=commons:Pokémon GO logo.svg|ナイアンティック@0.86,0.42;D>N:苦情;N>D:95%に15日以内で答える",
    "label": "苦情の95%に15日以内"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "決まった文の返事を、ずっと待つだけ、\nじゃなくなるのだ。",
+   "img": "commons:E-mail-symbol.png",
+   "label": "返事に期限ができる"
   },
   {
    "w": "m",
@@ -580,28 +741,28 @@
    "w": "z",
    "face": "surprise",
    "t": "レイドで人が集まりすぎると、\nゲームが注意してくれるのだ？",
-   "img": "commons:Tuesday evening Pokemon Go Ex-Raid at Rayola Park in Owasso, OK (32421596537).jpg",
+   "img": "art:150",
    "label": "ゲームが注意する"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "それに、市や郡が頼めば、\n公園の中のポケストップやジムは、\n公園が開いている時間しか使えなくする。",
-   "img": "commons:Pokemon go fest.jpg",
+   "img": "commons:Millennium Park is now closed (2461330111).jpg",
    "label": "公園は開いている時間だけ"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "約束を守っているかは、3年間、\n外の人が調べる。\nその費用も、ナイアンティックが払うの。",
-   "img": "commons:Pokémon GO logo.svg",
-   "label": "3年間の監査"
+   "img": "commons:Commerce March 2017 032 (Kenneth A. Foust Certified Public Accountant).jpg",
+   "label": "3年間、外の人が調べる（イメージ）"
   },
   {
    "w": "z",
    "face": "happy",
    "t": "住人の言うことが、\nほとんど通ったのだ。\n住人の勝ちなのだ。",
-   "img": "commons:Backyard of New Jersey suburban house in Autumn 20121021 152943.jpg",
+   "img": "commons:Pokémon Go players in Aka Renga Park in Pokémon GO PARK 3 (Yokohama, 2017).jpg",
    "label": "住人の勝ち？"
   },
   {
@@ -613,7 +774,7 @@
    "x": {
     "head": "ポケモンGO裁判\n住人12人は1人1000ドル\n弁護士は400万ドル",
     "img": [
-     "commons:Money - Flickr - Tracy O.jpg"
+     "commons:Walkers law firm (BVI) (2).jpg"
     ],
     "bubble": "桁が違うのだ",
     "who": "z",
@@ -624,21 +785,21 @@
    "w": "m",
    "face": "normal",
    "t": "それが、お金の話になると\n変わるの。",
-   "img": "commons:Money - Flickr - Tracy O.jpg",
+   "img": "commons:Dollar Sign.svg",
    "label": "お金の話"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "名前を出して訴えた住人は、12人。\n住人の側は、1人2500ドルを\n求めていたわ。",
-   "img": "commons:U.S. hundred dollar bill, 1999.jpg",
+   "img": "commons:Obverse of the series 2009 $100 Federal Reserve Note.jpg",
    "label": "1人2500ドルを求めた"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "でも判事は、そこまで高くする理由はない\nとして、1人1000ドルに下げたの。\n当時のお金で、約11万円よ。",
-   "img": "commons:U.S. hundred dollar bill, 1999.jpg",
+   "img": "commons:10000 yen note.JPG",
    "label": "1人1000ドル（約11万円）",
    "big": "1人1000ドル",
    "bf": "mincho",
@@ -648,21 +809,21 @@
    "w": "z",
    "face": "think",
    "t": "冒頭の11万円なのだ。\nほかの住人は、\nいくらもらえたのだ？",
-   "img": "commons:U.S. hundred dollar bill, 1999.jpg",
+   "img": "commons:Hollywood Beach, Hollywood, FL 33019, USA - panoramio (12).jpg",
    "label": "ほかの住人は？"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "ポケストップから100メートル以内に\n住んでいる人は、みんな、\nこの裁判の仲間に入っていたわ。",
-   "img": "commons:Pokestop bern 1.jpg",
+   "img": "rel:P=commons:Real PokéStop in Pokémon GO PARK (Yokohama, 2017).jpg|ポケストップ@0.14,0.42;H=commons:Ring video doorbell.jpg|まわりの家@0.86,0.42;P>H:100メートル以内",
    "label": "100メートル以内の住人みんな"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "でも、受け取れたのは、\nさっきの仕組みの変更だけ。\nお金は、0円よ。",
-   "img": "commons:Pokestop bern 1.jpg",
+   "img": "commons:The Empty Wallet.jpg",
    "label": "お金は0円",
    "big": "0円",
    "bf": "mincho",
@@ -672,7 +833,7 @@
    "w": "z",
    "face": "sad",
    "t": "0円……。\nそれで、4億円の弁護士は？",
-   "img": "commons:Money - Flickr - Tracy O.jpg",
+   "img": "commons:PLUMB, GLENN EDWARD. LAWYER. AT DESK LCCN2016870337.jpg",
    "label": "4億円の弁護士は？",
    "kana": "ゼ'ロエン、ソレデ'、ヨンオク'エンノ/ベンゴ'シワ？"
   },
@@ -680,14 +841,14 @@
    "w": "m",
    "face": "normal",
    "t": "住人の側の弁護士事務所は、\n最大800万ドルを求めていたわ。\n2500時間以上を、この裁判に使ったって。",
-   "img": "commons:Money - Flickr - Tracy O.jpg",
+   "img": "commons:Pocket watch with chain.jpg",
    "label": "最大800万ドルを請求"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "認められたのは、400万ドル。\n当時のお金で、約4億円よ。",
-   "img": "commons:Money - Flickr - Tracy O.jpg",
+   "img": "commons:Left hand holding several $100 bills.jpg",
    "label": "400万ドル（約4億円）",
    "big": "400万ドル",
    "bf": "mincho"
@@ -696,7 +857,7 @@
    "w": "z",
    "face": "shock",
    "t": "住人12人を全部足しても、\n約130万円なのだ……。",
-   "img": "commons:U.S. hundred dollar bill, 1999.jpg",
+   "img": "commons:Sharp Scientific Calculator.jpg",
    "label": "12人で約130万円",
    "kana": "ジュウニン'/ジュウニ'ニンオ/ゼ'ンブ/タ_シテモ'、ヤ'ク/ヒャクサンジュウマ'ンエンナノダ"
   },
@@ -704,56 +865,56 @@
    "w": "m",
    "face": "normal",
    "t": "2017年に判事が聞いたこと、覚えてる？\n住人の被害は、500万ドルを超えるのかって。",
-   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "img": "commons:William H. Webster Courtroom, Thomas F. Eagleton U.S. Courthouse (2011).jpg",
    "label": "500万ドルを超えるのか？"
   },
   {
    "w": "z",
    "face": "surprise",
    "t": "あっ。",
-   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "img": "art:54",
    "label": "あっ"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "結局、住人に払われたのは、\n12人で合わせて、1万2000ドル。",
-   "img": "commons:U.S. hundred dollar bill, 1999.jpg",
-   "label": "住人には合わせて1万2000ドル"
+   "img": "rel:S=commons:Business agreement handshake at coffee shop.jpg|和解@0.5,0.17;A=commons:Ring video doorbell.jpg|名前を出した　住人12人@0.17,0.76;B=commons:DSC 6624 Quiet residential street under a cloudy sky with low-town houses and parked cars lining the road.jpg|100メートル以内の　ほかの住人@0.5,0.76;C=commons:Walkers law firm (BVI) (2).jpg|住人の側の　弁護士事務所@0.83,0.76;S>A:1人1000ドル;S>B:0円;S>C:400万ドル",
+   "label": "お金の行き先"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "500万ドルに近かったのは、\n弁護士への支払いのほうだったわ。",
-   "img": "commons:Money - Flickr - Tracy O.jpg",
+   "img": "commons:ANTORINI Executive Leather Briefcase.jpg",
    "label": "500万ドルに近かったのは弁護士"
   },
   {
    "w": "z",
    "face": "think",
    "t": "訴えた本人より、弁護士のほうが、\nずっともらったのだ。",
-   "img": "commons:Money - Flickr - Tracy O.jpg",
+   "img": "art:53",
    "label": "弁護士のほうがずっと"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "ただ、この和解は、もともと\nお金を配るためではなく、\nゲームの仕組みを変えるためのものだったの。",
-   "img": "commons:Pokémon GO logo.svg",
+   "img": "commons:Pokémon Go players in Aka Renga Park in Pokémon GO PARK 1 (Yokohama, 2017).jpg",
    "label": "仕組みを変えるための和解"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "お金がほしい人は、自分でもう一度\n訴えないといけない。\nそういう和解だったのよ。",
-   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
-   "label": "お金は個別に訴える"
+   "img": "rel:R=commons:A Delivery Driver Knocking on a Door to Deliver Packages.jpg|お金がほしい住人@0.14,0.42;C=commons:Phillip Burton Federal Building & United States Courthouse.jpg|裁判所@0.86,0.42;R>C:自分でもう一度訴える",
+   "label": "お金は自分で訴える"
   },
   {
    "w": "m",
    "face": "think",
    "t": "今日の話をまとめると、庭にポケモンを置かれた\n住人たちは、ポケストップを消してもらう権利を\n勝ち取った。",
-   "img": "commons:Pokestop bern 1.jpg",
+   "img": "commons:Pokémon Go players in CupNoodles Museum Park in Pokémon GO PARK (Yokohama, 2017).jpg",
    "label": "今日のまとめ",
    "sec": "まとめ"
   },
@@ -761,28 +922,28 @@
    "w": "m",
    "face": "normal",
    "t": "でも、お金は、ほとんど\n弁護士のところへ行った。",
-   "img": "commons:Money - Flickr - Tracy O.jpg",
+   "img": "commons:Stack of coins 0214.jpg",
    "label": "お金は弁護士へ"
   },
   {
    "w": "z",
    "face": "think",
    "t": "ぼく、目の前がポケストップの家は、\nやめるのだ。",
-   "img": "commons:Pokestop bern 1.jpg",
+   "img": "art:143",
    "label": "ポケストップの家はやめる"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "あら、どうして？",
-   "img": "commons:Pokestop bern 1.jpg",
+   "img": "sil:commons:Real PokéStop in Pokémon GO PARK (Yokohama, 2017).jpg",
    "label": "どうして？"
   },
   {
    "w": "z",
    "face": "sad",
    "t": "知らない人に、裏庭に入れてくれって\n言われても、訴えてぼくがもらえるのは、\n0円なのだ。",
-   "img": "commons:Backyard of New Jersey suburban house in Autumn 20121021 152943.jpg",
+   "img": "commons:Cartoon Guy Throwing His Empty Wallet In Anger.svg",
    "label": "訴えても0円",
    "kana": "シラナイ'/_ヒトニ'、ウラニワニ'/イレテクレッテ'/イワレテモ'、ウッタ'エテ/ボ'クガ/モラエルノワ'、ゼ'ロエンナノダ"
   },
@@ -790,21 +951,21 @@
    "w": "m",
    "face": "normal",
    "t": "12人の側に入れば、11万円よ。",
-   "img": "commons:U.S. hundred dollar bill, 1999.jpg",
+   "img": "commons:Briefcase and phone.jpg",
    "label": "12人なら11万円"
   },
   {
    "w": "z",
    "face": "happy",
    "t": "……それなら、ポケストップで\n道具をもらい続けたほうが、得なのだ。",
-   "img": "commons:Pokestop bern 1.jpg",
+   "img": "art:143^art:25",
    "label": "道具をもらい続けるほうが得"
   },
   {
    "w": "z",
    "face": "normal",
    "t": "今日の採掘はここまでなのだ。\nチャンネル登録も、よろしくなのだ。",
-   "img": "commons:Pokémon GO logo.svg",
+   "img": "art:133",
    "label": "今日の採掘はここまで"
   },
   {
