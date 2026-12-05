@@ -134,6 +134,30 @@ def render(segs, mix, out):
                     "-c:a", "aac", "-b:a", "160k", "-shortest", out], check=True)
 
 
+# ---------- 2026-12-05 実験「最後に『答えをコメントで』と出す」（SNS実験記録） ----------
+# 投稿日（日本時間）の日にちが偶数の日は、答えを見せる直前に字幕「わかった人はコメントで答えてね」と読み上げを入れる。
+# 対象は答えを当てさせる型（name・plus・real3・which）だけ。post.py が CTA を True にする。
+CTA = False
+CTA_TEXT = "わかった人はコメントで答えてね"
+CTA_KINDS = ("name", "plus", "real3", "which")
+
+
+def cta_banner(im):
+    im = im.copy(); d = ImageDraw.Draw(im)
+    f = F(F_ROUND, 56); y0, y1 = 1160, 1310
+    d.rounded_rectangle([50, y0, VW - 50, y1], 40, fill=(227, 53, 13), outline=WHITE, width=8)
+    d.text((VW // 2, (y0 + y1) // 2), CTA_TEXT, font=f, fill=WHITE, anchor="mm", stroke_width=4, stroke_fill=(120, 20, 0))
+    return im
+
+
+def cta_parts(last_frame):
+    """答えの直前に入れる区切り（関数, 秒）と読み上げ。CTA が False なら (None, None)"""
+    if not CTA: return None, None
+    v = tts(CTA_TEXT + "！", ZUNDA, 1.45)
+    base = last_frame(); im = cta_banner(base)
+    return (lambda t: im, max(1.0, (len(v) / SR + 0.1) if v is not None else 1.0)), v
+
+
 def seq(segs):
     """(関数, 秒) の並びから、各区切りの開始時刻を返す"""
     t = 0; out = []
@@ -194,12 +218,16 @@ def plus_video(q, sp):
     t_in = dur(v1, 2.4)
     segs = [(lambda t: plus_frame(q, sp, t, {}), t_in)]
     for c in (3, 2, 1): segs.append((lambda t, c=c: plus_frame(q, sp, 9, {"count": c, "frac": (c - t) / 3}), 1.0))
+    cseg, cv = cta_parts(lambda: plus_frame(q, sp, 9, {"count": 1, "frac": 0}))
+    if cseg: segs.append(cseg)
+    R = len(segs)
     segs.append((lambda t: plus_frame(q, sp, 9, {"reveal": t}), dur(v2, 3.6) + 0.3))
     st, total = seq(segs); m = Mix(total, STYLE)
     m.music(0, total)
     m.whoosh(0.3); m.whoosh(0.75)
     for c in range(3): m.tick(st[1 + c])
-    m.ding(st[4]); m.voice(0.15, v1, "happy"); m.voice(st[4] + 0.25, v2, "proud")
+    if cseg: m.voice(st[4] + 0.05, cv, "happy")
+    m.ding(st[R]); m.voice(0.15, v1, "happy"); m.voice(st[R] + 0.25, v2, "proud")
     return segs, m, plus_frame(q, sp, 9, {"reveal": 1})
 
 
@@ -262,12 +290,16 @@ def real3_video(q, sp, D):
     t_in = dur(v1, 1.8)
     segs = [(lambda t: real3_frame(q, sp, {"t": t}, D), t_in)]
     for c in (3, 2, 1): segs.append((lambda t, c=c: real3_frame(q, sp, {"count": c, "frac": (c - t) / 3}, D), 1.0))
+    cseg, cv = cta_parts(lambda: real3_frame(q, sp, {"count": 1, "frac": 0}, D))
+    if cseg: segs.append(cseg)
+    R = len(segs)
     segs.append((lambda t: real3_frame(q, sp, {"reveal": t}, D), dur(v2, 3.4) + 0.3))
     st, total = seq(segs); m = Mix(total, STYLE)
     m.music(0, total)
     for i in range(3): m.pon(0.2 + i * 0.25)
     for c in range(3): m.tick(st[1 + c])
-    m.ding(st[4]); m.voice(0.1, v1, "think"); m.voice(st[4] + 0.25, v2, "proud")
+    if cseg: m.voice(st[4] + 0.05, cv, "happy")
+    m.ding(st[R]); m.voice(0.1, v1, "think"); m.voice(st[R] + 0.25, v2, "proud")
     return segs, m, real3_frame(q, sp, {"count": 3, "frac": 1}, D)
 
 
@@ -408,11 +440,15 @@ def which_video(q, sps, D):
     v2 = tts(f"正解は、{D['names'][q['key']]}なのだ！" + pron_say(q["key"], D["names"][q["key"]]), ZUNDA, SPEED)
     segs = [(lambda t: which_frame(q, sps, {}, D), dur(v1, 2.6))]
     for c in (3, 2, 1): segs.append((lambda t, c=c: which_frame(q, sps, {"count": c, "frac": (c - t) / 3}, D), 1.0))   # 2026-11-16 5秒→3秒
+    cseg, cv = cta_parts(lambda: which_frame(q, sps, {"count": 1, "frac": 0}, D))
+    if cseg: segs.append(cseg)
+    R = len(segs)
     segs.append((lambda t: which_frame(q, sps, {"reveal": t}, D), dur(v2, 4.5) + 0.5))
     st, total = seq(segs); m = Mix(total, STYLE)
     m.music(0, total)
     for c in range(3): m.tick(st[1 + c])
-    m.ding(st[4]); m.voice(0.1, v1, "think"); m.voice(st[4] + 0.25, v2, "proud")
+    if cseg: m.voice(st[4] + 0.05, cv, "happy")
+    m.ding(st[R]); m.voice(0.1, v1, "think"); m.voice(st[R] + 0.25, v2, "proud")
     return segs, m, which_frame(q, sps, {"count": 3, "frac": 1}, D)
 
 

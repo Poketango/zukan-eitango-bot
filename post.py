@@ -340,8 +340,14 @@ def name_video(q, sp):
     rev = max(5.0, (len(v2) / SR + 0.7) if v2 is not None else 0)
     imgs = {"i": name_scene(q, sp, "intro"), 3: name_scene(q, sp, "q", 3), 2: name_scene(q, sp, "q", 2), 1: name_scene(q, sp, "q", 1),
             "r": name_scene(q, sp, "reveal")}
-    segs = [(lambda t: imgs["i"], intro), (lambda t: imgs[3], 1.0), (lambda t: imgs[2], 1.0), (lambda t: imgs[1], 1.0), (lambda t: imgs["r"], rev)]
-    voices = [(0.1, v1, "happy"), (intro + 3.0 + 0.2, v2, "proud")]
+    segs = [(lambda t: imgs["i"], intro), (lambda t: imgs[3], 1.0), (lambda t: imgs[2], 1.0), (lambda t: imgs[1], 1.0)]
+    import formats
+    cseg, cv = formats.cta_parts(lambda: imgs[1])   # 2026-12-05 実験：偶数日は答えの直前に「わかった人はコメントで答えてね」
+    cdur = 0.0
+    if cseg: segs.append(cseg); cdur = round(cseg[1] * FPS) / FPS
+    segs.append((lambda t: imgs["r"], rev))
+    voices = [(0.1, v1, "happy")] + ([(intro + 3.0 + 0.05, cv, "happy")] if cseg else []) + [(intro + 3.0 + cdur + 0.2, v2, "proud")]
+    q["_cta_dur"] = cdur
     return segs, voices, imgs["i"]
 
 
@@ -556,7 +562,7 @@ def build(q, out):
     sp = sprite(q["key"])
     if q["kind"] == "name":
         segs, voices, thumb = name_video(q, sp)
-        intro = segs[0][1]; marks = {"count": intro, "reveal": intro + 3.0}
+        intro = segs[0][1]; marks = {"count": intro, "reveal": intro + 3.0 + q.get("_cta_dur", 0.0)}
     else:
         segs, voices, thumb = scary_video(q, sp)
         marks = {"hit": sum(d for _, d in segs) - 1.6 + 0.55}
@@ -642,6 +648,15 @@ if __name__ == "__main__":
     tpath, TS = talk.next_script(done0)
     if (os.environ.get("KIND") == "talk") or (not os.environ.get("KIND") and slot_now(now) == 2 and TS is not None):
         kind = "talk"
+    # 2026-12-05 実験「最後に『答えをコメントで』と出す」：投稿日（日本時間）の日にちが偶数なら条件C、奇数なら条件N。答えを当てさせない型は対象外（na）
+    import formats as _fm
+    if kind in _fm.CTA_KINDS:
+        _fm.CTA = (now.day % 2 == 0); cta_label = "comment" if _fm.CTA else "none"
+    else:
+        _fm.CTA = False; cta_label = "na"
+    if os.environ.get("CTA") in ("comment", "none"):      # 試し用
+        _fm.CTA = os.environ["CTA"] == "comment"; cta_label = os.environ["CTA"]
+    print("CTA:", cta_label)
     m = idx   # 出題の番号。投稿ごとに必ず変わる（同じ型が1周に2回出ても同じ出題にならない）
     import music
     STYLE = music.style(n * 101 + (KINDS.index(kind) if kind in KINDS else 7), "quiz")
@@ -660,7 +675,7 @@ if __name__ == "__main__":
         print(kind, n); print(title); print(desc)
         if os.environ.get("DRY_RUN") == "1": sys.exit()
         vid = post_youtube(title, desc, "short.mp4")
-        line = json.dumps({"date": now.strftime("%Y-%m-%d %H:%M"), "n": n, "kind": kind, "id": vid, "title": title, "bgm": music.label(music.style(n, "quiz"))}, ensure_ascii=False) + "\n"
+        line = json.dumps({"date": now.strftime("%Y-%m-%d %H:%M"), "n": n, "kind": kind, "id": vid, "title": title, "bgm": music.label(music.style(n, "quiz")), "cta": "na"}, ensure_ascii=False) + "\n"
         open("/tmp/new_log_line", "w", encoding="utf-8").write(line)
         sys.exit()
     for skip in range(200):
@@ -689,7 +704,7 @@ if __name__ == "__main__":
     print("BGM:", bgm_label)
     if os.environ.get("DRY_RUN") == "1": sys.exit()
     vid = post_youtube(title, desc, "short.mp4")
-    line = json.dumps({"date": now.strftime("%Y-%m-%d %H:%M"), "n": n, "kind": kind, "id": vid, "title": title, "bgm": bgm_label}, ensure_ascii=False) + "\n"
+    line = json.dumps({"date": now.strftime("%Y-%m-%d %H:%M"), "n": n, "kind": kind, "id": vid, "title": title, "bgm": bgm_label, "cta": cta_label}, ensure_ascii=False) + "\n"
     open("/tmp/new_log_line", "w", encoding="utf-8").write(line)
     with open(LOG, "a", encoding="utf-8") as fp:
-        fp.write(json.dumps({"date": now.strftime("%Y-%m-%d %H:%M"), "n": n, "kind": kind, "id": vid, "title": title, "bgm": bgm_label}, ensure_ascii=False) + "\n")
+        fp.write(json.dumps({"date": now.strftime("%Y-%m-%d %H:%M"), "n": n, "kind": kind, "id": vid, "title": title, "bgm": bgm_label, "cta": cta_label}, ensure_ascii=False) + "\n")
