@@ -319,7 +319,7 @@ script = {
     "no": 25,
     "title": "【ポケモンGO裁判】庭に押しかけられた住人は11万円、弁護士は4億円",
     "neta": "ポケモンGOで庭に押しかけられた住人の集団訴訟（新規）",
-    "thumb": {"layout": "v2", "pre": "ポケモンGO裁判", "big": ["住人 11万円", "弁護士 4億円"], "hl": 1, "hl_color": "red",
+    "thumb": {"file": "thumbnail.png", "layout": "v2", "pre": "ポケモンGO裁判", "big": ["住人 11万円", "弁護士 4億円"], "hl": 1, "hl_color": "red",
               "fonts": ["potta", "mincho"], "pre_font": "maru", "pre_size": 62, "back": MONEY,
               "photo": HANN, "photo_label": "ポケモンGOに集まる人たち", "chara": None,
               "sticker": {"img": GO, "h": 200, "x": 1030, "y": 360}, "big_w": 640},
