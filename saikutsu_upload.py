@@ -43,6 +43,7 @@ r = yt.videos().insert(part="snippet,status", body=body,
                        media_body=MediaFileUpload(mp4, mimetype="video/mp4", resumable=True, chunksize=8 << 20)).execute()
 vid = r["id"]; print("アップロードしました:", vid, r["status"].get("privacyStatus"), r["status"].get("publishAt"))
 th = os.path.join(src, "thumbnail.png")
+if os.path.exists(os.path.join(d, "thumbnail.png")): th = os.path.join(d, "thumbnail.png")   # 2026-12-05 MediBangで作ったサムネ（台本フォルダ）を優先する
 if os.path.exists(th):
     try: yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(th)).execute(); print("サムネイルを設定しました")
     except Exception as e: print("サムネイルを設定できませんでした:", str(e)[:200])
