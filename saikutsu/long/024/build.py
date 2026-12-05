@@ -251,10 +251,7 @@ script = {
     "no": 24,
     "title": "コロナの支援金でリザードンのカードを買った男は、「判事に嫌われた」と控訴した。",
     "neta": "コロナの支援金でリザードンのカードを買った男が禁錮3年になり、控訴でも負けた",
-    "thumb": {"layout": "v2", "pre": "コロナの支援金で", "big": ["リザードン", "禁錮3年"], "hl": 1, "hl_color": "red",
-              "fonts": ["potta", "mincho"], "pre_font": "maru", "pre_size": 62, "back": MONEY,
-              "photo": GAVEL, "photo_label": "連邦の裁判所", "chara": None,
-              "sticker": {"img": "art:6", "h": 260, "x": 1030, "y": 330}, "big_w": 620},
+    "thumb": {"file": "thumbnail.jpg"},   # MediBang で作った案A（2026-12-05）。型2の仮版から差し替え
     "lines": L,
 }
 BIGPHOTO = {J_36: CELL, D_BENEV: CT_DUB, D_NOTS: GAVEL, CHARI_CARD: PCOLL, D_LEVEL: GAVEL}
