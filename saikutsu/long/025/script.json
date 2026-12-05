@@ -218,7 +218,7 @@
    "w": "m",
    "face": "normal",
    "t": "ゲームを作ったナイアンティック、\nそれに任天堂と、株式会社ポケモンよ。",
-   "img": "rel:P=commons:USA New Jersey location map.svg|原告　マーダー@0.5,0.17;N=commons:Pokémon GO logo.svg|ナイアンティック@0.17,0.76;T=commons:Nintendo logo.svg|任天堂@0.5,0.76;C=commons:The Pokémon Company International logo.svg|株式会社ポケモン@0.83,0.76;P>N:;P>T:訴えた;P>C:",
+   "img": "rel:P=commons:USA New Jersey location map.svg|原告　マーダー@0.5,0.17;N=commons:Pokémon GO logo.svg|ナイアンティック@0.17,0.75;T=commons:Nintendo logo.svg|任天堂@0.5,0.75;C=commons:The Pokémon Company International logo.svg|株式会社ポケモン@0.83,0.75;P>N:;P>T:訴えた;P>C:",
    "label": "原告と被告",
    "kana": "ゲ'エムオ/_ツク'ッタ/ナイアンティ'ック、ソレニ'/ニンテンドオト'、カブ_シキガ'イシャ/ポケモンヨ'"
   },
@@ -333,7 +333,7 @@
    "w": "m",
    "face": "normal",
    "t": "ナイアンティックの答えは、\nおかしな場所は、サポートのサイトから\n申し込んでください、だったの。",
-   "img": "rel:N=commons:Pokémon GO logo.svg|ナイアンティック@0.14,0.42;H=commons:United States Holocaust Memorial Museum logo.svg|ホロコースト　記念博物館@0.86,0.42;N>H:サポートから申し込んで",
+   "img": "rel:N=commons:Pokémon GO logo.svg|ナイアンティック@0.17,0.42;H=commons:United States Holocaust Memorial Museum logo.svg|ホロコースト　記念博物館@0.83,0.42;N>H:サポートから申し込んで",
    "label": "ナイアンティックの答え"
   },
   {
@@ -377,7 +377,7 @@
    "w": "m",
    "face": "normal",
    "t": "こういう訴えは、最後に\nサンフランシスコの連邦裁判所で、\nひとつの裁判にまとめられたの。",
-   "img": "rel:A=commons:USA New Jersey location map.svg|ニュージャージー@0.17,0.17;B=commons:USA Michigan location map.svg|ミシガン@0.5,0.17;C=commons:USA Florida location map.svg|フロリダ@0.83,0.17;D=commons:Phillip Burton Federal Building & United States Courthouse.jpg|サンフランシスコの　連邦裁判所@0.5,0.76;A>D:;B>D:ひとつにまとめる;C>D:",
+   "img": "rel:A=commons:USA New Jersey location map.svg|ニュージャージー@0.17,0.17;B=commons:USA Michigan location map.svg|ミシガン@0.5,0.17;C=commons:USA Florida location map.svg|フロリダ@0.83,0.17;D=commons:Phillip Burton Federal Building & United States Courthouse.jpg|サンフランシスコの　連邦裁判所@0.5,0.75;A>D:;B>D:;C>D:",
    "label": "ひとつの裁判にまとめられた"
   },
   {
@@ -501,14 +501,14 @@
    "w": "m",
    "face": "normal",
    "t": "夫婦は、ナイアンティックのサイトの\n申し込みフォームから、消してほしいと\n何度も頼んだ。社長にまでメールしたわ。",
-   "img": "rel:D=commons:Shore Club Apartment Tower Saint Clair Shores Michigan.jpeg|ミシガンの夫婦@0.14,0.42;N=commons:Pokémon GO logo.svg|ナイアンティック@0.86,0.42;D>N:消して（何度も）",
+   "img": "rel:D=commons:Shore Club Apartment Tower Saint Clair Shores Michigan.jpeg|ミシガンの夫婦@0.17,0.42;N=commons:Pokémon GO logo.svg|ナイアンティック@0.83,0.42;D>N:消して（何度も）",
    "label": "消してほしいと何度も頼んだ"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "でも、返ってきたのは、\n決まった文の返事ばかりだったと、\n訴えに書いているの。",
-   "img": "rel:D=commons:Shore Club Apartment Tower Saint Clair Shores Michigan.jpeg|ミシガンの夫婦@0.14,0.42;N=commons:Pokémon GO logo.svg|ナイアンティック@0.86,0.42;D>N:消して（何度も）;N>D:決まった文の返事",
+   "img": "rel:D=commons:Shore Club Apartment Tower Saint Clair Shores Michigan.jpeg|ミシガンの夫婦@0.17,0.42;N=commons:Pokémon GO logo.svg|ナイアンティック@0.83,0.42;D>N:消して（何度も）;N>D:決まった文の返事",
    "label": "決まった文の返事ばかり"
   },
   {
@@ -529,7 +529,7 @@
    "w": "m",
    "face": "normal",
    "t": "市には、訪れにくくなった、\n異様な雰囲気だ、という苦情も\nたくさん寄せられていたそうよ。",
-   "img": "commons:Hiroshima Peace Ceremony (20264527070).jpg",
+   "img": "commons:20181111 Atomic Bomb Dome-5.jpg",
    "label": "訪れにくいという苦情"
   },
   {
@@ -550,7 +550,7 @@
    "w": "m",
    "face": "normal",
    "t": "市の担当者によると、話し合おうにも、\nナイアンティックの窓口は、\n問い合わせのフォームしかなかったそうよ。",
-   "img": "sil:commons:Pokémon GO logo.svg",
+   "img": "commons:E-mail-symbol.png",
    "label": "窓口はフォームだけ"
   },
   {
@@ -564,8 +564,8 @@
    "w": "m",
    "face": "normal",
    "t": "対応したというメールが届いたのは、\n8月6日の午前2時前。\n式典が始まる、6時間前だったわ。",
-   "img": "commons:Hiroshima Peace Ceremony (20265969699).jpg",
-   "label": "平和記念式典"
+   "img": "commons:Lantern Floating Ceremony in Hiroshima; 2016.jpg",
+   "label": "原爆の日の灯籠流し（広島、2016年）"
   },
   {
    "w": "z",
@@ -578,7 +578,7 @@
    "w": "m",
    "face": "normal",
    "t": "頼めば、消してもらえることもある。\nでも、いつ、どう答えるかは、\nナイアンティックしだいだったのよ。",
-   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 33 (36116087921).jpg",
+   "img": "commons:WMUK office - clocks.jpg",
    "label": "いつ答えるかは会社しだい"
   },
   {
@@ -726,14 +726,14 @@
    "w": "m",
    "face": "normal",
    "t": "ふたつ目。苦情が来たら、毎年、\n苦情の95パーセントに、\n15日以内に答えを出す。",
-   "img": "rel:D=commons:Shore Club Apartment Tower Saint Clair Shores Michigan.jpeg|苦情を出した住人@0.14,0.42;N=commons:Pokémon GO logo.svg|ナイアンティック@0.86,0.42;D>N:苦情;N>D:95%に15日以内で答える",
+   "img": "rel:D=commons:Shore Club Apartment Tower Saint Clair Shores Michigan.jpeg|苦情を出した住人@0.17,0.42;N=commons:Pokémon GO logo.svg|ナイアンティック@0.83,0.42;D>N:苦情;N>D:95%に15日以内で答える",
    "label": "苦情の95%に15日以内"
   },
   {
    "w": "z",
    "face": "happy",
    "t": "返事を待つのに、\n期限ができるのだ。",
-   "img": "commons:E-mail-symbol.png",
+   "img": "commons:WallCalendar.jpg",
    "label": "返事に期限ができる"
   },
   {
@@ -823,7 +823,7 @@
    "w": "m",
    "face": "normal",
    "t": "ポケストップから100メートル以内に\n住んでいる人は、みんな、\nこの裁判の仲間に入っていたわ。",
-   "img": "rel:P=commons:Real PokéStop in Pokémon GO PARK (Yokohama, 2017).jpg|ポケストップ@0.14,0.42;H=commons:Ring video doorbell.jpg|まわりの家@0.86,0.42;P>H:100メートル以内",
+   "img": "rel:P=commons:Real PokéStop in Pokémon GO PARK (Yokohama, 2017).jpg|ポケストップ@0.17,0.42;H=commons:Ring video doorbell.jpg|まわりの家@0.83,0.42;P>H:100メートル以内",
    "label": "100メートル以内の住人みんな"
   },
   {
@@ -886,7 +886,7 @@
    "w": "m",
    "face": "normal",
    "t": "結局、住人に払われたのは、\n12人で合わせて、1万2000ドル。",
-   "img": "rel:S=commons:Business agreement handshake at coffee shop.jpg|和解@0.5,0.17;A=commons:Ring video doorbell.jpg|名前を出した　住人12人@0.17,0.76;B=commons:DSC 6624 Quiet residential street under a cloudy sky with low-town houses and parked cars lining the road.jpg|100メートル以内の　ほかの住人@0.5,0.76;C=commons:Walkers law firm (BVI) (2).jpg|住人の側の　弁護士事務所@0.83,0.76;S>A:1人1000ドル;S>B:0円;S>C:400万ドル",
+   "img": "rel:S=commons:Business agreement handshake at coffee shop.jpg|和解@0.5,0.17;A=commons:Ring video doorbell.jpg|名前を出した　住人12人@0.17,0.75;B=commons:DSC 6624 Quiet residential street under a cloudy sky with low-town houses and parked cars lining the road.jpg|100メートル以内の　ほかの住人@0.5,0.75;C=commons:Walkers law firm (BVI) (2).jpg|住人の側の　弁護士事務所@0.83,0.75;S>A:1人1000ドル;S>B:0円;S>C:400万ドル",
    "label": "お金の行き先"
   },
   {
@@ -914,7 +914,7 @@
    "w": "m",
    "face": "normal",
    "t": "お金がほしい人は、自分でもう一度\n訴えないといけない。\nそういう和解だったのよ。",
-   "img": "rel:R=commons:A Delivery Driver Knocking on a Door to Deliver Packages.jpg|お金がほしい住人@0.14,0.42;C=commons:Phillip Burton Federal Building & United States Courthouse.jpg|裁判所@0.86,0.42;R>C:自分でもう一度訴える",
+   "img": "rel:R=commons:A Delivery Driver Knocking on a Door to Deliver Packages.jpg|お金がほしい住人@0.17,0.42;C=commons:Phillip Burton Federal Building & United States Courthouse.jpg|裁判所@0.83,0.42;R>C:自分でもう一度訴える",
    "label": "お金は自分で訴える"
   },
   {

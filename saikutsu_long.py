@@ -156,7 +156,7 @@ def fig_row(spec):
 def fig_rel(spec):
     """関係の図（2026-12-05 プロデューサーの依頼「裁判の話は関係性が複雑になりがち。対応図を作れると見やすい」）。
     rel:A=画像|札@x,y;B=画像|札@x,y;A>B:矢印の言葉 。画像の書き方は img と同じ。札は「　」（全角の空白）で2行に分けられる"""
-    W, H = 1800, 1100
+    W, H = 1800, 1300
     nodes, edges = {}, []
     for e in [e for e in spec.split(";") if e]:
         if "=" in e.split("|")[0] and "@" in e:
@@ -166,10 +166,10 @@ def fig_rel(spec):
         else:
             ab, _, txt = e.partition(":"); a, _, b = ab.partition(">"); edges.append((a, b, txt))
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    BW, BH = 460, 290                     # 画像の箱
+    BW, BH = 540, 340                     # 画像の箱
     def box(n):
         _, lab, cx, cy = nodes[n]; nl = len(lab.split("　")) if lab else 0
-        return cx - BW // 2, cy - BH // 2 - 30, cx + BW // 2, cy + BH // 2 + 30 + 52 * nl
+        return cx - BW // 2, cy - BH // 2 - 30, cx + BW // 2, cy + BH // 2 + 30 + 62 * nl
     for a, b, txt in edges:               # 矢印（箱のふちから箱のふちへ）
         _, _, ax, ay = nodes[a]; _, _, bx, by = nodes[b]
         ang = math.atan2(by - ay, bx - ax)
@@ -179,18 +179,20 @@ def fig_rel(spec):
             t = min(hw / max(abs(math.cos(ang)), 1e-6), hh / max(abs(math.sin(ang)), 1e-6))
             return cx + sgn * t * math.cos(ang), cy + sgn * t * math.sin(ang)
         sx, sy = edge(a, 1); ex, ey = edge(b, -1)
+        nx, ny = -math.sin(ang), math.cos(ang)                       # 線に直角の向き
         if any(e2[0] == b and e2[1] == a for e2 in edges):       # 行きと帰りの矢印は左右にずらして重ねない
-            ox, oy = -math.sin(ang) * 46, math.cos(ang) * 46
-            sx, sy, ex, ey = sx + ox, sy + oy, ex + ox, ey + oy
+            sx, sy, ex, ey = sx + nx * 46, sy + ny * 46, ex + nx * 46, ey + ny * 46
+        elif ny > 0 or (abs(ny) < 1e-6 and nx < 0): nx, ny = -nx, -ny   # 片道の矢印の札は線の上（縦の線なら右）に置く
         L = 78; bx, by = ex - L * 0.8 * math.cos(ang), ey - L * 0.8 * math.sin(ang)     # 矢じりの付け根まで線を引く
         d.line([(sx, sy), (bx, by)], fill=(0, 0, 0, 255), width=24)
         d.line([(sx, sy), (bx, by)], fill=(255, 214, 90, 255), width=14)
         p1 = (ex - L * math.cos(ang - 0.45), ey - L * math.sin(ang - 0.45)); p2 = (ex - L * math.cos(ang + 0.45), ey - L * math.sin(ang + 0.45))
         d.polygon([(ex, ey), p1, p2], fill=(255, 214, 90, 255), outline=(0, 0, 0, 255), width=6)
         if txt:
-            f = font(F_SUB, 46); mx, my = (sx + ex) / 2, (sy + ey) / 2
-            tw = d.textlength(txt, font=f)
-            d.rounded_rectangle([mx - tw / 2 - 18, my - 36, mx + tw / 2 + 18, my + 36], 14, fill=(150, 30, 30, 240), outline=(255, 255, 255, 255), width=4)
+            f = font(F_SUB, 46); tw = d.textlength(txt, font=f)
+            push = 58 if abs(nx) < 0.5 else tw / 2 + 40                 # 札は線にかぶせず、線の横に出す（矢じりを隠さない）
+            mx, my = (sx + ex) / 2 + nx * push, (sy + ey) / 2 + ny * push
+            d.rounded_rectangle([mx - tw / 2 - 18, my - 38, mx + tw / 2 + 18, my + 38], 14, fill=(150, 30, 30, 240), outline=(255, 255, 255, 255), width=4)
             d.text((mx, my), txt, font=f, fill=(255, 255, 255), anchor="mm")
     for n, (src, lab, cx, cy) in nodes.items():
         x0, y0, x1, y1 = box(n)
@@ -199,9 +201,9 @@ def fig_rel(spec):
             s = min((BW - 30) / src.width, (BH - 10) / src.height); w, h = int(src.width * s), int(src.height * s)
             pic = src.resize((w, h), Image.LANCZOS); im.paste(pic, (cx - w // 2, y0 + 20 + (BH - 10 - h) // 2), pic)
         for k, ln in enumerate(lab.split("　") if lab else []):
-            f = font(F_SUB, 44)
+            f = font(F_SUB, 54)
             while d.textlength(ln, font=f) > BW - 24 and f.size > 26: f = font(F_SUB, f.size - 2)
-            d.text((cx, y0 + BH + 40 + 52 * k), ln, font=f, fill=(40, 30, 20), anchor="mm")
+            d.text((cx, y0 + BH + 48 + 62 * k), ln, font=f, fill=(40, 30, 20), anchor="mm")
     bb = im.getchannel("A").getbbox()                 # 余白を切り落とす（2つだけの図で下半分が空くため）
     if bb: im = im.crop((max(0, bb[0] - 20), max(0, bb[1] - 20), min(W, bb[2] + 20), min(H, bb[3] + 20)))
     return im

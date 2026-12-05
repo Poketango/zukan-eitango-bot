@@ -93,8 +93,17 @@ SRC = {}          # 動画で使った素材のファイル → どこから取�
 UA = {"User-Agent": "poke-zatsugaku-bot/1.0 (https://poketango.com; YouTube channel video maker)"}
 
 
-def commons_img(name):
-    """ウィキメディア・コモンズの画像を取ってくる（GitHub Actions 上で）。自由なライセンスのものだけ使い、出典を記録する"""
+def commons_img(name, _tries=3):
+    """ウィキメディア・コモンズの画像を取ってくる（GitHub Actions 上で）。自由なライセンスのものだけ使い、出典を記録する。
+    失敗したら間をおいて3回まで取り直す（2026-12-05 第025回で110枚中3枚が一時的に取れず、画面が空いた）"""
+    import time
+    for k in range(_tries):
+        im = _commons_img_once(name)
+        if im is not None or k == _tries - 1: return im
+        time.sleep(4 * (k + 1))
+
+
+def _commons_img_once(name):
     import urllib.request, urllib.parse, html
     os.makedirs(os.path.join(HERE, "_cache"), exist_ok=True)
     title = "File:" + name.replace("_", " ")
