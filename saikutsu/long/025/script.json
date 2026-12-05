@@ -18,8 +18,8 @@
   "pre_font": "maru",
   "pre_size": 62,
   "back": "commons:Money - Flickr - Tracy O.jpg",
-  "photo": "commons:Backyard of New Jersey suburban house in Autumn 20121021 152943.jpg",
-  "photo_label": "押しかけられた庭",
+  "photo": "commons:Callinstraße Ecke Hahnenstraße in Hannover, Pokémon Go-Spielende.jpg",
+  "photo_label": "ポケモンGOに集まる人たち",
   "chara": null,
   "sticker": {
    "img": "commons:Pokémon GO logo.svg",
@@ -725,7 +725,7 @@
   {
    "w": "z",
    "face": "happy",
-   "t": "決まった文の返事を、ずっと待つだけ、\nじゃなくなるのだ。",
+   "t": "返事を待つのに、\n期限ができるのだ。",
    "img": "commons:E-mail-symbol.png",
    "label": "返事に期限ができる"
   },

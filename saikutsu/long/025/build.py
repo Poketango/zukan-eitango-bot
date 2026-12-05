@@ -255,7 +255,7 @@ S("m", "normal", "ひとつ目。一戸建ての家から\n40メートル以内�
 S("z", "think", "40メートルって、\nどれくらいなのだ？", SIGNPOST, label="40メートルは？")
 S("m", "normal", "学校のプールの長さの、\n1倍半くらいね。", POOL, label="プールの長さの1倍半くらい")
 S("m", "normal", "ふたつ目。苦情が来たら、毎年、\n苦情の95パーセントに、\n15日以内に答えを出す。", REL_FIX, label="苦情の95%に15日以内")
-S("z", "happy", "決まった文の返事を、ずっと待つだけ、\nじゃなくなるのだ。", EMAIL, label="返事に期限ができる")
+S("z", "happy", "返事を待つのに、\n期限ができるのだ。", EMAIL, label="返事に期限ができる")
 S("m", "normal", "みっつ目。レイドバトルに、\n10人より多いプレイヤーが集まると、\n周りに気を配るよう、画面に注意が出る。", RAID, label="レイドに集まるプレイヤー（オクラホマ州）")
 S("z", "surprise", "レイドで人が集まりすぎると、\nゲームが注意してくれるのだ？", "art:150", label="ゲームが注意する")
 S("m", "normal", "それに、市や郡が頼めば、\n公園の中のポケストップやジムは、\n公園が開いている時間しか使えなくする。", PARKCL, label="公園は開いている時間だけ")
@@ -319,7 +319,7 @@ script = {
     "neta": "ポケモンGOで庭に押しかけられた住人の集団訴訟（新規）",
     "thumb": {"layout": "v2", "pre": "ポケモンGO裁判", "big": ["住人 11万円", "弁護士 4億円"], "hl": 1, "hl_color": "red",
               "fonts": ["potta", "mincho"], "pre_font": "maru", "pre_size": 62, "back": MONEY,
-              "photo": YARD, "photo_label": "押しかけられた庭", "chara": None,
+              "photo": HANN, "photo_label": "ポケモンGOに集まる人たち", "chara": None,
               "sticker": {"img": GO, "h": 200, "x": 1030, "y": 360}, "big_w": 640},
     "lines": L,
 }
