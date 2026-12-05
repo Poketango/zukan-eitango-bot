@@ -44,6 +44,7 @@ GAVEL = "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg"
 MONEY = "commons:Money - Flickr - Tracy O.jpg"
 BILL = "commons:U.S. hundred dollar bill, 1999.jpg"
 FEST = "commons:Pokemon go fest.jpg"
+# 広島の苦情：J-CAST 2016-08-06、博物館のポケストップ3つ：GamesRadar、行き止まりの私道：ClickOnDetroit
 # 2026-12-05 第2版で足した画像（同じ写真の使い回しをやめるため。すべて作者・ライセンスを確かめた）
 HANN = "commons:Callinstraße Ecke Hahnenstraße in Hannover, Pokémon Go-Spielende.jpg"        # Bernd Schwabe CC BY-SA 4.0
 HANN2 = "commons:Callinstraße Ecke Hahnenstraße in Hannover, Pokémon Go-Spielende (61855).jpg"  # Bernd Schwabe CC BY-SA 4.0
@@ -192,7 +193,7 @@ S("m", "normal", "勝てば、名前を出していない人たちにも\n効き
 S("m", "normal", "訴えには、ほかの例も書かれていたわ。\n墓地や、ワシントンの\nホロコースト記念博物館にまで。", HOLO, label="アメリカ・ホロコースト記念博物館（ワシントン）")
 S("z", "think", "ホロコースト記念博物館って、\nなんなのだ？", HOLO2, label="ホロコースト記念博物館")
 S("m", "normal", "第二次世界大戦の時代に、\nナチス・ドイツに殺されたユダヤ人たちを\n悼む博物館よ。", HALL, label="博物館の追悼の間")
-S("m", "normal", "そこで、スマホを向けて\nポケモンを探す人がいたの。", TEXT, label="スマホでポケモン探し（イメージ）")
+S("m", "normal", "博物館の中には、ポケストップが3つもあって、\nスマホを向けてポケモンを探す人がいたの。", TEXT, label="スマホでポケモン探し（イメージ）")
 S("z", "sad", "それは、さすがに\n場所を選んでほしいのだ……。", NOPHONE, label="場所を選んで")
 S("m", "normal", "博物館も、ゲームから外してほしいと\n動いたわ。このゲームは、追悼の場には\nまったく合わないって。", HOLO_IN, label="博物館はゲームから外してほしい")
 S("m", "normal", "ナイアンティックの答えは、\nおかしな場所は、サポートのサイトから\n申し込んでください、だったの。", REL_HOLO, label="ナイアンティックの答え")
@@ -218,13 +219,14 @@ S("z", "think", "たしかに、ぼくが勝手に庭に入っても、\nゲー�
 S("m", "normal", "住人の側は、こう考えたわ。\n人が集まる目印を勝手に置けば、\n人が入ってくるのは、わかっていたはずだ。", STOP2, label="目印を置けば人は来る")
 S("m", "normal", "それに住人たちは、消してほしいと頼んでも、\nなかなか消してもらえなかったの。", STOPW, label="頼んでも消えない")
 S("m", "normal", "ミシガン州の夫婦の家の向かいの公園には、\nジムがひとつと、ポケストップが\n少なくとも7つ置かれていたわ。", MI_MAC, label="ミシガン州マコーム郡（赤）")
-S("m", "normal", "毎日、何百人ものプレイヤーが集まって、\n家の前の道に車を止めて、\n出入り口までふさいだそうよ。", STREET, label="家の前の道に車（イメージ）")
+S("m", "normal", "毎日、何百人ものプレイヤーが集まって、\n夫婦の家がある行き止まりの道に車を止めて、\n出入り口までふさいだそうよ。", STREET, label="家の前の道に車（イメージ）")
 S("m", "normal", "窓をのぞき込んだり、\n植え込みを踏み荒らしたり、\n夫婦に悪態をついたりもしたって。", BLINDS, label="窓をのぞき込む（イメージ）")
 S("z", "shock", "それは、怒るのも\nわかるのだ。", SCS, label="夫婦の町（ミシガン州セントクレアショアーズ）")
 S("m", "normal", "夫婦は、ナイアンティックのサイトの\n申し込みフォームから、消してほしいと\n何度も頼んだ。社長にまでメールしたわ。", REL_ASK, label="消してほしいと何度も頼んだ")
 S("m", "normal", "でも、返ってきたのは、\n決まった文の返事ばかりだったと、\n訴えに書いているの。", REL_ASK2, label="決まった文の返事ばかり")
 S("m", "normal", "日本でも、同じようなことが起きていたわ。\n広島の、平和記念公園よ。", DOME, label="原爆ドーム（広島）")
 S("m", "normal", "原爆の子の像や慰霊碑など、\n公園の中の30か所以上が、\nポケストップやジムになっていたの。", CHILD, label="原爆の子の像（ポケストップになっていた）")
+S("m", "normal", "市には、訪れにくくなった、\n異様な雰囲気だ、という苦情も\nたくさん寄せられていたそうよ。", "commons:Hiroshima Peace Ceremony (20264527070).jpg", label="訪れにくいという苦情")
 S("z", "sad", "そこは、ゲームをする場所じゃ\nないのだ。", CENO, label="原爆死没者慰霊碑")
 S("m", "normal", "広島市は7月26日に、8月6日の式典までに\n全部消してほしいと、\nナイアンティックにメールで頼んだわ。", CENO2, label="平和記念公園")
 S("m", "normal", "市の担当者によると、話し合おうにも、\nナイアンティックの窓口は、\n問い合わせのフォームしかなかったそうよ。", "sil:" + GO, label="窓口はフォームだけ")

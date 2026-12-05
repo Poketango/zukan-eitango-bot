@@ -311,7 +311,7 @@
   {
    "w": "m",
    "face": "normal",
-   "t": "そこで、スマホを向けて\nポケモンを探す人がいたの。",
+   "t": "博物館の中には、ポケストップが3つもあって、\nスマホを向けてポケモンを探す人がいたの。",
    "img": "commons:Texting While Walking (218065947).jpeg",
    "label": "スマホでポケモン探し（イメージ）"
   },
@@ -479,7 +479,7 @@
   {
    "w": "m",
    "face": "normal",
-   "t": "毎日、何百人ものプレイヤーが集まって、\n家の前の道に車を止めて、\n出入り口までふさいだそうよ。",
+   "t": "毎日、何百人ものプレイヤーが集まって、\n夫婦の家がある行き止まりの道に車を止めて、\n出入り口までふさいだそうよ。",
    "img": "commons:DSC 6624 Quiet residential street under a cloudy sky with low-town houses and parked cars lining the road.jpg",
    "label": "家の前の道に車（イメージ）"
   },
@@ -524,6 +524,13 @@
    "t": "原爆の子の像や慰霊碑など、\n公園の中の30か所以上が、\nポケストップやジムになっていたの。",
    "img": "commons:Children's Peace Monument - Hiroshima - Japan - Sarah Stierch.jpg",
    "label": "原爆の子の像（ポケストップになっていた）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "市には、訪れにくくなった、\n異様な雰囲気だ、という苦情も\nたくさん寄せられていたそうよ。",
+   "img": "commons:Hiroshima Peace Ceremony (20264527070).jpg",
+   "label": "訪れにくいという苦情"
   },
   {
    "w": "z",
