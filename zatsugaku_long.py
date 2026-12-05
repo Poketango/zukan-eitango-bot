@@ -107,7 +107,7 @@ def _commons_img_once(name):
     import urllib.request, urllib.parse, html
     os.makedirs(os.path.join(HERE, "_cache"), exist_ok=True)
     title = "File:" + name.replace("_", " ")
-    q = urllib.parse.urlencode(dict(action="query", titles=title, prop="imageinfo", iiprop="url|extmetadata", iiurlwidth=1400, format="json"))
+    q = urllib.parse.urlencode(dict(action="query", titles=title, prop="imageinfo", iiprop="url|extmetadata", iiurlwidth=1920, format="json"))
     try:
         with urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + q, headers=UA), timeout=30) as r:
             page = next(iter(json.loads(r.read().decode())["query"]["pages"].values()))
@@ -118,7 +118,14 @@ def _commons_img_once(name):
         url = ii.get("thumburl") or ii["url"]
         fn = os.path.join(HERE, "_cache", re.sub(r"[^A-Za-z0-9._-]", "_", name))
         if not os.path.exists(fn):
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r: open(fn, "wb").write(r.read())
+            # ウィキメディアは決まった幅（…960、1280、1920…）以外の縮小画像を断るようになった（2026-12-05 第025回で1400幅の5枚が空いた）。
+            # 1920幅で頼み、断られたら元の画像を取る
+            for u in dict.fromkeys([url, ii["url"]]):
+                try:
+                    with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r: open(fn, "wb").write(r.read())
+                    break
+                except Exception as e:
+                    print("コモンズの画像の取得に失敗、別のURLを試す:", name, repr(e)[:120])
         artist = re.sub(r"<[^>]+>", "", html.unescape(md.get("Artist", {}).get("value", ""))).strip()
         CREDITS[name] = f"{name}（{artist + '、' if artist else ''}{lic}、ウィキメディア・コモンズ）"
         SRC[fn] = "commons_" + name + "（" + CREDITS[name] + "）"
@@ -483,7 +490,14 @@ def web_img(url):
         fn = os.path.join(HERE, "_cache", "web_" + re.sub(r"[^A-Za-z0-9._-]", "_", url)[-120:])
         os.makedirs(os.path.dirname(fn), exist_ok=True)
         if not os.path.exists(fn):
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r: open(fn, "wb").write(r.read())
+            # ウィキメディアは決まった幅（…960、1280、1920…）以外の縮小画像を断るようになった（2026-12-05 第025回で1400幅の5枚が空いた）。
+            # 1920幅で頼み、断られたら元の画像を取る
+            for u in dict.fromkeys([url, ii["url"]]):
+                try:
+                    with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r: open(fn, "wb").write(r.read())
+                    break
+                except Exception as e:
+                    print("コモンズの画像の取得に失敗、別のURLを試す:", name, repr(e)[:120])
         SRC[fn] = "web_" + url.rsplit("/", 1)[-1] + "（" + url + "）"
         im = Image.open(fn).convert("RGBA")
         if im.width < 500:                                   # 小さいゲーム画面はくっきり拡大

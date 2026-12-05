@@ -271,6 +271,7 @@ def fig_paper(spec):
 
 
 _IMG = {}
+MISS = []          # 取れなかった画像（2026-12-05 第025回で、画像の空いた行が5つあるまま書き出された）
 DIR = None
 
 
@@ -304,6 +305,7 @@ def load(ref):
         if im is not None and crop:
             W0, H0 = im.size; im = im.crop((int(crop[0] * W0), int(crop[1] * H0), int(crop[2] * W0), int(crop[3] * H0)))
         if im is not None: break
+    if im is None and ref not in MISS: MISS.append(ref)
     _IMG[ref] = im
     return im
 
@@ -857,6 +859,11 @@ def accent_dump(L, out_dir):
 def build(d, out_dir):
     S = Long(d); L = S.L
     os.makedirs(out_dir, exist_ok=True)
+    for ln in L:                                   # 画像を先に全部読み、取れないものがあれば知らせる
+        if ln.get("img"): load(ln["img"])
+    if MISS:
+        open(os.path.join(out_dir, "missing_img.txt"), "w", encoding="utf-8").write("\n".join(MISS))
+        if os.environ.get("MODE", "full") == "full": raise SystemExit(f"取れなかった画像が {len(MISS)} 枚ある: {MISS[:10]}")
     json.dump(CREDITS, open(os.path.join(out_dir, "credits.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if os.environ.get("MODE", "full") == "sheet":
         sheet(S, out_dir); thumbnail(d, out_dir); return
