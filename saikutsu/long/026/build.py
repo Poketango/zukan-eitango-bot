@@ -268,7 +268,7 @@ script = {
     "no": 26,
     "title": "「正式ライセンス」を名乗った中国の偽ポケモンゲーム、賠償23億円の判決。",
     "neta": "中国ではポケモンGOのパクリゲームが生まれた",
-    "thumb": {"layout": "v2", "pre": "中国の偽ポケモン", "big": ["賠償", "23億円"], "hl": 1, "hl_color": "red",
+    "thumb": {"file": "thumbnail.jpg", "layout": "v2", "pre": "中国の偽ポケモン", "big": ["賠償", "23億円"], "hl": 1, "hl_color": "red",
               "fonts": ["potta", "mincho"], "pre_font": "maru", "pre_size": 62, "back": SZ5,
               "photo": STORE_AD, "photo_label": "偽物の宣伝画像", "chara": None, "big_w": 600},
     "lines": L,
