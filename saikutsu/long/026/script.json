@@ -1,0 +1,981 @@
+{
+ "no": 26,
+ "title": "「正式ライセンス」を名乗った中国の偽ポケモンゲーム、賠償23億円の判決。",
+ "neta": "中国ではポケモンGOのパクリゲームが生まれた",
+ "thumb": {
+  "layout": "v2",
+  "pre": "中国の偽ポケモン",
+  "big": [
+   "賠償",
+   "23億円"
+  ],
+  "hl": 1,
+  "hl_color": "red",
+  "fonts": [
+   "potta",
+   "mincho"
+  ],
+  "pre_font": "maru",
+  "pre_size": 62,
+  "back": "commons:Shenzhen Skyline from Futian District5.jpg",
+  "photo": "web:https://automaton-media.com/wp-content/uploads/2024/09/pokemon-20240917-310929-001.jpg@crop=0.0,0.38,1.0,0.92",
+  "photo_label": "偽物の宣伝画像",
+  "chara": null,
+  "big_w": 600
+ },
+ "lines": [
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケモンそっくりのスマホのゲームが、\n中国で、何年も配信されていたの。",
+   "img": "web:https://automaton-media.com/wp-content/uploads/2024/09/pokemon-20240917-310929-001.jpg@crop=0.0,0.38,1.0,0.92",
+   "sec": "ポケモン雑学採掘場",
+   "label": "実際のゲームの宣伝画像"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "宣伝の言葉は、高度に再現、\nそして、正式なライセンス。",
+   "img": "web:https://automaton-media.com/wp-content/uploads/2024/09/pokemon-20240917-310929-001.jpg@crop=0.0,0.0,1.0,0.2",
+   "label": "「正版授权」＝正式なライセンス"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "本物の、\nポケモンなのだ？",
+   "img": "sil:art:25",
+   "label": "本物？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "うそよ。株式会社ポケモンが訴えて、\n裁判所が命じた賠償は、約23億円。",
+   "img": "doc_345_money.png",
+   "label": "株式会社ポケモンの発表（2024年9月）",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "23億円！？",
+   "img": "art:35",
+   "label": "23億円"
+  },
+  {
+   "type": "op",
+   "w": "m",
+   "t": "ポケモンの深い雑学を掘り出す、\nポケモン雑学採掘場。",
+   "say": "ポケモンの深い雑学を掘り出す、ポケモン雑学さいくつじょう。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ずんだもん、ポケモンGOって、\n世界のどこでも遊べると思う？",
+   "img": "commons:Pokémon GO - London Massive Lure Party - July 23, 2016 01.jpg",
+   "sec": "導入　ポケモンGOが無い国",
+   "label": "ポケモンGOに集まる人（ロンドン、2016年7月）"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "どこでもなのだ。\nボクのスマホにも、入ってるのだ。",
+   "img": "commons:Pokémon GO logo.svg",
+   "label": "ポケモンGO"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それが、中国では、\n今も配信されていないの。",
+   "img": "commons:Pokémon Go Release Map.svg",
+   "label": "ポケモンGOが配信されている国と地域"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "人がいちばん多い国の\nひとつなのに、なのだ？",
+   "img": "commons:Jingshan View of Beijing CBD - Flickr.jpg",
+   "label": "北京の中心部"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その本物が無い場所で、\nそっくりのゲームが、何年も稼いでいた。\n今日はその裁判の話よ。",
+   "img": "web:https://automaton-media.com/wp-content/uploads/2024/09/pokemon-20240917-310929-001.jpg@crop=0.3,0.4,0.66,0.9",
+   "label": "そっくりのゲームの画面"
+  },
+  {
+   "type": "title",
+   "sub": "本日の採掘",
+   "t": "偽物のポケモンは、いくら稼ぎ、いくら払ったのか？",
+   "font": "mincho"
+  },
+  {
+   "type": "title",
+   "sub": "第一層",
+   "t": "ポケモンGOが来なかった国",
+   "sec": "第一層　ポケモンGOが来なかった国",
+   "font": "dot",
+   "x": {
+    "head": "ポケモンGOは\n中国で配信されていない\n理由は「地図」",
+    "img": [
+     "commons:Google Maps icon (2015-2020).svg"
+    ],
+    "bubble": "地図が問題なのだ？",
+    "who": "z",
+    "post": "ポケモンGOは、今も中国本土では配信されていません。2016年には「アメリカと日本が中国の軍事基地を探るためのゲームだ」といううわさがネットで広まり、2017年には、中国のゲームの業界団体が、地理情報の安全を理由にARゲームの審査をしばらく止めると発表しました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケモンGOが世界で始まったのは、\n2016年の7月。",
+   "img": "commons:Pokemon Go Setagaya Park Tokio.jpg",
+   "label": "ポケモンGOの公園（東京・世田谷、2016年）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケモンGOは、場所を調べるのに、\nグーグルの地図の仕組みを使っていたわ。",
+   "img": "commons:Google Maps icon (2015-2020).svg",
+   "label": "グーグルの地図"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも中国では、グーグルのサービスが\n国の仕組みで止められているの。",
+   "img": "commons:Topology of the Chinese firewall.svg",
+   "label": "中国のネットの検閲の仕組み（図）"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "じゃあ、中国の人は、\n遊べなかったのだ？",
+   "img": "commons:Passenger waiting at L19 Ping'anli Station with smartphone (20220730114354).jpg",
+   "label": "中国の人は？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "遊ぶには、外国のネットにつなぐ仕組みや、\n位置をごまかすアプリが要ったそうよ。",
+   "img": "commons:Virtual Private Network overview.svg",
+   "label": "外国のネットにつなぐ仕組み（VPN）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "しかも、ちょうどそのころ、中国のSNSで、\nあるうわさが広まったの。",
+   "img": "commons:Thomson Reuters logo.svg",
+   "label": "ロイター通信が伝えた（2016年7月）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケモンGOは、アメリカと日本が、\n中国の秘密の軍事基地を探すための\nゲームだ、って。",
+   "img": "sil:commons:Pokémon GO logo.svg",
+   "label": "ネットで広まったうわさ",
+   "big": "軍事基地を探すゲーム",
+   "bf": "mincho"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "戦争になったら、ゲームで集めた場所に\nミサイルを撃ち込まれる、という\n書き込みまで出回ったそうよ。",
+   "img": "commons:Google Maps icon (2020).svg",
+   "label": "SNSの書き込み（ロイターの報道）"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "ゲームで、基地を\n探すのだ！？",
+   "img": "art:54",
+   "label": "基地を探す？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "外国の記者に聞かれた中国の外務省は、\n報道は知らない、こういうゲームに\n興味はない、と答えただけだった。",
+   "img": "commons:Skyline of Beijing CBD from the southeast (20210907094201).jpg",
+   "label": "中国の外務省の答え（北京）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも2017年の1月、中国のゲームの業界団体が、\n現実の景色に重ねるARのゲームの審査を、\nしばらく止めると発表したわ。",
+   "img": "commons:The panorama of Futian Shenzhen.jpg",
+   "label": "2017年1月　ARゲームの審査を止める"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "理由は、地理の情報の安全と、\n道路や遊ぶ人の安全だったの。",
+   "img": "commons:Shenzhen Skyline from Futian District5.jpg",
+   "label": "理由は地理の情報の安全"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "本物が入れないなら、\nだれかが、まねするのだ……。",
+   "img": "art:570",
+   "label": "だれかがまねする？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そのとおり。2016年の7月、\n中国のアイフォンの無料ゲームの1位は、\n城市精霊GOという、別のゲームだった。",
+   "img": "commons:App Store icon.webp",
+   "label": "中国のApp Storeの無料1位（2016年7月）"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "名前にまで、\nGOがついてるのだ。",
+   "img": "art:353",
+   "label": "名前にもGO"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "深圳の会社が作った、\n地図の上で怪物を捕まえて育てるゲームよ。\nアイコンは、黄色いネズミみたいなキャラ。",
+   "img": "sil:art:172",
+   "label": "アイコンは黄色いキャラ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "遊ぶ人が一気に増えて、\n会社は、サーバーを\n10倍ほどに増やしたそうよ。",
+   "img": "commons:Huaqiangbei&Shennan Cross2021.jpg",
+   "label": "深圳の華強北"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "作った人は、任天堂の大ファンで、\n弁護士から手紙が来ても構わない、\nと答えていたわ。",
+   "img": "art:571",
+   "label": "作った人の答え"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "開き直ってるのだ！",
+   "img": "art:79",
+   "label": "開き直り"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2019年には、中国でいちばん大きい\nゲームの会社、テンセントまで、\nよく似たゲームを出したわ。",
+   "img": "commons:Tencent Seafront Tower in Dec2020.jpg",
+   "label": "テンセントの本社（深圳）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "一起来捉妖、みんなで妖怪を捕まえよう、\nという名前で、海外のメディアには、\nほとんど全部まねしている、と書かれたの。",
+   "img": "commons:Tencent Logo.svg",
+   "label": "テンセント「一起来捉妖」（2019年）"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "大きい会社まで、\nまねするのだ……。",
+   "img": "art:202",
+   "label": "大きい会社まで"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、今日の本題は、これより\nずっと大胆なゲームよ。",
+   "img": "commons:Huaqiangbei July 2024 (1).jpg",
+   "label": "もっと大胆なゲーム"
+  },
+  {
+   "type": "title",
+   "sub": "第二層",
+   "t": "正式ライセンスのうそ",
+   "sec": "第二層　正式ライセンスを名乗ったゲーム",
+   "font": "deco",
+   "x": {
+    "head": "中国のスマホゲーム\n「口袋妖怪 復刻」は\nサトシまで出てきた",
+    "img": [
+     "web:https://automaton-media.com/wp-content/uploads/2024/09/pokemon-20240917-310929-001.jpg@crop=0.0,0.38,1.0,0.92"
+    ],
+    "bubble": "そのまんまなのだ",
+    "who": "z",
+    "post": "中国のスマホゲーム「口袋妖怪：复刻」は2015年7月から配信されました。宣伝の言葉は「高度に再現」「正式なライセンス」。アプリストアの宣伝画像には、サトシ、ピカチュウ、ミジュマル、ポカブ。もちろん株式会社ポケモンの許しはありませんでした。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ゲームの名前は、口袋妖怪、復刻。\n口袋妖怪は、昔、中国のファンが\nよく使っていたポケモンの呼び名よ。",
+   "img": "web:https://automaton-media.com/wp-content/uploads/2024/09/pokemon-20240917-310929-001.jpg@crop=0.0,0.0,1.0,0.12",
+   "label": "口袋妖怪＝ポケットの妖怪"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "復刻って、\nどういう意味なのだ？",
+   "img": "art:137",
+   "label": "復刻とは？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "昔の名作を、作り直して\nもう一度出す、という意味よ。\n本物の続きのような名前ね。",
+   "img": "art:233",
+   "label": "復刻＝昔の名作を作り直す"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "配信が始まったのは、2015年の7月。\nあとで会社が出した、謝罪の声明に\nそう書いてあるわ。",
+   "img": "doc_ja_start.png",
+   "label": "謝罪声明の参考訳（株式会社ポケモンのサイト）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "これが、アプリのお店に出ていた\n実際の宣伝の画像。",
+   "img": "web:https://automaton-media.com/wp-content/uploads/2024/09/pokemon-20240917-310929-001.jpg",
+   "label": "アプリのお店の画面（179万回ダウンロード）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "上の数字を見て。ダウンロードは179万回。\nこれは、このお店1つだけの数字よ。",
+   "img": "web:https://automaton-media.com/wp-content/uploads/2024/09/pokemon-20240917-310929-001.jpg@crop=0.25,0.0,0.75,0.12",
+   "label": "下载：179万次（ダウンロード179万回）",
+   "mark": [
+    0.45,
+    0.5,
+    0.25
+   ]
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "サトシとピカチュウなのだ！\nそれに、ミジュマルとポカブ。\nBWの御三家なのだ！",
+   "img": "row:art:501|ミジュマル;art:25|ピカチュウ;art:498|ポカブ",
+   "label": "宣伝画像にいたポケモン"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ゲームの中も、こうよ。\nサトシと、カスミと、オーキド博士。",
+   "img": "web:https://www.gamespark.jp/imgs/zoom/956400.jpg",
+   "label": "ゲームの中の画面"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "博士が、男の子か、女の子かを\n聞いてくるところまで、本物そっくりなの。",
+   "img": "web:https://www.gamespark.jp/imgs/zoom/956400.jpg@crop=0.3,0.65,1.0,1.0",
+   "label": "「男の子かな？女の子かな？」"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ルビサファの博士も、\n同じことを聞いてきたのだ……。",
+   "img": "art:255",
+   "label": "ルビサファの始まりと同じ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "対戦の画面も、ほら。\nシゲルが、ゼニガメを出してくる。",
+   "img": "web:https://www.gamespark.jp/imgs/zoom/956399.jpg",
+   "label": "「小茂（シゲル）はゼニガメを出した」"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "別の画面には、いろんな地方の\n御三家が、ずらりと並んでいたわ。",
+   "img": "web:https://www.gamespark.jp/imgs/zoom/956402.jpg",
+   "label": "フシギダネ、チコリータ、キモリ…"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "キモリがいるのだ。\nボク、ルビサファは\nキモリで始めたのだ。",
+   "img": "art:252",
+   "label": "キモリ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "フシギダネも、キモリも、ツタージャも。\n地方のちがう御三家が、\nひとつの画面に並んでいるのよ。",
+   "img": "web:https://www.gamespark.jp/imgs/zoom/956402.jpg@crop=0.0,0.25,1.0,0.8",
+   "label": "地方のちがう御三家が並ぶ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "宣伝の言葉は、名作を復刻、\n高度に再現、それに、正式なライセンス。",
+   "img": "art:150",
+   "label": "「复刻经典」「高度还原」「正版授权」"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "正式なライセンスって、\n株式会社ポケモンが、\n許したってことなのだ？",
+   "img": "commons:Mega Tokyo Pokémon Center 1.jpg",
+   "label": "株式会社ポケモンが許した？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "許していないわ。\nだから、これが後で、\n大きな問題になるの。",
+   "img": "commons:Copyright.svg",
+   "label": "許していない",
+   "ans": true
+  },
+  {
+   "type": "title",
+   "sub": "第三層",
+   "t": "偽物は、いくら稼いだのか",
+   "sec": "第三層　偽物は、いくら稼いだのか",
+   "font": "train",
+   "x": {
+    "head": "偽物のポケモンゲーム\n1か月の売り上げが\n3000万元を超えた",
+    "img": [
+     "commons:Shenzhen Stock Exchange 2014.jpg"
+    ],
+    "bubble": "本物みたいに稼いだのだ",
+    "who": "z",
+    "post": "中国の報道によると、ポケモンそっくりのゲーム「口袋妖怪：复刻」は、2016年12月の1か月だけで3000万元以上を売り上げ、配信から1年余りで累計3億元を超えました。配信していた会社は、上場企業に8.7億元で買われています。"
+   }
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "でも、偽物なんて、\nだれも遊ばないのだ？",
+   "img": "commons:2013 ChinaJoy Entrance queue.JPG",
+   "label": "だれも遊ばない？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それが、中国の報道によると、\n2016年の12月の1か月だけで、\n3000万元以上を売り上げたの。",
+   "img": "commons:RMB3-5yuan-A.jpg",
+   "label": "1か月で3000万元以上"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "当時のお金で、約5億円ね。\n配信から1年あまりで、\n売り上げは3億元を超えた。",
+   "img": "commons:Skyline of Futian District in 2018.5.jpg",
+   "label": "1年あまりで3億元超",
+   "big": "1か月で約5億円",
+   "bf": "mincho"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "それはもう、\n大ヒットなのだ！",
+   "img": "art:143",
+   "label": "大ヒット"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "このゲームを配信していた深圳の会社は、\n値尚互動。2016年の4月、\nこの会社が丸ごと買われたの。",
+   "img": "commons:Commercial area of futian to east2020.jpg",
+   "label": "深圳の福田区"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "買ったのは、深圳の証券取引所に\n株を出している、中南文化という会社。\n値段は、8.7億元よ。",
+   "img": "commons:Shenzhen Stock Exchange 2014.jpg",
+   "label": "深圳証券取引所"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "8.7億元って、\n日本円だと、いくらなのだ？",
+   "img": "art:236",
+   "label": "8.7億元は？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "当時のお金で、約140億円。\nその会社の売り上げの多くを、\nこのポケモンの偽物が稼いでいたのよ。",
+   "img": "commons:Shenzhen Stock Exchange in Shenzhen GuangDong China.jpg",
+   "label": "約140億円",
+   "big": "約140億円",
+   "bf": "mincho"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "偽物のポケモンで稼ぐ会社に、\nそんな値段がついたのだ……。",
+   "img": "commons:望江楼眺望江阴市区 2017冬.jpg",
+   "label": "中南文化の本社がある江蘇省の江陰"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2017年、値尚互動の利益は1億2200万元。\n親の中南文化の利益の、\n4割以上をひとりで稼いでいたわ。",
+   "img": "rel:M=commons:Guangzhou Skyline 20210522-01.jpg|広州の麦馳　（作った会社）@0.17,0.2;F=commons:Khorgas gate.jpg|ホルゴスの方馳　（子会社）@0.5,0.2;Z=commons:Skyline of Futian District in 2018.5.jpg|深圳の値尚互動　（配信の会社）@0.83,0.2;J=commons:望江楼眺望江阴市区 2017冬.jpg|中南文化　（値尚互動の親会社）@0.83,0.78;J>Z:8.7億元で買った",
+   "label": "会社どうしの関係"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2018年になっても、このゲームだけで、\n8494万元を売り上げていたわ。",
+   "img": "commons:Marketplace at Huaqiangbei, Shenzhen — 1.jpg",
+   "label": "2018年も8494万元"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でもその後、値尚互動の株は、\n2019年の終わりに、\n裁判所の競売にかけられたの。",
+   "img": "commons:Shenzhen Stock Exchange 2.jpg",
+   "label": "2019年末　値尚互動の株が競売に"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "偽物で稼いだ会社が、\n先に売りに出されたのだ。",
+   "img": "art:52",
+   "label": "先に売りに出された"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ちなみに、作った会社の子会社は、\nカザフスタンとの国境の町、\nホルゴスにあったの。",
+   "img": "commons:Khorgas gate.jpg",
+   "label": "ホルゴスの国境の門（新疆ウイグル自治区）"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "どうして、\nそんな遠くの町なのだ？",
+   "img": "commons:Chinese-Kazakh Khorgas border.jpg",
+   "label": "中国とカザフスタンの国境"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ホルゴスは、当時、税金がとても安い町で、\n映画やネットの会社が、\nたくさん籍を置いていたの。",
+   "img": "commons:G30 map.svg",
+   "label": "ホルゴス＝中国の西の端"
+  },
+  {
+   "type": "title",
+   "sub": "第四層",
+   "t": "ルールか、表現か",
+   "sec": "第四層　ルールは守られない？",
+   "font": "reggae",
+   "x": {
+    "head": "偽物のポケモンゲーム\n「遊び方のルールは\n著作権で守られない」",
+    "img": [
+     "commons:China court room.jpg"
+    ],
+    "bubble": "言い訳なのだ？",
+    "who": "z",
+    "post": "株式会社ポケモンは2021年12月、中国の6社を訴えました。被告の会社は「ゲームの遊び方のルールは著作権では守られない」と反論。裁判所は、キャラクターや主人公、マップが一つずつ対応し、数値の体系まで同じだとして、著作権の侵害と不正競争を認めました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "株式会社ポケモンが訴えたのは、\n2021年の12月3日。\n深圳の裁判所よ。",
+   "img": "rel:P=commons:Mega Tokyo Pokémon Center 1.jpg|株式会社ポケモン@0.17,0.42;C=commons:深圳市中级人民法院大楼.jpg|深圳市　中級人民法院@0.83,0.42;P>C:訴えた（2021年12月）",
+   "label": "訴え（2021年12月3日）"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "中級人民法院って、\nなんなのだ？",
+   "img": "commons:P.R.C Court Insignia.svg",
+   "label": "中級人民法院とは？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "中国の裁判所は、下から、基層、中級、\n高級、最高の4段。大きな事件は、\n2段目の中級から始まることがあるの。",
+   "img": "commons:深圳市中级人民法院大楼.jpg@crop=0.0,0.25,1.0,0.75",
+   "label": "中級は下から2段目"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "相手は、作った会社や配信した会社など\n6社。求めた賠償は、5億元。\n判決のころのお金で、約110億円よ。",
+   "img": "commons:深圳市中级人民法院大楼.jpg",
+   "label": "深圳市中級人民法院",
+   "big": "請求5億元",
+   "bf": "mincho"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "そっくりなんだから、\nすぐに勝てるのだ。",
+   "img": "art:7",
+   "label": "すぐ勝てる？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それが、被告の会社は、こう言い返したの。\nゲームの遊び方のルールは、\n著作権では守られない。",
+   "img": "commons:China court room.jpg",
+   "label": "中国の法廷（イメージ）"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ルールって、\nどういうことなのだ？",
+   "img": "art:63",
+   "label": "中国の裁判所の紋章"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "モンスターを捕まえて、育てて、戦わせる。\nこういう遊び方そのものは、\nだれでも使っていいアイデアなの。",
+   "img": "row:art:25|ピカチュウの絵＝守られる;sil:art:25|捕まえて戦う遊び方＝ルール",
+   "label": "絵は守られる、遊び方は自由"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "だから、遊び方が似ているだけなら、\nまねにはならない、という言い分ね。",
+   "img": "art:134",
+   "label": "遊び方が似ているだけ？"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "でも、サトシとピカチュウが\n出てきたら、遊び方どころじゃ\nないのだ。",
+   "img": "art:6",
+   "label": "サトシとピカチュウまで"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "裁判所も、そう見たわ。キャラクターも、\n主人公も、マップも、本物と\n一つずつ対応している。",
+   "img": "web:https://www.gamespark.jp/imgs/zoom/956399.jpg@crop=0.0,0.0,0.6,1.0",
+   "label": "一つずつ対応している"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "強さの数字の組み立てまで同じ。\nそれは、ルールではなく、\n物語の表現をまねしたものだ、と。",
+   "img": "art:149",
+   "label": "数字の組み立てまで同じ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それに、正式なライセンスと書いて\n人を呼んだのは、ずるい競争、\nつまり不正競争にもなる、とされたの。",
+   "img": "web:https://automaton-media.com/wp-content/uploads/2024/09/pokemon-20240917-310929-001.jpg@crop=0.0,0.06,1.0,0.14",
+   "label": "うその宣伝は不正競争"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "判決は、2024年の7月12日。",
+   "img": "commons:Legal Gavel (27571702173).jpg",
+   "label": "一審判決（2024年7月12日）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "作った会社に、1億700万元の\n賠償を命じたわ。\n約23億4000万円よ。",
+   "img": "rel:C=commons:深圳市中级人民法院，刑事审判区.jpg|深圳の裁判所@0.5,0.17;M=commons:Tianhe CBD.jpg|麦馳@0.17,0.75;O=commons:Huaqiangbei July 2024 (1).jpg|ほかの3社@0.83,0.75;C>M:1.07億元を払え;C>O:一部を一緒に払え",
+   "label": "判決が命じたこと",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "5億元の請求の、\n5分の1くらいなのだ。\nそれでも、23億円なのだ！",
+   "img": "art:25",
+   "label": "請求の約5分の1",
+   "big": "賠償 23億円",
+   "bf": "mincho"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "株式会社ポケモンは、この判決を、\n9月に日本語でも発表したわ。",
+   "img": "doc_345_title.png",
+   "label": "株式会社ポケモンの発表（2024年9月13日）"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "日本の会社が、中国の裁判所で、\nちゃんと勝ったのだ。",
+   "img": "art:248",
+   "label": "中国の裁判所で勝った"
+  },
+  {
+   "type": "title",
+   "sub": "最深層",
+   "t": "本物より先に来た偽物",
+   "sec": "最深層　本物より先に来た偽物",
+   "font": "mincho",
+   "x": {
+    "head": "偽物のポケモンゲームは\n本物の中国語版より\n1年以上早かった",
+    "img": [
+     "commons:Nintendo-3DS-AquaOpen.jpg"
+    ],
+    "bubble": "偽物が先なのだ",
+    "who": "z",
+    "post": "偽物のポケモンゲーム「口袋妖怪：复刻」の配信は2015年7月。本物のポケモンのゲームが初めて中国語に対応したのは、2016年11月の『サン・ムーン』でした。中国語の正式な名前が決まったのも2016年。偽物のほうが、1年以上早く中国語で遊ばれていたのです。"
+   }
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "でも、どうして偽物が、\nそんなに売れたのだ？",
+   "img": "commons:Pokemon Hub HK TST 20171215.jpg",
+   "label": "どうして売れた？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ここに、もうひとつ\n大事な日付があるの。",
+   "img": "art:251",
+   "label": "大事な日付"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "本物のポケモンのゲームが、初めて\n中国語に対応したのは、2016年の11月。\nサン・ムーンよ。",
+   "img": "commons:Alola Map.png",
+   "label": "サン・ムーンのアローラ地方"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "偽物は、2015年の7月から\n配信されていたのだ。",
+   "img": "commons:Nintendo-3DS-AquaOpen.jpg",
+   "label": "本物の中国語版は2016年11月",
+   "big": "偽物が先",
+   "bf": "mincho"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そう。偽物のほうが、\n1年以上も早く、\n中国語で遊ばれていたの。",
+   "img": "row:web:https://automaton-media.com/wp-content/uploads/2024/09/pokemon-20240917-310929-001.jpg@crop=0.0,0.0,1.0,0.2|偽物　2015年7月>commons:Alola Map.png|本物の中国語版　2016年11月",
+   "label": "偽物が先だった",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "中国語の正式な名前も、\n2016年の2月に、やっと決まったわ。\n精霊、宝可夢、という書き方ね。",
+   "img": "art:722",
+   "label": "正式な名前は「精霊宝可夢」"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "香港では、ピカチュウの呼び名が\n北京の発音に合わせて変わることに、\n抗議の行進まで起きたの。",
+   "img": "commons:HK Chater Garden Plaza.jpg",
+   "label": "香港の遮打花園（行進の出発点）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それまでの香港の呼び名は、比卡超。\n広東語で、ピカチュウに近い読み方よ。",
+   "img": "art:26",
+   "label": "香港の呼び名「比卡超」"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2016年の5月、20人ほどが、日本の総領事館まで\n歩いて、名前を変えないでと訴えたわ。",
+   "img": "commons:HK Central Chater Garden Umbrella a.jpg",
+   "label": "遮打花園から日本の総領事館へ"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "ピカチュウの名前で、\nデモまで起きたのだ。",
+   "img": "art:25^art:26",
+   "label": "名前でデモ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "名前が決まる前から、\n偽物が稼いでいたのだ……。",
+   "img": "commons:Pokemon Hub HK TST 20180316.jpg",
+   "label": "香港のポケモンの店（2018年）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "本物が来る前の、空いていた場所に、\n偽物が先に住みついていたのよ。",
+   "img": "art:200",
+   "label": "空いていた場所に偽物"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "話を裁判に戻すわ。\n作った会社たちは、判決を不服として、\n上の裁判所に控訴したの。",
+   "img": "rel:A=commons:深圳市中级人民法院大楼.jpg|一審　深圳の裁判所@0.17,0.42;B=commons:WIPO Arbitration and Mediation Center and the Guangdong High People’s Court Sign Cooperation Agreement.jpg|二審　広東省の高級人民法院@0.83,0.42;A>B:2社が控訴",
+   "label": "控訴",
+   "sec": "最深層　判決のあと"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "控訴したのは、ゲームを作った広州の麦馳と、\nホルゴスにある子会社の、2社よ。",
+   "img": "doc_345_appeal.png",
+   "label": "2社が控訴（株式会社ポケモンの発表）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2024年12月18日の二審では、\n広東省の高級人民法院の院長、\nつまり裁判所のトップが、裁判長を務めたわ。",
+   "img": "commons:WIPO Arbitration and Mediation Center and the Guangdong High People’s Court Sign Cooperation Agreement.jpg",
+   "label": "広東省高級人民法院とWIPOの協力の調印式"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "二審の裁判所は、両方の会社に、\n別のゲームの裁判の判決を、\n参考として見せたそうよ。",
+   "img": "commons:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+   "label": "別の裁判の判決を見せた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ルールだけなら著作権では守られない。\nでも、見た目だけ替えたゲームは、\n不正競争の法律で裁く、という判決よ。",
+   "img": "art:132",
+   "label": "見た目だけ替えたゲームは不正競争"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "メタモンみたいに、\n見た目だけ替えても、\nだめってことなのだ。",
+   "img": "sil:art:132",
+   "label": "見た目だけ替えてもだめ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "話し合いには、スイスのジュネーブにある\n世界知的所有権機関、WIPOから、\n調停をする人まで呼ばれたの。",
+   "img": "commons:WIPO Headquarters in Autumn.jpg",
+   "label": "世界知的所有権機関（ジュネーブ）"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "世界の機関まで\n出てきたのだ。",
+   "img": "commons:China court family mediation room.jpg",
+   "label": "中国の裁判所の調停室（イメージ）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして2025年の2月、調停、\nつまり話し合いでの決着が成立したわ。",
+   "img": "doc_352_title.png",
+   "label": "株式会社ポケモンの発表（2025年2月19日）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "作った会社は、中国の新聞の法治日報と、\n澎湃新聞のサイトに、\n謝罪の声明を出したの。",
+   "img": "doc_cn_top.png",
+   "label": "謝罪声明の中国語の原本"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケモンの知名度と評判に便乗した、\nと自分たちで認めているわ。",
+   "img": "doc_ja_binjo.png",
+   "label": "謝罪声明の参考訳"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして、ゲームは全ての配信を止めて、\n運営を終えた、と。",
+   "img": "doc_ja_owabi.png",
+   "label": "全ての配信を停止し、運営を終了"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "じゃあ、23億円は、\n払われたのだ？",
+   "img": "doc_cn_seal.png",
+   "label": "2社の判子"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "調停でいくらになったかは、\n発表されていないの。",
+   "img": "sil:commons:RMB3-5yuan-A.jpg",
+   "label": "調停の金額は非公表"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "わからないのだ……。",
+   "img": "art:96",
+   "label": "わからない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ただ、謝罪の声明には、\n巨額の経済的な代償を払った、\nと書かれているわ。",
+   "img": "doc_ja_sign.png",
+   "label": "謝罪声明（2025年2月12日）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "広東省の裁判所は、この件を、\nポケモンの中国での権利を守る、\n初めての裁判だと紹介したの。",
+   "img": "commons:China Daily logo.jpg",
+   "label": "中国の報道"
+  },
+  {
+   "w": "m",
+   "face": "think",
+   "t": "今日の話をまとめると、偽物のポケモンは、\n本物が中国語を話す前に、\n中国で稼ぎ始めていた。",
+   "img": "web:https://automaton-media.com/wp-content/uploads/2024/09/pokemon-20240917-310929-001.jpg@crop=0.0,0.38,1.0,0.92^web:https://automaton-media.com/wp-content/uploads/2024/09/pokemon-20240917-310929-001.jpg",
+   "label": "今日のまとめ",
+   "sec": "まとめ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それを止めるのに、\n訴えてから3年以上かかったのよ。",
+   "img": "commons:Wooden hourglass 3.jpg",
+   "label": "訴えてから3年以上"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ボク、正式なライセンスって\n書いてあるゲームを見つけたら、\nまず疑うのだ。",
+   "img": "art:132^art:25",
+   "label": "まず疑う"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "あら、ずんだもんのスマホの\nポケモンGOは、大丈夫？",
+   "img": "art:570^art:25",
+   "label": "ずんだもんのスマホは？"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "……ちゃんと、本物の\nアイコンなのだ。",
+   "img": "commons:Pokémon GO Plus.svg",
+   "label": "本物でした"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "今日の採掘はここまでなのだ。\nチャンネル登録も、よろしくなのだ。",
+   "img": "art:133",
+   "label": "今日の採掘はここまで"
+  },
+  {
+   "type": "ed"
+  }
+ ]
+}
