@@ -1,0 +1,71 @@
+{
+ "no": 40,
+ "title": "中国の偽ポケモンは、本物の中国語版より1年以上早く出ていた。【ポケモン雑学採掘場】",
+ "hook": [
+  "中国のポケモン",
+  "偽物のほうが",
+  "1年早かった"
+ ],
+ "hl": "1年早かった",
+ "lead": "ポケモンそっくりのスマホゲーム「口袋妖怪：复刻」は2015年7月に中国で配信が始まった（2025年の謝罪声明）。本物のポケモンのゲームが初めて中国語に対応したのは2016年11月の『サン・ムーン』で、中国語の正式な名前が決まったのも2016年2月だった。",
+ "video": "-H6MBWIhkDQ",
+ "experiment": "冒頭=B驚きから／タイトル=S言い切り",
+ "lines": [
+  {
+   "w": "m",
+   "t": "中国では、偽物のポケモンが、\n本物より1年以上早く\n中国語で遊ばれていたの",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/game_ash.jpg",
+   "cap": "偽物のゲームの画面",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "偽物が、\n先なのだ！？",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/game_ash.jpg",
+   "cap": "偽物が先？",
+   "face": "shock"
+  },
+  {
+   "w": "m",
+   "t": "偽物の口袋妖怪、復刻は、\n2015年の7月に\n配信が始まったわ",
+   "say": "偽物のこうたいようかい、復刻は、2015年の7月に配信が始まったわ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/doc_ja_start.png",
+   "cap": "謝罪声明（参考訳）"
+  },
+  {
+   "w": "m",
+   "t": "本物が初めて中国語に\n対応したのは、\n2016年11月のサン・ムーン",
+   "img": "commons:Alola Map.png",
+   "cap": "サン・ムーン"
+  },
+  {
+   "w": "z",
+   "t": "偽物のほうが、\n1年以上\n早いのだ……",
+   "img": "art:722",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "中国語の正式な名前が\n決まったのも、\n2016年の2月よ",
+   "img": "art:25",
+   "cap": "精霊宝可夢"
+  },
+  {
+   "w": "m",
+   "t": "その空いていた間に、\n偽物が稼いでいたの",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/game_battle.jpg",
+   "cap": "偽物の対戦画面"
+  },
+  {
+   "w": "m",
+   "t": "そのあとの裁判は、\n本編で掘ったわ",
+   "img": "web:https://i.ytimg.com/vi/-H6MBWIhkDQ/maxresdefault.jpg^web:https://i.ytimg.com/vi/-H6MBWIhkDQ/hqdefault.jpg^web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/game_store.jpg"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/-H6MBWIhkDQ/maxresdefault.jpg^web:https://i.ytimg.com/vi/-H6MBWIhkDQ/hqdefault.jpg^web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/game_store.jpg",
+   "face": "happy"
+  }
+ ]
+}
