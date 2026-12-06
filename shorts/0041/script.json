@@ -1,0 +1,71 @@
+{
+ "no": 41,
+ "title": "ポケモンGOが無い中国で、無料ゲーム1位になったそっくりアプリ。【ポケモン雑学採掘場】",
+ "hook": [
+  "ポケモンGOが無い中国",
+  "無料ゲーム1位は",
+  "そっくりアプリ"
+ ],
+ "hl": "そっくりアプリ",
+ "lead": "ポケモンGOは中国本土では配信されていない（グーグルのサービスが使えず、2017年1月にはゲームの業界団体が地理情報の安全を理由にARゲームの審査を止めると発表）。2016年7月、中国のiOSの無料ゲームで1位になったのは、深圳の会社が作った「城市精霊GO」で、アイコンはピカチュウに似た黄色いキャラクターだった。",
+ "video": "-H6MBWIhkDQ",
+ "experiment": "冒頭=A今まで／タイトル=S言い切り",
+ "lines": [
+  {
+   "w": "m",
+   "t": "ポケモンGOって、\n中国で遊べると思う？",
+   "img": "commons:Pokémon Go Release Map.svg",
+   "cap": "ポケモンGOの配信地域"
+  },
+  {
+   "w": "z",
+   "t": "どこでも\n遊べるのだ",
+   "img": "commons:Pokémon Go Release Map.svg",
+   "cap": "どこでも？",
+   "face": "happy"
+  },
+  {
+   "w": "m",
+   "t": "それが、中国では\n今も配信されて\nいないの",
+   "img": "commons:Topology of the Chinese firewall.svg",
+   "cap": "グーグルは中国で止められている",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "t": "2016年の7月、\n中国の無料ゲームの\n1位はこれだった",
+   "img": "commons:App Store icon.webp",
+   "cap": "中国のApp Storeの無料1位"
+  },
+  {
+   "w": "m",
+   "t": "城市精霊GO。\n地図の上で怪物を\n捕まえるゲームよ",
+   "say": "じょうしせいれいゴー。地図の上で怪物を捕まえるゲームよ",
+   "img": "sil:art:25",
+   "cap": "アイコンは黄色いキャラ"
+  },
+  {
+   "w": "z",
+   "t": "名前まで\nGOなのだ……",
+   "img": "art:570",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "作った人は、弁護士から\n手紙が来ても構わないと\n答えていたわ",
+   "img": "art:571",
+   "cap": "作った人の答え"
+  },
+  {
+   "w": "m",
+   "t": "もっと大胆な偽物の話は、\n本編で掘ったわ",
+   "img": "web:https://i.ytimg.com/vi/-H6MBWIhkDQ/maxresdefault.jpg^web:https://i.ytimg.com/vi/-H6MBWIhkDQ/hqdefault.jpg^web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/game_store.jpg"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/-H6MBWIhkDQ/maxresdefault.jpg^web:https://i.ytimg.com/vi/-H6MBWIhkDQ/hqdefault.jpg^web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/game_store.jpg",
+   "face": "happy"
+  }
+ ]
+}
