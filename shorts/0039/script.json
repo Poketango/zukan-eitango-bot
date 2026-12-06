@@ -1,0 +1,71 @@
+{
+ "no": 39,
+ "title": "中国の偽ポケモンゲームが、宣伝に堂々と書いたうその一言。【ポケモン雑学採掘場】",
+ "hook": [
+  "中国の偽ポケモン",
+  "宣伝に書いた",
+  "うその一言"
+ ],
+ "hl": "うその一言",
+ "lead": "2015年7月から中国で配信されたポケモンそっくりのスマホゲーム「口袋妖怪：复刻」は、宣伝に「高度还原（高度に再現）」「正版授权（正式なライセンス）」と書いていた。株式会社ポケモンの許しはなく、2024年7月、深圳市中級人民法院は著作権の侵害と不正競争を認め、1.07億元（約23.4億円）の賠償を命じた。",
+ "video": "-H6MBWIhkDQ",
+ "experiment": "冒頭=A今まで／タイトル=T続き",
+ "lines": [
+  {
+   "w": "m",
+   "t": "中国のアプリのお店に、\nこんなゲームが\n出ていたの",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/game_store.jpg@crop=0.0,0.38,1.0,0.92",
+   "cap": "実際の宣伝画像"
+  },
+  {
+   "w": "z",
+   "t": "サトシとピカチュウ、\nミジュマルとポカブ\nなのだ！",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/game_store.jpg@crop=0.0,0.38,1.0,0.92",
+   "cap": "宣伝画像",
+   "face": "surprise"
+  },
+  {
+   "w": "m",
+   "t": "名前は口袋妖怪、復刻。\n2015年から配信された\n偽物よ",
+   "say": "名前はこうたいようかい、復刻。2015年から配信された偽物よ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/game_ash.jpg",
+   "cap": "ゲームの中の画面"
+  },
+  {
+   "w": "m",
+   "t": "宣伝の言葉は、\n高度に再現。\nそして……",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/game_store.jpg@crop=0.0,0.0,1.0,0.12",
+   "cap": "アプリのお店の説明"
+  },
+  {
+   "w": "m",
+   "t": "正式なライセンス",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/game_store.jpg@crop=0.0,0.0,1.0,0.12",
+   "cap": "「正版授权」",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "許してもらって\nないのに、\nなのだ！？",
+   "img": "art:132",
+   "face": "shock"
+  },
+  {
+   "w": "m",
+   "t": "裁判所は、そのうそも\nずるい競争だとして、\n約23億円の賠償を命じたわ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/doc_345_money.png",
+   "cap": "株式会社ポケモンの発表"
+  },
+  {
+   "w": "m",
+   "t": "どれだけ稼いだかは、\n本編で掘ったわ",
+   "img": "web:https://i.ytimg.com/vi/-H6MBWIhkDQ/maxresdefault.jpg^web:https://i.ytimg.com/vi/-H6MBWIhkDQ/hqdefault.jpg^web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/game_store.jpg"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/-H6MBWIhkDQ/maxresdefault.jpg^web:https://i.ytimg.com/vi/-H6MBWIhkDQ/hqdefault.jpg^web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/026/game_store.jpg",
+   "face": "happy"
+  }
+ ]
+}
