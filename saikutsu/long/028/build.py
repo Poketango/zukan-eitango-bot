@@ -280,7 +280,7 @@ script = {
     "no": 28,
     "title": "パルワールドをめぐる任天堂の特許出願、退けた決め手はファンが作ったポケモンの動画だった。",
     "neta": "パルワールドをめぐる任天堂の特許と、ファンが作ったポケモンの動画（新規）",
-    "thumb": {"layout": "v2", "pre": "任天堂の特許を止めたのは", "big": ["ファンの", "動画"], "hl": 1, "hl_color": "red",
+    "thumb": {"file": "thumbnail.jpg", "layout": "v2", "pre": "任天堂の特許を止めたのは", "big": ["ファンの", "動画"], "hl": 1, "hl_color": "red",
               "fonts": ["potta", "mincho"], "pre_font": "maru", "pre_size": 58, "back": JPO1,
               "photo": F_NICE, "photo_label": "特許の図", "chara": None, "big_w": 600},
     "lines": L,
