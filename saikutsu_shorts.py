@@ -343,7 +343,8 @@ def meta(s):
             + credits_text() +
             "音声：VOICEVOX:四国めたん、VOICEVOX:ずんだもん\n立ち絵：坂本アヒル様\n効果音：OtoLogic（https://otologic.jp）\n"
             "※ファンが運営する非公式のチャンネルです。株式会社ポケモン、任天堂、クリーチャーズ、ゲームフリークとは関係ありません。\n\n"
-            "#ポケモン #ポケモン雑学 #ポケモン雑学採掘場 #shorts")
+            + (f"{s['ask']}\n\n" if s.get("ask") else "")   # 2026-12-08：終わり=Q（問いかけ）の回は説明欄の最後にも同じ問いを入れる
+            + "#ポケモン #ポケモン雑学 #ポケモン雑学採掘場 #shorts")
     return (s["title"] + " #shorts")[:100], desc
 
 
