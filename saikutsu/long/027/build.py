@@ -265,7 +265,7 @@ script = {
     "no": 27,
     "title": "ポケモンGOの位置偽装を売った集団は、5億円を払い、ポケモンGOも禁止された。",
     "neta": "ポケモンGOの改造版を売った集団が5億円の判決（新規）",
-    "thumb": {"layout": "v2", "pre": "ポケモンGOのズルを売って", "big": ["賠償", "5億円"], "hl": 1, "hl_color": "red",
+    "thumb": {"file": "thumbnail.jpg", "layout": "v2", "pre": "ポケモンGOのズルを売って", "big": ["賠償", "5億円"], "hl": 1, "hl_color": "red",
               "fonts": ["potta", "mincho"], "pre_font": "maru", "pre_size": 58, "back": OAKFB,
               "photo": D_STORE, "photo_label": "判決の文", "chara": None, "big_w": 600},
     "lines": L,
