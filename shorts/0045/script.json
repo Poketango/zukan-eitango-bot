@@ -1,0 +1,72 @@
+{
+ "no": 45,
+ "title": "パルワールドを訴えたポケモンの特許は、パルワールドの発売後に出願されていた。【ポケモン雑学採掘場】",
+ "hook": [
+  "パルワールドを訴えた",
+  "特許の出願は",
+  "発売のあと"
+ ],
+ "hl": "発売のあと",
+ "lead": "2024年9月、任天堂と株式会社ポケモンはパルワールドのポケットペアを特許3件で東京地裁に訴えた。3件（第7493117号、第7528390号、第7545191号）の出願は2024年2月26日・3月5日・7月30日で、パルワールドの発売（2024年1月19日）のあと。ただし2021年12月22日の出願から分けた分割出願なので、元の出願の日付を引き継いでいる。第7545191号は出願から28日で登録され、その22日後に訴えが起きた（ポケットペアの声明、AUTOMATON、Google Patents）。",
+ "ask": "あとから分けて出願する仕組み、あなたはずるいと思いますか？",
+ "video": "Xr9bT2lsxHU",
+ "experiment": "冒頭=A今まで／タイトル=S言い切り／終わり=Q問いかけ",
+ "lines": [
+  {
+   "w": "m",
+   "t": "パルワールドが訴えられた\n特許って、いつ出願されたと思う？",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/028/pal_11.jpg",
+   "cap": "パルワールド"
+  },
+  {
+   "w": "z",
+   "t": "パルワールドより、\nずっと前なのだ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/028/pal_11.jpg",
+   "cap": "ずっと前？",
+   "face": "happy"
+  },
+  {
+   "w": "m",
+   "t": "それが、3つとも、\n発売のあとなの",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/028/pat_0007528390000010.png",
+   "cap": "特許第7528390号の図",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "あとから取って、\n訴えたのだ！？",
+   "img": "art:68",
+   "face": "shock"
+  },
+  {
+   "w": "m",
+   "t": "元の出願は、2021年。\nそこから切り分けた、\n分割出願なのよ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/028/pat_0007493117000012.png",
+   "cap": "同じ元から分けた特許"
+  },
+  {
+   "w": "m",
+   "t": "切り分けた出願は、元の\n出願の日付を引き継げるの",
+   "img": "commons:Japan Patent Office.jpg",
+   "cap": "特許庁の決まり"
+  },
+  {
+   "w": "m",
+   "t": "3つ目は、出願から28日で\n登録され、その22日後に\n訴えが起きたわ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/028/pat_0007545191000010.png",
+   "cap": "特許第7545191号の図"
+  },
+  {
+   "w": "m",
+   "t": "この仕組み、あなたは\nずるいと思う？",
+   "img": "art:202",
+   "cap": "あなたはずるいと思う？"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/Xr9bT2lsxHU/maxresdefault.jpg^web:https://i.ytimg.com/vi/Xr9bT2lsxHU/hqdefault.jpg^commons:Buisiness Court Meguro.jpg",
+   "face": "happy"
+  }
+ ]
+}
