@@ -18,7 +18,7 @@
   "pre_font": "maru",
   "pre_size": 58,
   "back": "commons:Japan Patent Office Building 20150915.jpg",
-  "photo": "web:https://patentimages.storage.googleapis.com/08/dd/a1/ce87d272146778/0007545191000010.png",
+  "photo": "pat_0007545191000010.png",
   "photo_label": "特許の図",
   "chara": null,
   "big_w": 600
@@ -67,7 +67,7 @@
    "w": "m",
    "face": "normal",
    "t": "始まりは、ポケモンに似ていると\n言われた、あのゲームとの裁判よ。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_efec2f6aaaca15d66e30455e3b57383fdaa246c5.1920x1080.jpg",
+   "img": "pal_11.jpg",
    "label": "あのゲーム"
   },
   {
@@ -80,7 +80,7 @@
    "w": "z",
    "face": "happy",
    "t": "めたん、見てほしいのだ。\nボールを投げて、モンスターを\n捕まえたのだ。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.1920x1080.jpg",
+   "img": "pal_00.jpg",
    "sec": "導入　ボールを投げて捕まえる",
    "label": "ボールで捕まえる？"
   },
@@ -95,7 +95,7 @@
    "w": "z",
    "face": "happy",
    "t": "パルワールドなのだ。\n捕まえた仲間に、拠点で\n働いてもらうのだ。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_1e6f7cf3c58086df2a3e9b13a988c2681d372b2d.1920x1080.jpg",
+   "img": "pal_06.jpg",
    "label": "拠点で働く仲間"
   },
   {
@@ -134,7 +134,7 @@
    "x": {
     "head": "パルワールドは発売から\n約1か月で\n2500万人が遊んだ",
     "img": [
-     "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_efec2f6aaaca15d66e30455e3b57383fdaa246c5.1920x1080.jpg"
+     "pal_11.jpg"
     ],
     "bubble": "すごい数なのだ",
     "who": "z",
@@ -145,7 +145,7 @@
    "w": "m",
    "face": "normal",
    "t": "パルワールドは、2024年の\n1月19日に出たゲームよ。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_648ed4266fc18f413292292741304ef648421c55.1920x1080.jpg",
+   "img": "pal_01.jpg",
    "label": "2024年1月19日に発売"
   },
   {
@@ -173,14 +173,14 @@
    "w": "m",
    "face": "normal",
    "t": "モンスターを捕まえて、戦わせる。\nここまでは、ポケモンと同じ。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_06e27c15c7b4b10233c937b887cf6a6925c83009.1920x1080.jpg",
+   "img": "pal_04.jpg",
    "label": "捕まえて、戦わせる"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "でも、捕まえた仲間を、\n工場で働かせたり、\n銃を持たせたりもできるの。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_e2c34987fa3f3893480afed747b0c2ede52e5a31.1920x1080.jpg",
+   "img": "pal_08.jpg",
    "label": "銃を持たせることもできる"
   },
   {
@@ -210,14 +210,14 @@
    "w": "z",
    "face": "shock",
    "t": "2500万人！？\n大ヒットなのだ。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_43ed640c916ec689981a74f0818e5b9c77204d1c.1920x1080.jpg",
+   "img": "pal_12.jpg",
    "label": "大ヒット"
   },
   {
    "w": "m",
    "face": "normal",
-   "t": "見た目がポケモンに似ている、\nという声も、たくさん出たの。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_c6a8e8dc8640ebd1409b1e72fe6e9db7d1c1d57a.1920x1080.jpg",
+   "t": "見た目がポケモンに似ているという\n声も、たくさん出たの。",
+   "img": "pal_13.jpg",
    "label": "似ていると言われたパル"
   },
   {
@@ -230,7 +230,7 @@
   {
    "w": "m",
    "face": "normal",
-   "t": "ポケモンの、いかなる利用も\n許諾していない。調べたうえで、\n適切な対応を取る、と。",
+   "t": "ポケモンの、いかなる利用も\n許諾していない。調べたうえで、\n適切な対応を取るとしたの。",
    "img": "commons:Logo of The Pokémon Company.jpg",
    "label": "「許諾しておりません」"
   },
@@ -245,7 +245,7 @@
    "w": "m",
    "face": "normal",
    "t": "そして、訴えが起きたのは、\nそれから約8か月後のことよ。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_348aae38bc825f667656e5f9c1287761c1d339f7.1920x1080.jpg",
+   "img": "pal_09.jpg",
    "label": "約8か月後"
   },
   {
@@ -257,7 +257,7 @@
    "x": {
     "head": "任天堂とポケモン社は\nパルワールドを\n著作権ではなく特許で訴えた",
     "img": [
-     "web:https://patentimages.storage.googleapis.com/54/7e/89/1f256fa95c5d5c/0007545191000009.png"
+     "pat_0007545191000009.png"
     ],
     "bubble": "特許なのだ？",
     "who": "z",
@@ -282,7 +282,7 @@
    "w": "z",
    "face": "think",
    "t": "見た目がポケモンに\nそっくりだから、なのだ？",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_84c7d900e173e6933057bf2038eb61288db8f5bb.1920x1080.jpg",
+   "img": "pal_15.jpg",
    "label": "見た目が似ているから？"
   },
   {
@@ -325,7 +325,7 @@
    "w": "m",
    "face": "normal",
    "t": "取れるの。ゲームの動かし方を、\nプログラムの発明として出すのよ。",
-   "img": "web:https://patentimages.storage.googleapis.com/66/31/0c/455468a86c2eb9/0007545191000012.png",
+   "img": "pat_0007545191000012.png",
    "label": "特許の図（狙いを定める）"
   },
   {
@@ -339,7 +339,7 @@
    "w": "m",
    "face": "normal",
    "t": "1つ目。照準を合わせてボールを投げ、\n当たったら、捕まえられたかを\n判定する仕組み。",
-   "img": "web:https://patentimages.storage.googleapis.com/54/7e/89/1f256fa95c5d5c/0007545191000009.png",
+   "img": "pat_0007545191000009.png",
    "label": "特許第7545191号の図"
   },
   {
@@ -360,7 +360,7 @@
    "w": "m",
    "face": "normal",
    "t": "しかも、ボールの代わりに、\n戦う仲間を選んで投げれば、\nそのまま戦わせることもできる。",
-   "img": "web:https://patentimages.storage.googleapis.com/78/b8/59/d6f0a2eb8e9500/0007545191000013.png",
+   "img": "pat_0007545191000014.png",
    "label": "仲間を投げて戦わせる"
   },
   {
@@ -374,7 +374,7 @@
    "w": "m",
    "face": "normal",
    "t": "そうね。図を見ると、\nアルセウスの遊び方に、\nよく似ているわね。",
-   "img": "web:https://patentimages.storage.googleapis.com/08/dd/a1/ce87d272146778/0007545191000010.png",
+   "img": "pat_0007545191000010.png",
    "label": "図9「Nice!」　捕まえた"
   },
   {
@@ -395,21 +395,21 @@
    "w": "m",
    "face": "normal",
    "t": "2つ目は、狙っているあいだに、\n捕まえやすさを表示する仕組み。",
-   "img": "web:https://patentimages.storage.googleapis.com/1d/30/d9/e370bdd9e19eb4/0007493117000012.png",
+   "img": "pat_0007493117000013.png",
    "label": "特許第7493117号の図"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "3つ目は、仲間に乗って移動して、\n空中で、空を飛べる仲間に\n乗りかえる仕組みよ。",
-   "img": "web:https://patentimages.storage.googleapis.com/31/6b/81/ec8e7f9cb600fd/0007528390000010.png",
+   "img": "pat_0007528390000010.png",
    "label": "特許第7528390号の図"
   },
   {
    "w": "z",
    "face": "think",
    "t": "どれも、パルワールドで\nできることなのだ……。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_b3cea7c9f04a67d784d4c6a0c157a11d6268b189.1920x1080.jpg",
+   "img": "pal_02.jpg",
    "label": "パルワールドで空を飛ぶ"
   },
   {
@@ -423,7 +423,7 @@
    "w": "z",
    "face": "surprise",
    "t": "2500万人のゲームで、\n500万円なのだ？",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_b463e0cc770b5ea81230a1db561c100f5fdb3c30.1920x1080.jpg",
+   "img": "pal_07.jpg",
    "label": "意外と少ない？"
   },
   {
@@ -442,7 +442,7 @@
    "x": {
     "head": "パルワールドを訴えた特許は\n3つとも\n発売のあとに出願されていた",
     "img": [
-     "web:https://patentimages.storage.googleapis.com/e4/1b/1d/bbc5c57751ef2c/0007528390000008.png"
+     "pat_0007528390000008.png"
     ],
     "bubble": "あとからなのだ？",
     "who": "z",
@@ -460,21 +460,21 @@
    "w": "m",
    "face": "normal",
    "t": "1つ目は、2024年の2月26日。\n2つ目は、3月5日。\n3つ目は、7月30日。",
-   "img": "web:https://patentimages.storage.googleapis.com/17/a8/7f/10ccecc2b7e8f7/0007493117000013.png",
+   "img": "pat_0007493117000012.png",
    "label": "3つの特許の出願日"
   },
   {
    "w": "z",
    "face": "think",
    "t": "パルワールドが出たのは、\n1月19日なのだ。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_c386fc9813a95c54a4c9c024bf21e5011bcaadad.1920x1080.jpg",
+   "img": "pal_14.jpg",
    "label": "パルワールドは1月19日"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "そう。3つとも、パルワールドが\n出たあとに、出願されているの。",
-   "img": "row:commons:Pokémon Legends Arceus Logo.png|2021年12月　元の出願>web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_efec2f6aaaca15d66e30455e3b57383fdaa246c5.1920x1080.jpg|2024年1月　パルワールド発売>web:https://patentimages.storage.googleapis.com/54/7e/89/1f256fa95c5d5c/0007545191000009.png@crop=0,0,1,0.6|2024年7月　分けた出願",
+   "img": "row:commons:Pokémon Legends Arceus Logo.png|2021年12月　元の出願>pal_11.jpg|2024年1月　パルワールド発売>pat_0007545191000009.png@crop=0,0,1,0.6|2024年7月　分けた出願",
    "label": "出願はどれも発売のあと",
    "ans": true
   },
@@ -554,7 +554,7 @@
    "w": "m",
    "face": "normal",
    "t": "ただ、速さは目立ったわ。\n3つ目の特許は、出願から\nわずか28日で登録されたの。",
-   "img": "web:https://patentimages.storage.googleapis.com/87/aa/bd/d43bc2aeb9c8cc/0007545191000019.png",
+   "img": "pat_0007545191000019.png",
    "label": "出願から28日で登録"
   },
   {
@@ -575,7 +575,7 @@
    "w": "m",
    "face": "normal",
    "t": "しかも、この元の出願からは、\nその後も、いくつもの出願が\n切り分けられ続けているわ。",
-   "img": "web:https://patentimages.storage.googleapis.com/ac/c6/e5/f9874ca058ad85/0007545191000018.png",
+   "img": "pat_0007545191000018.png",
    "label": "同じ元から分けた出願の図"
   },
   {
@@ -612,7 +612,7 @@
    "w": "m",
    "face": "normal",
    "t": "そのうえで、ゲームを変えたの。\n2024年の11月30日の更新で、\nパルを投げて出すのをやめた。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_a99fba5536acde781bd863cb3555c10b5b96c0ae.1920x1080.jpg",
+   "img": "pal_05.jpg",
    "label": "投げて出すのをやめた"
   },
   {
@@ -633,7 +633,7 @@
    "w": "z",
    "face": "sad",
    "t": "遊び方が、\n変わってしまったのだ。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_6ce0960860f1009b7d10ba225ead4cc377286115.1920x1080.jpg",
+   "img": "pal_10.jpg",
    "label": "遊び方が変わった"
   },
   {
@@ -660,7 +660,7 @@
   {
    "w": "m",
    "face": "normal",
-   "t": "前からほかのゲームにあった仕組みなら、\nそもそも特許にしてはいけなかった、\nという主張よ。",
+   "t": "前からほかのゲームにあった仕組みなら、\nそもそも特許にしてはいけなかった\nという主張よ。",
    "img": "commons:Konami 4th logo 1.svg",
    "label": "前からあったなら無効"
   },
@@ -696,7 +696,7 @@
    "w": "m",
    "face": "normal",
    "t": "呼び出した仲間を、戦わせる\n仕組みの特許よ。",
-   "img": "web:https://patentimages.storage.googleapis.com/f0/52/fb/3a2cd3a19c2850/0007545191000014.png",
+   "img": "pat_0007545191000013.png",
    "label": "仲間を戦わせる仕組み"
   },
   {
@@ -824,7 +824,7 @@
   {
    "w": "m",
    "face": "normal",
-   "t": "あれは、ポケモンの著作権を侵害する\nゲームの動画にすぎない、と。",
+   "t": "あれは、ポケモンの著作権を侵害する\nゲームの動画にすぎないって。",
    "img": "art:151",
    "label": "「著作権を侵害するゲームの動画」"
   },
@@ -905,7 +905,7 @@
    "w": "m",
    "face": "normal",
    "t": "ちなみに、パルワールドは、\n2026年の7月10日に、ついに\n完成版の1.0が出たわ。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_cd7b46028d10c21db8fc8217192094d309efcebc.1920x1080.jpg",
+   "img": "pal_03.jpg",
    "label": "完成版（2026年7月）"
   },
   {
@@ -933,7 +933,7 @@
    "w": "m",
    "face": "normal",
    "t": "それに、裁判で争っている3つの特許は、\nもう登録されていて、この判断で\n消えるわけではないの。",
-   "img": "web:https://patentimages.storage.googleapis.com/ca/83/5d/13738aa0ecfbf1/0007528390000011.png",
+   "img": "pat_0007528390000011.png",
    "label": "裁判の3つの特許は別"
   },
   {
@@ -954,7 +954,7 @@
    "w": "m",
    "face": "normal",
    "t": "仕組みを考えた人を守るのも、\n似た遊びを作る自由を守るのも、\nどちらも大事な考え方だものね。",
-   "img": "web:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_88c603ab6cd66c229d3283d312a50d14e3e4c77c.1920x1080.jpg",
+   "img": "pal_16.jpg",
    "label": "守りたいものは、どちらも大事"
   },
   {
