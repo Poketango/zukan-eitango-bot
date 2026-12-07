@@ -1,0 +1,76 @@
+{
+ "no": 43,
+ "title": "ポケモンGOの改造版を売った集団、ナイアンティックが訴えた3つの理由。【ポケモン雑学採掘場】",
+ "hook": [
+  "ポケモンGOの改造版",
+  "訴えられた",
+  "3つの理由"
+ ],
+ "hl": "3つの理由",
+ "lead": "2019年6月、ナイアンティックはポケモンGOの改造版「PokeGo++」を売っていた集団グローバル++を、カリフォルニア州の連邦裁判所に訴えた。理由は、著作権の侵害（元のプログラムを最大99%そのまま使ったと主張）、許しなくコンピューターに入ることを禁じる法律（コンピューター詐欺・不正利用防止法）への違反、規約を破らせたこと。2021年の判決で集団はこれらを認め、500万ドルを払うことになった。",
+ "video": "LgdFWPSY9Nw",
+ "experiment": "冒頭=A今まで／タイトル=T続き／終わり=N今まで",
+ "lines": [
+  {
+   "w": "m",
+   "t": "ポケモンGOのズルを売ったら、\n何の罪になると思う？",
+   "img": "commons:Pokémon GO logo.svg",
+   "cap": "ポケモンGO"
+  },
+  {
+   "w": "z",
+   "t": "捕まって、\n牢屋行きなのだ？",
+   "img": "commons:Pokémon GO logo.svg",
+   "cap": "牢屋行き？",
+   "face": "surprise"
+  },
+  {
+   "w": "m",
+   "t": "これは、お金を求める裁判よ。\nナイアンティックが挙げた\n理由は、3つ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/027/doc_title.png",
+   "cap": "訴えの記録",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "t": "1つ目は著作権。改造版は、\n元のプログラムを最大99%\nそのまま使っていた、と",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/027/doc_copy.png",
+   "cap": "「著作権の侵害」"
+  },
+  {
+   "w": "m",
+   "t": "2つ目は、許しなく人の\nコンピューターに入るのを\n禁じる法律よ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/027/doc_cfaa.png",
+   "cap": "不正アクセスを禁じる法律"
+  },
+  {
+   "w": "z",
+   "t": "どこに\n入ったのだ？",
+   "img": "art:233",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "公式のアプリのふりをして、\nサーバーとやり取りしていたの",
+   "img": "commons:Racks Amravati Data Center.jpg",
+   "cap": "サーバー（イメージ）"
+  },
+  {
+   "w": "m",
+   "t": "3つ目は、遊ぶ人に\n規約を破らせたこと。\n判決で、全部認めたわ",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/027/doc_contract.png",
+   "cap": "規約の違反"
+  },
+  {
+   "w": "m",
+   "t": "払ったお金は、\n本編で掘ったわ",
+   "img": "web:https://i.ytimg.com/vi/LgdFWPSY9Nw/maxresdefault.jpg^web:https://i.ytimg.com/vi/LgdFWPSY9Nw/hqdefault.jpg^web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/027/doc_title.png"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/LgdFWPSY9Nw/maxresdefault.jpg^web:https://i.ytimg.com/vi/LgdFWPSY9Nw/hqdefault.jpg^web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/027/doc_title.png",
+   "face": "happy"
+  }
+ ]
+}
