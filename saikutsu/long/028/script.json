@@ -194,7 +194,7 @@
    "w": "m",
    "face": "normal",
    "t": "その組み合わせが受けて、\n発売から約1か月で、\n2500万人が遊んだわ。",
-   "img": "commons:Xbox Game Pass 2020 logo - colored version.svg",
+   "img": "pal_12.jpg",
    "label": "約1か月で2500万人",
    "big": "2500万人",
    "bf": "reggae"
@@ -203,14 +203,14 @@
    "w": "m",
    "face": "normal",
    "t": "内訳は、Steamで売れたのが\n約1500万本、Xboxで遊んだ人が\n約1000万人よ。",
-   "img": "art:59",
-   "label": "Steamで1500万本"
+   "img": "commons:Xbox Game Pass 2020 logo - colored version.svg",
+   "label": "SteamとXboxで"
   },
   {
    "w": "z",
    "face": "shock",
    "t": "2500万人！？\n大ヒットなのだ。",
-   "img": "pal_12.jpg",
+   "img": "art:59",
    "label": "大ヒット"
   },
   {
