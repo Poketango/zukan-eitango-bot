@@ -261,14 +261,14 @@
    "w": "m",
    "face": "normal",
    "t": "わざとではない事故には、\n禁錮が選ばれることが多かったの。\nそして、執行猶予は付かなかった。",
-   "img": "doc_shubun.png",
+   "img": "commons:Tokushima region court of law.JPG",
    "label": "執行猶予なし（実刑）"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "執行猶予が付けば、すぐには\n刑務所に入らずに済む。それが付かない\n判決が、事故から約2か月で出たの。",
-   "img": "commons:Tokushima District court.JPG@crop=0.2,0,1,1",
+   "img": "commons:Tokushima-chiho-saibansyo2.JPG",
    "label": "事故から約2か月"
   },
   {
@@ -375,8 +375,8 @@
    "w": "m",
    "face": "normal",
    "t": "2017年の3月8日。名古屋地方裁判所の\n一宮支部は、禁錮3年を言い渡したの。",
-   "img": "commons:Nagoya District Court.jpg@crop=0,0.2,1,0.8",
-   "label": "禁錮3年（2017年3月）",
+   "img": "doc_shubun.png",
+   "label": "主文「禁錮3年」（2017年3月）",
    "ans": true
   },
   {
@@ -425,7 +425,7 @@
    "w": "m",
    "face": "normal",
    "t": "だから、まさに起こるべくして\n起きた事故だとしたの。",
-   "img": "doc_okoru.png@crop=0,0.5,1,1",
+   "img": "doc_okoru2.png",
    "label": "「起こるべくして起きた事故」"
   },
   {
@@ -567,8 +567,8 @@
    "w": "m",
    "face": "normal",
    "t": "そして、ポケストップの近くと、\nそうでない場所で、配信の前とあとを\n比べたわ。",
-   "img": "row:commons:Pokestop bern 3.jpg|ポケストップの近く;commons:Tippecanoe County Courthouse and Lafayette statue.jpg|ジムの近く",
-   "label": "ポケストップの近くとジムの近く"
+   "img": "commons:Tippecanoe County Courthouse and Lafayette statue.jpg",
+   "label": "配信の前とあとを比べた"
   },
   {
    "w": "m",
@@ -618,7 +618,7 @@
    "w": "m",
    "face": "normal",
    "t": "ジムの近くと比べても、\nポケストップの近くのほうが、\n事故の増え方が大きかったわ。",
-   "img": "commons:Pokestop bern 7.jpg",
+   "img": "row:commons:Pokestop bern 3.jpg|ポケストップの近く;commons:Tippecanoe County Courthouse and Lafayette statue.jpg|ジムの近く",
    "label": "ジムよりポケストップの近く"
   },
   {
