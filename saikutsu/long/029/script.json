@@ -706,7 +706,7 @@
    "w": "m",
    "face": "normal",
    "t": "運転中は、ゲームが起動しないか、\n操作できないようにしてほしいと\n求めたの。",
-   "img": "rel:A=commons:Aichi Prefectural Police Headquarters, Sannomaru Naka Ward Nagoya 2022.jpg|愛知県警の本部長@0.18,0.45;N=commons:Pokémon GO logo.svg|ゲームの運営会社@0.82,0.45;A>N:運転中は動かないように（2016年11月）;N>A:速いと操作できないよう改修（12月）",
+   "img": "rel:A=commons:Aichi Prefectural Police Headquarters, Sannomaru Naka Ward Nagoya 2022.jpg|愛知県警の本部長@0.18,0.45;N=commons:Pokémon GO logo.svg|ゲームの運営会社@0.82,0.45;A>N:運転中は動かないように;N>A:速いと操作できないよう改修",
    "label": "文書での要請（2016年11月）"
   },
   {
@@ -844,8 +844,8 @@
    "w": "z",
    "face": "think",
    "t": "ポケモンGOだけで、\n変わったのだ？",
-   "img": "commons:Legality of phone use while driving worldmap.svg",
-   "label": "運転中のスマホの決まり（世界）"
+   "img": "commons:Nintendo-Niantic-Pokemon-Go-Plus-wStrap.jpg",
+   "label": "ポケモンGOだけで？"
   },
   {
    "w": "m",
@@ -915,7 +915,7 @@
    "w": "z",
    "face": "normal",
    "t": "今日の採掘はここまでなのだ。\nチャンネル登録も、よろしくなのだ。",
-   "img": "commons:Pokemon Go Fest - 07-22-2017 - Photo 01 (36250721805).jpg@crop=0,0,0.7,1",
+   "img": "art:113",
    "label": "今日の採掘はここまで"
   },
   {
