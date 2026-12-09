@@ -13,9 +13,9 @@ PROGS = {"major": [[0, 4, 5, 3], [0, 5, 3, 4], [3, 4, 2, 5], [0, 3, 4, 4], [5, 3
          "minor": [[0, 5, 2, 6], [0, 3, 4, 0], [0, 6, 5, 6], [5, 6, 0, 0]],
          "dorian": [[0, 3, 0, 3], [0, 6, 3, 0]], "mixolydian": [[0, 6, 3, 0], [0, 3, 6, 0]],
          "lydian": [[0, 1, 0, 1], [0, 1, 4, 3]]}
-LEADS = ["square", "pulse25", "triangle", "pluck", "bell", "saw", "organ", "marimba", "vibes"]   # 2026-11-25 vibes を追加
+LEADS = ["square", "pulse25", "triangle", "pluck", "bell", "saw", "organ", "marimba", "vibes", "kalimba"]   # 2026-11-25 vibes、2026-12-09 kalimba を追加
 BASSES = ["triangle", "square", "saw", "sine", "pluck"]
-DRUMS = ["four", "rock", "half", "shuffle", "bossa", "breaks", "disco", "dembow", "none"]   # 2026-11-25 disco、2026-12-02 dembow を追加（none は最後に置く）
+DRUMS = ["four", "rock", "half", "shuffle", "bossa", "breaks", "disco", "dembow", "twostep", "none"]   # 2026-11-25 disco、2026-12-02 dembow、2026-12-09 twostep を追加（none は最後に置く）
 MOODS = {  # 型ごとに合う雰囲気
     "quiz": dict(tempo=(118, 152), scales=["major", "mixolydian", "penta", "lydian"]),
     "fast": dict(tempo=(140, 172), scales=["major", "minor", "dorian", "minpenta"]),
@@ -53,6 +53,9 @@ def osc(kind, f, n, t0=0):
     if kind == "vibes":   # ビブラフォン風（ゆれるやわらかい鉄琴。2026-11-25 追加）
         trem = 1 - 0.35 * (0.5 + 0.5 * np.sin(2 * np.pi * 5.5 * t))
         return (np.sin(2 * np.pi * f * t) + 0.25 * np.sin(2 * np.pi * f * 4 * t) * np.exp(-t * 12)) * np.exp(-t * 3.5) * trem
+    if kind == "kalimba":   # 親指ピアノ風（はじいた瞬間の金属の響きがすぐ消える。2026-12-09 追加）
+        return (np.sin(2 * np.pi * f * t) * np.exp(-t * 5) + 0.22 * np.sin(2 * np.pi * f * 5.4 * t) * np.exp(-t * 28)
+                + 0.12 * np.sin(2 * np.pi * f * 2 * t) * np.exp(-t * 9))
     if kind == "pluck":   # カープラス＝ストロング（はじく弦）
         p = max(2, int(SR / f)); buf = np.random.default_rng(int(f)).uniform(-1, 1, p); out = np.zeros(n)
         for i in range(n):
@@ -111,6 +114,7 @@ PATTERNS = {  # 16分音符16個ぶん：k=キック s=スネア h=ハット o=�
     "breaks": ["k.h.s.hkh.k.s.h.", "........c......."],
     "disco": ["k.o.k.o.k.o.k.o.", "....s.......s..c"],   # 2026-11-25 追加：裏拍のオープンハット
     "dembow": ["k..sk.s.k..sk.s.", "h.h.h.h.h.h.h.h."],   # 2026-12-02 追加：はねるラテンのリズム（3+3+2）
+    "twostep": ["k.h..hk.k.h..h..", "....s.......s.c."],   # 2026-12-09 追加：キックが2拍目の手前に食い込む、つまずくようなリズム
 }
 
 

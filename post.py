@@ -630,6 +630,10 @@ KINDS = ["name", "plus", "scary", "real3", "speed5", "which", "rank"]
 KINDS = ["rank", "name", "scary", "plus", "real3", "rank", "speed5", "scary", "which"]
 # 2026-12-02 2回目の判断：中央値の上位2つが rank（1,068回）と speed5（1,004回）に入れ替わったので、この2つを2回ずつにし、scary は1回に戻す。外す型はなし
 KINDS = ["rank", "name", "speed5", "plus", "real3", "rank", "scary", "speed5", "which"]
+# 2026-12-09 実験「5連発を休んで足し算・英語名の意味に置き換える」（Notion SNS実験記録、12/10〜12/23）：
+#   speed5 の2つの枠を talk（英語名の意味）と plus に置き換える。ほかの型の順番は変えない。夜の回を必ず talk にする決まりはやめ、talk も KINDS の順番で出す
+KINDS = ["rank", "name", "talk", "plus", "real3", "rank", "scary", "plus", "which"]
+KINDS_FROM = "2026-12-10"   # この日からは talk も順番に数える（それより前の talk は夜の別枠だったので数えない）
 STYLE = None
 LOG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "shorts_log.jsonl")   # 型の比べ用の記録
 
@@ -638,7 +642,7 @@ if __name__ == "__main__":
     now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=9)
     n = int(os.environ["N"]) if os.environ.get("N") else (now.date() - START).days * SLOTS_PER_DAY + slot_now(now)
     # 2026-11-25 夜の回が talk になるぶん型が飛ばされないよう、「これまでに出した talk 以外の本数」で順番を回す
-    try: idx = sum(1 for l in open(LOG, encoding="utf-8") if l.strip() and json.loads(l)["kind"] != "talk")
+    try: idx = sum(1 for l in open(LOG, encoding="utf-8") if l.strip() and (json.loads(l)["kind"] != "talk" or json.loads(l)["date"] >= KINDS_FROM))
     except Exception: idx = n
     kind = os.environ.get("KIND") or KINDS[idx % len(KINDS)]
     # 2026-11-16 てこ入れ：夜19:05の回は、掛け合いの新しい型「英語名の意味」を出す（台本 talk/ が残っているかぎり）
@@ -646,8 +650,8 @@ if __name__ == "__main__":
     try: done0 = {json.loads(l)["title"] for l in open(LOG, encoding="utf-8") if l.strip()}
     except Exception: done0 = set()
     tpath, TS = talk.next_script(done0)
-    if (os.environ.get("KIND") == "talk") or (not os.environ.get("KIND") and slot_now(now) == 2 and TS is not None):
-        kind = "talk"
+    if kind == "talk" and TS is None:   # 台本が尽きたら足し算で代わりに出す
+        print("掛け合いの台本が残っていないので plus で出します"); kind = "plus"
     # 2026-12-05 実験「最後に『答えをコメントで』と出す」：投稿日（日本時間）の日にちが偶数なら条件C、奇数なら条件N。答えを当てさせない型は対象外（na）
     import formats as _fm
     if kind in _fm.CTA_KINDS:
