@@ -1,0 +1,56 @@
+{
+ "key": "honchkrow",
+ "head1": "ドンカラスの英語名に",
+ "head2": "日本語が入っていた",
+ "hl": "日本語",
+ "title": "ドンカラスの英語名には、日本語の「班長」が入っていた",
+ "lines": [
+  {
+   "s": "z",
+   "t": "ドンカラスの英語名はHonchkrow。krowはカラス、honchはきっとホンキのカラスなのだ",
+   "v": "ドンカラスの英語名は、ホンクロウ。クロウはカラス、ホンチは、きっとホンキのカラスなのだ",
+   "face": "proud",
+   "en": "Honchkrow"
+  },
+  {
+   "s": "m",
+   "t": "honchoは英語で、ボスやリーダーのこと。ボスのカラスね",
+   "v": "ホンチョは英語で、ボスや、リーダーのこと。ボスのカラスね",
+   "face": "think",
+   "parts": [
+    [
+     "honcho",
+     "ボス・リーダー"
+    ],
+    [
+     "crow",
+     "カラス"
+    ]
+   ]
+  },
+  {
+   "s": "z",
+   "t": "ドンカラスの「ドン」と同じ、親分なのだ",
+   "v": "ドンカラスの、ドンと同じ、親分なのだ",
+   "face": "happy"
+  },
+  {
+   "s": "m",
+   "t": "しかもhonchoは、もとは日本語の「班長」。戦争のころ、日本にいた米兵が覚えて持ち帰った言葉なの",
+   "v": "しかもホンチョは、もとは日本語の、班長。戦争のころ、日本にいた米兵が覚えて持ち帰った言葉なの",
+   "face": "happy",
+   "big": "班長"
+  },
+  {
+   "s": "z",
+   "t": "英語名なのに、日本語が混ざってたのだ！",
+   "v": "英語名なのに、日本語が混ざってたのだ！",
+   "face": "surprise"
+  }
+ ],
+ "src": [
+  "https://bulbapedia.bulbagarden.net/wiki/Honchkrow_%28Pok%C3%A9mon%29",
+  "https://www.merriam-webster.com/dictionary/honcho",
+  "https://www.npr.org/sections/codeswitch/2013/10/29/241384302/talk-to-the-head-honcho-he-speaks-japanese"
+ ]
+}

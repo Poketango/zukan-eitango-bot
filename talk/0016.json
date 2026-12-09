@@ -1,0 +1,55 @@
+{
+ "key": "cofagrigus",
+ "head1": "デスカーンの英語名に",
+ "head2": "「肉を食べる石」",
+ "hl": "肉を食べる",
+ "title": "デスカーンの英語名には「肉を食べる石」が入っていた",
+ "lines": [
+  {
+   "s": "z",
+   "t": "デスカーンの英語名はCofagrigus。グリグリした感じが強そうなのだ",
+   "v": "デスカーンの英語名は、コファグリガス。グリグリした感じが強そうなのだ",
+   "face": "proud",
+   "en": "Cofagrigus"
+  },
+  {
+   "s": "m",
+   "t": "coffinは棺おけ。そしてsarcophagusは、王様などを入れる石の棺よ",
+   "v": "コフィンは棺おけ。そしてサーコファガスは、王様などを入れる石の棺よ",
+   "face": "think",
+   "parts": [
+    [
+     "coffin",
+     "棺おけ"
+    ],
+    [
+     "sarcophagus",
+     "石の棺"
+    ]
+   ]
+  },
+  {
+   "s": "z",
+   "t": "棺おけが2つも入ってるのだ…",
+   "v": "棺おけが2つも入ってるのだ…",
+   "face": "sad"
+  },
+  {
+   "s": "m",
+   "t": "しかもsarcophagusは、ギリシャ語で「肉を食べる石」という意味なの",
+   "v": "しかもサーコファガスは、ギリシャ語で、肉を食べる石、という意味なの",
+   "face": "happy",
+   "big": "肉を食べる石"
+  },
+  {
+   "s": "z",
+   "t": "名前の時点で、もうこわすぎるのだ！",
+   "v": "名前の時点で、もうこわすぎるのだ！",
+   "face": "shock"
+  }
+ ],
+ "src": [
+  "https://bulbapedia.bulbagarden.net/wiki/Cofagrigus_%28Pok%C3%A9mon%29",
+  "https://en.wikipedia.org/wiki/Sarcophagus"
+ ]
+}

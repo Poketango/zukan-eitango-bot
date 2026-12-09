@@ -1,0 +1,59 @@
+{
+ "key": "koffing",
+ "head1": "ドガースの英語名は",
+ "head2": "まさかの「せき」",
+ "hl": "せき",
+ "title": "ドガースの英語名は、まさかの「せき」だった",
+ "lines": [
+  {
+   "s": "z",
+   "t": "ドガースの英語名はKoffing。コフィン、つまり棺おけのことなのだ！",
+   "v": "ドガースの英語名は、コフィング。コフィン、つまり棺おけのことなのだ！",
+   "face": "proud",
+   "en": "Koffing"
+  },
+  {
+   "s": "m",
+   "t": "ちがうわ。coughingは、せきをすること。ゴホゴホのことよ",
+   "v": "ちがうわ。コフィングは、せきをすること。ゴホゴホのことよ",
+   "face": "think",
+   "parts": [
+    [
+     "coughing",
+     "せきをすること"
+    ]
+   ],
+   "big": "ゴホゴホ"
+  },
+  {
+   "s": "z",
+   "t": "毒ガスのポケモンなのに、せきをする側だったのだ！？",
+   "v": "毒ガスのポケモンなのに、せきをする側だったのだ！？",
+   "face": "shock"
+  },
+  {
+   "s": "m",
+   "t": "進化したマタドガスはWeezing。wheezingは、息がゼーゼーすることなの",
+   "v": "進化したマタドガスは、ウィージング。ウィージングは、息がゼーゼーすることなの",
+   "face": "happy",
+   "parts": [
+    [
+     "wheezing",
+     "ゼーゼー息をする"
+    ]
+   ],
+   "big": "ゼーゼー"
+  },
+  {
+   "s": "z",
+   "t": "進化したら、もっと苦しそうになったのだ！",
+   "v": "進化したら、もっと苦しそうになったのだ！",
+   "face": "sad"
+  }
+ ],
+ "src": [
+  "https://bulbapedia.bulbagarden.net/wiki/Koffing_%28Pok%C3%A9mon%29",
+  "https://bulbapedia.bulbagarden.net/wiki/Weezing_%28Pok%C3%A9mon%29",
+  "https://pokemondb.net/etymology"
+ ]
+}
