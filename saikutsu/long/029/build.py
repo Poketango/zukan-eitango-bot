@@ -297,7 +297,7 @@ script = {
     "no": 29,
     "title": "ポケモンGOの死亡事故のあと、ながら運転の反則金は3倍になった。",
     "neta": "配信から約1か月で日本の事故は79件目に",
-    "thumb": {"layout": "v2", "pre": "ポケモンGOの判決文", "big": ["前を見ない", "3秒"], "hl": 1, "hl_color": "red",
+    "thumb": {"file": "thumbnail.jpg", "layout": "v2", "pre": "ポケモンGOの判決文", "big": ["前を見ない", "3秒"], "hl": 1, "hl_color": "red",
               "fonts": ["mincho", "potta"], "pre_font": "maru", "pre_size": 58, "back": ACC,
               "photo": D_3BYO, "photo_label": "判決文", "chara": None, "big_w": 600},
     "lines": L,
