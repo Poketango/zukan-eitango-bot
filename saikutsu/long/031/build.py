@@ -228,7 +228,7 @@ S("m", "normal", "インドネシアでは、軍が、\n勤務中に遊ぶこと
 S("m", "normal", "大統領の宮殿も、敷地の中を禁止にして、\nこう言ったわ。ここは大統領の仕事場で、\n遊び場ではない。", MERDEKA1, label="ムルデカ宮殿（ジャカルタ）")
 S("z", "normal", "宮殿でポケモンを探すのは、\nさすがにまずいのだ。", MERDEKA2, label="宮殿の衛兵の交代")
 S("m", "normal", "国防大臣は、外国の情報機関に\n使われるおそれを口にしたわ。", JAKARTA, label="インドネシア（ジャカルタ）")
-S("m", "normal", "遊んでいたフランス人の男性が、\n軍の施設に入って、一時、\n取り押さえられたことも報じられたの。", C("Indonesian Guard of Honor at Istana Merdeka, Jakarta.jpg"), label="インドネシアの軍の施設に入った")
+S("m", "normal", "遊んでいたフランス人の男性が、\n軍の施設に入って、一時、\n取り押さえられたことも報じられたの。", C("Indonesian Guard of Honor at Istana Merdeka, Jakarta.jpg"), label="インドネシア軍の兵士たち")
 S("m", "normal", "クウェートの役所は、宮殿やモスク、\n石油の施設、軍の基地に、カメラを\n向けないよう呼びかけたわ。", "row:" + KUW_MOSQ + "|モスク;" + KUW_OIL + "|石油の施設")
 S("m", "normal", "エジプトでは議員が、ポケモンGOは、\nスパイの機関の最新の道具だと言ったの。", EGYPT, label="エジプトの議会")
 S("m", "normal", "ロシアでは、上院の議員が、\n悪魔がこのゲームを通って\nやってきたとまで言ったの。", KREMLIN, label="ロシアの上院のある建物")
@@ -281,7 +281,7 @@ S("m", "normal", "それも、確かめられる記録はないわ。\nでも、
 # ---- まとめ ----
 S("m", "think", "今日の話をまとめると、ポケモンGOは\nイランで、ゲームの中身ではなく、\nデータと場所の問題として止められた。", LALEH2, label="今日のまとめ", sec="まとめ")
 S("m", "normal", "求められたのは、サーバーを国内に\n置くこと。それができないなら、\n国ごと止めたのよ。", C("Azadi Tower at night II.jpg"), label="サーバーを国内に")
-S("m", "normal", "ほかの国は、基地や宮殿だけを外して、\n折り合いをつけたの。", KIRYA, label="イスラエル国防省のある町")
+S("m", "normal", "ほかの国は、基地や宮殿だけを外して、\n折り合いをつけたの。", C("Flickr - Israel Defense Forces - IDF Elite Units' Soldiers Take Cover in the Elyakim Combat Training Base (18).jpg"), label="イスラエル軍の訓練の基地")
 S("z", "normal", "ボクの場所がわかっても困らないけれど、\n国にとっては、そうじゃないのだ。", CENTRAL, label="場所がわかるゲーム")
 S("m", "normal", "地図の上で人を動かすゲームだから、\n国の目には、ただの遊びに\n見えなかったのね。", C("Azadi Tower at night in low angle.jpg"), label="ただの遊びには見えない")
 S("z", "normal", "今日の採掘はここまでなのだ。\nチャンネル登録も、よろしくなのだ。", "art:94", label="今日の採掘はここまで")
