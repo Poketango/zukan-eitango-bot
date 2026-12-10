@@ -129,7 +129,8 @@
    "type": "title",
    "sub": "本日の採掘",
    "t": "なぜイランは、ポケモンGOを国ごと禁止したのか？",
-   "font": "mincho"
+   "font": "mincho",
+   "say": "なぜイランは、ポケモンGOをくにごと禁止したのか？"
   },
   {
    "type": "title",
@@ -701,7 +702,8 @@
    "w": "m",
    "face": "normal",
    "t": "基地だけ外した国、宮殿だけ外した国、\n仕事のスマホだけ外した国。\nそして、国ごと止めたのがイランよ。",
-   "img": "row:commons:Flickr - Israel Defense Forces - IDF Elite Units' Soldiers Take Cover in the Elyakim Combat Training Base (2).jpg|基地>commons:Istana Merdeka nampak jauh - Jakarta.jpg|宮殿>commons:Iran location map.svg|国ごと"
+   "img": "row:commons:Flickr - Israel Defense Forces - IDF Elite Units' Soldiers Take Cover in the Elyakim Combat Training Base (2).jpg|基地>commons:Istana Merdeka nampak jauh - Jakarta.jpg|宮殿>commons:Iran location map.svg|国ごと",
+   "say": "基地だけ外した国、宮殿だけ外した国、仕事のスマホだけ外した国。そして、くにごと止めたのがイランよ。"
   },
   {
    "type": "title",
@@ -912,7 +914,8 @@
    "face": "normal",
    "t": "求められたのは、サーバーを国内に\n置くこと。それができないなら、\n国ごと止めたのよ。",
    "img": "commons:Azadi Tower at night II.jpg",
-   "label": "サーバーを国内に"
+   "label": "サーバーを国内に",
+   "say": "求められたのは、サーバーを国内に置くこと。それができないなら、くにごと止めたのよ。"
   },
   {
    "w": "m",
