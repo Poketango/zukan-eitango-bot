@@ -313,10 +313,7 @@ script = {
     "no": 30,
     "title": "ポケモンGOのタマゴは寺院を汚すと、インドの最高裁判事の息子が訴えた。",
     "neta": "インドの裁判所が開発会社に通知を出した",
-    "thumb": {"layout": "v2", "pre": "ポケモンGOのタマゴで", "big": ["寺院を", "汚す？"], "hl": 1, "hl_color": "red",
-              "fonts": ["mincho", "potta"], "pre_font": "maru", "pre_size": 58, "back": PALI2,
-              "photo": HUT2, "photo_label": "インドの寺院", "chara": None, "big_w": 600,
-              "sticker": {"img": "art:175", "h": 260, "x": 470, "y": 420}},
+    "thumb": {"file": "thumbnail.jpg"},  # MediBang で作った案A
     "lines": L,
 }
 here = os.path.dirname(os.path.abspath(__file__))
