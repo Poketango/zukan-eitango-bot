@@ -1,0 +1,72 @@
+{
+ "no": 49,
+ "title": "ポケモンGOを止めようとした学生の訴えを、インドの高裁は「宣伝のための訴訟」と呼んだ。【ポケモン雑学採掘場】",
+ "hook": [
+  "ポケモンGOを",
+  "止める訴えは",
+  "宣伝のため？"
+ ],
+ "hl": "宣伝のため？",
+ "lead": "2016年8月19日、インドのマドラス高等裁判所（首席判事 S.K.カウル）は、ポケモンGOを配るサイトをインド全国で止めるよう求めた法学部の学生の公益訴訟を退けた。判事は公益訴訟（public interest litigation）をもじって「publicity interest litigation（宣伝のための訴訟）」と呼び、法律の仕事で名を上げるならもっとよい方法があるはずだと述べた。当時インドではポケモンGOは正式に配信されていなかった（LiveLaw、The News Minute）。",
+ "ask": "名前を売るための訴え、あなたはありだと思いますか？",
+ "video": "WCaO_7BXz6Y",
+ "experiment": "冒頭=A今まで／タイトル=S言い切り／終わり=Q問いかけ",
+ "lines": [
+  {
+   "w": "m",
+   "t": "ポケモンGOを全国で止めて。\nインドの裁判所に、\nそんな訴えが出たの",
+   "img": "commons:Madras High Court - panoramio.jpg",
+   "cap": "マドラス高等裁判所（インド）"
+  },
+  {
+   "w": "z",
+   "t": "どうなったのだ？",
+   "img": "commons:Madras High Court - panoramio.jpg",
+   "cap": "どうなった？",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "訴えたのは、法学部の学生。\nゲームを配るサイトを、\n止めるよう求めたわ",
+   "img": "commons:Chennai-Skyline-from-Mount.jpg",
+   "cap": "チェンナイ（インドの南）"
+  },
+  {
+   "w": "m",
+   "t": "インドには、世の中のために\n起こせる、公益訴訟という\n仕組みがあるの",
+   "img": "commons:Supreme Court of India front view 06.jpg",
+   "cap": "公益訴訟"
+  },
+  {
+   "w": "m",
+   "t": "2016年8月、判事は、\nそれをもじって、\n「宣伝のための訴訟」と呼んだの",
+   "img": "commons:Madras High Court-2-North fort road-chennai-India.jpg",
+   "cap": "「宣伝のための訴訟」",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "名前を売るための\n訴えだと言われたのだ！？",
+   "img": "art:54",
+   "face": "shock"
+  },
+  {
+   "w": "m",
+   "t": "名を上げるなら、もっと\nよい方法があるはずだとまで\n書かれたわ",
+   "img": "commons:Wooden gavel 20170417.jpg",
+   "cap": "判事の言葉"
+  },
+  {
+   "w": "m",
+   "t": "名前を売るための訴え、\nあなたはありだと思う？",
+   "img": "commons:Legal Gavel (27571702173).jpg",
+   "cap": "あなたはありだと思う？"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/WCaO_7BXz6Y/maxresdefault.jpg^web:https://i.ytimg.com/vi/WCaO_7BXz6Y/hqdefault.jpg^commons:Gujarat-High-Court.jpg",
+   "face": "happy"
+  }
+ ]
+}
