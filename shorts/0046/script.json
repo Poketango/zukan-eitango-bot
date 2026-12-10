@@ -1,0 +1,73 @@
+{
+ "no": 46,
+ "title": "ポケモンGOの事故を数えた論文が、ポケストップの近くに目をつけた理由。【ポケモン雑学採掘場】",
+ "hook": [
+  "ポケモンGOの事故",
+  "ポケストップの",
+  "近くだけ増えた"
+ ],
+ "hl": "近くだけ増えた",
+ "lead": "アメリカのパデュー大学の経済学者 Mara Faccio と John McConnell は、インディアナ州ティピカヌー郡の警察の事故の記録約1万2千件を地図に置き、ポケモンGOの配信の前とあとで、ポケストップの近くとそうでない場所を比べた。配信から148日で郡の事故は286件増えたと推計し、そのうち134件はポケストップから100メートル以内だった。増えた分でけが人31人、死者2人と計算した（NBER Working Paper 24308「Death by Pokémon GO」、パデュー大学の発表）。",
+ "video": "1fexD_sAA5k",
+ "experiment": "冒頭=B驚きから／タイトル=T続き／終わり=N今まで",
+ "lines": [
+  {
+   "w": "m",
+   "t": "ポケモンGOの配信のあと、\nポケストップの近くだけ、\n事故が増えていた町があるの",
+   "img": "commons:Pokestop bern 5.jpg",
+   "cap": "ポケストップ",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "近くだけ、\nなのだ！？",
+   "img": "commons:Pokestop bern 5.jpg",
+   "cap": "ポケストップの近くだけ？",
+   "face": "shock"
+  },
+  {
+   "w": "m",
+   "t": "アメリカの大学の経済学者2人が、\n郡の事故の記録、約1万2千件を\n地図に置いて調べたの",
+   "img": "commons:Purdue Bell Tower Purdue University 2016 01.jpg",
+   "cap": "パデュー大学（アメリカ）"
+  },
+  {
+   "w": "m",
+   "t": "ポケストップは、運転しながら\nでも回せてしまう場所。\nだから、そこに目をつけたのよ",
+   "img": "commons:Pokestop bern 2.jpg",
+   "cap": "近くを通るだけで回せる"
+  },
+  {
+   "w": "m",
+   "t": "配信から148日で、\n事故は286件増えたと推計されたわ",
+   "img": "commons:Main St., Lafayette, Indiana, Estados Unidos, 2012-10-15, DD 01.jpg",
+   "cap": "インディアナ州の町"
+  },
+  {
+   "w": "m",
+   "t": "そのうち134件が、ポケストップ\nから100メートル以内だったの",
+   "img": "commons:Pokestop bern 3.jpg",
+   "cap": "100メートル以内で134件",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "半分近くが、\nポケストップのそばなのだ……",
+   "img": "commons:Wrecked car to illustrate the dangers of texting while driving.jpg",
+   "cap": "半分近く",
+   "face": "sad"
+  },
+  {
+   "w": "m",
+   "t": "増えた分で、けが人は31人、\n亡くなった人は2人と計算されたわ",
+   "img": "commons:Tippecanoe courthouse 7-2004.jpg",
+   "cap": "論文「Death by Pokémon GO」"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/1fexD_sAA5k/maxresdefault.jpg^web:https://i.ytimg.com/vi/1fexD_sAA5k/hqdefault.jpg^commons:Pokestop bern 1.jpg",
+   "face": "happy"
+  }
+ ]
+}
