@@ -1,0 +1,949 @@
+{
+ "no": 31,
+ "title": "ポケモンGOを国として初めて禁止したイラン、条件は「サーバーを国内に置け」だった。",
+ "neta": "（新規）イランがポケモンGOを国として初めて禁止した",
+ "thumb": {
+  "layout": "v2",
+  "pre": "ポケモンGOを国ごと",
+  "big": [
+   "イランが",
+   "禁止"
+  ],
+  "hl": 1,
+  "hl_color": "red",
+  "fonts": [
+   "mincho",
+   "potta"
+  ],
+  "pre_font": "maru",
+  "pre_size": 58,
+  "back": "commons:Tehran skyline- Alborz Mountains on background-20150401.jpg",
+  "photo": "commons:Nature Day at Mellat Park in Tehran 2 Apr 2025 7.jpg",
+  "photo_label": "テヘランの公園",
+  "chara": null,
+  "big_w": 600,
+  "sticker": {
+   "img": "art:25",
+   "h": 260,
+   "x": 470,
+   "y": 420
+  }
+ },
+ "lines": [
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケモンGOを、国として初めて\n禁止した国。それはイランだと、\n世界の通信社が報じたの。",
+   "img": "commons:Azadi Tower, Tehran.jpg",
+   "sec": "ポケモン雑学採掘場",
+   "label": "イランの首都テヘラン"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "国まるごと、\nポケモンGOが禁止なのだ！？",
+   "img": "commons:Iran location map.svg",
+   "label": "イラン"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "しかも禁止の前に、イランは\nゲームの会社に、\nある条件を出していたわ。",
+   "img": "commons:Tehran skyline- Alborz Mountains on background-20150401.jpg",
+   "label": "テヘランの町"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ゲームのサーバーを、\nイランの中に置くこと。",
+   "img": "commons:BalticServers data center.jpg",
+   "label": "サーバー（データを置くコンピューター）",
+   "big": "サーバーを国内に",
+   "bf": "mincho",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "サーバーって、ゲームのデータを\n置いておく、コンピューター\nのことなのだ？",
+   "img": "commons:Data center roof.jpg",
+   "label": "サーバーの置き場"
+  },
+  {
+   "w": "m",
+   "face": "think",
+   "t": "そうよ。今日は、国の安全とゲームが\nぶつかった話。どちらの側も笑わずに、\n記録をたどるわね。",
+   "img": "commons:Azadi Tower at night III.jpg",
+   "label": "アザディ・タワー（テヘラン）"
+  },
+  {
+   "type": "op",
+   "w": "m",
+   "t": "ポケモンの深い雑学を掘り出す、\nポケモン雑学採掘場。",
+   "say": "ポケモンの深い雑学を掘り出す、ポケモン雑学さいくつじょう。"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "めたん、ボクは今日、\n近くの公園で、ジムを3つ\n取ってきたのだ。",
+   "img": "commons:Pokemon Go Setagaya Park Tokio.jpg",
+   "sec": "導入　国の安全とゲーム",
+   "label": "公園で遊ぶ人たち"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "公園にポケストップやジムが多いのは、\nどこの国でも同じね。",
+   "img": "commons:Pokestop bern 1.jpg",
+   "label": "ポケストップ（スイスのベルン）"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "世界のどこでも遊べるのが、\nポケモンGOのいいところなのだ。",
+   "img": "commons:Pokemon GO players in México City.jpg",
+   "label": "メキシコシティのプレイヤー"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ところが2016年の夏。配信が\n始まったばかりのポケモンGOを、\n国の安全の問題として見た国が\nあったの。",
+   "img": "commons:Pokémon GO logo.svg",
+   "label": "2016年7月に配信"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "国の安全って、ゲームが\n何か悪いことをするのだ？",
+   "img": "art:137",
+   "label": "ゲームが国の安全に？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それを、イランの役所の発表と、\n世界の報道から掘るわ。",
+   "img": "commons:Tasnim News Agency logo.jpg",
+   "label": "イランの通信社（タスニム）"
+  },
+  {
+   "type": "title",
+   "sub": "本日の採掘",
+   "t": "なぜイランは、ポケモンGOを国ごと禁止したのか？",
+   "font": "mincho"
+  },
+  {
+   "type": "title",
+   "sub": "第一層",
+   "t": "配信されていない国のポケモンGO",
+   "sec": "第一層　配信されていない国",
+   "font": "deco",
+   "x": {
+    "head": "ポケストップは1つ\nジムは2つ\nテヘランの公園のポケモンGO",
+    "img": [
+     "commons:Nature Day at Mellat Park in Tehran 2 Apr 2025 7.jpg"
+    ],
+    "bubble": "1つだけなのだ",
+    "who": "z",
+    "post": "2016年8月、イランの首都テヘランの公園で、夕方に約30人がポケモンGOをしていたと、フランスの通信社が伝えました。イランでは正式に配信されておらず、みんなVPNで遊んでいました。公園のポケストップは1つ、ジムは2つ。もとになる地図のデータが少なかったためです。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "まず、イランの場所から。日本から\n西へ約7700キロ、中東の国よ。",
+   "img": "row:commons:Iran location map.svg|イラン>commons:Tehran in a clean day.jpg|首都テヘラン",
+   "say": "まず、イランの場所から。にほんから西へ約7700キロ、中東の国よ。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "首都のテヘランには、\n900万人近くが暮らしているの。",
+   "img": "commons:Milad tower in iran.jpg",
+   "label": "ミラード・タワー（テヘラン）"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "東京23区と、\nそんなに変わらないのだ。",
+   "img": "commons:Tehran end-year traffic, 19 March 2018 (13961228001006636570840100161167 81764).jpg",
+   "label": "テヘランの夜の道"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポケモンGOは、イランでは\n正式に配信されたことがないの。",
+   "img": "commons:Google Play 2022 logo.svg",
+   "label": "アプリのお店に並ばなかった"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "グーグルのアプリのお店にも、\nイランのアプリのお店にも、\n並ばなかったわ。",
+   "img": "commons:Tehran Iran (Persia) July 2018 02.jpg",
+   "label": "テヘランの若い人たち"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "じゃあ、イランの人は\n遊べなかったのだ？",
+   "img": "commons:Youth in Tehran, 27 April 2011 (16 9002076056 L600).jpg",
+   "label": "遊べなかった？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それでも遊ぶ人はいたわ。\nネットの出入り口を、外国にあるように\n見せるVPNという仕組みを使ってね。",
+   "img": "commons:Smartphone with navigation map app.jpg",
+   "label": "VPN（外国にいるように見せる）"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "外国から遊んでいるふりを\nしたのだ。",
+   "img": "commons:Olkhon Island, GPS navigation, Smartphone, Lake Baikal, Russia.jpg",
+   "label": "外国にいるふり"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "町の携帯電話の店では、VPNのカードが\n売られていて、取り締まりも\nほとんどなかったと報じられたわ。",
+   "img": "commons:Grand Bazaar, Tehran.jpg",
+   "label": "テヘランのバザール"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ゲームで遊ぶだけなのに、\nひと手間かかるのだ。",
+   "img": "commons:Tajrish, Tehran, Tehran Province, Iran (2025) 08.jpg",
+   "label": "テヘランの町"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2016年8月3日の夕方。テヘランの\nメッラト公園では、約30人が\nポケモンGOをしていたの。",
+   "img": "commons:Nature Day at Mellat Park in Tehran 2 Apr 2025 7.jpg",
+   "label": "メッラト公園（テヘラン）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "伝えたのは、フランスの通信社よ。",
+   "img": "commons:Nature Day at Mellat Park in Tehran 2 Apr 2025 16.jpg",
+   "label": "フランスの通信社が伝えた"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "公園に30人も\n集まっていたのだ！",
+   "img": "commons:Nature Day at Mellat Park in Tehran 2 Apr 2025 29.jpg",
+   "label": "夕方の公園に約30人"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、その公園にあったポケストップは\n1つ。ジムは2つだけ。",
+   "img": "commons:Pokestop bern 2.jpg",
+   "label": "ポケストップ1つ　ジム2つ",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "たった1つでは、\nボールがすぐ足りなくなるのだ。",
+   "img": "art:129",
+   "label": "ボールが足りない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "プレイヤーの不満は、ポケストップの\n少なさ。もとになる地図のデータが、\n少なかったからと伝えられたわ。",
+   "img": "commons:Aerial photographs of Tehran - 25 September 2011 17.jpg",
+   "label": "テヘランの空中写真"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "地図のデータが少ないと、\nポケストップも少ないのだ。",
+   "img": "commons:Tajrish, Tehran, Tehran Province, Iran (2025) 04.jpg",
+   "label": "テヘランの町（タジリーシュ）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そんなイランで、ポケモンGOに\n最初に注文をつけたのは、\nゲームを受け持つ国の財団だったの。",
+   "img": "commons:Tehran Metro 1.jpg",
+   "label": "テヘランの地下鉄"
+  },
+  {
+   "type": "title",
+   "sub": "第二層",
+   "t": "サーバーをイランに置け",
+   "sec": "第二層　サーバーをイランに置け",
+   "font": "mincho",
+   "x": {
+    "head": "イランの条件は\n「ポケモンGOの\nサーバーを国内に」",
+    "img": [
+     "commons:Virginia Tech - data center.jpg"
+    ],
+    "bubble": "国内になのだ？",
+    "who": "z",
+    "post": "2016年7月、イランの国立コンピューターゲーム財団の会長は、ポケモンGOを認める条件を出しました。主なサーバーをイラン国内に置くこと、ポケストップやジムの場所を財団と相談し、軍や治安の施設を外すこと。守らなければ止める、と。2週間あまり後、イランは国として禁止しました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "国立コンピューターゲーム財団。\nゲームに年齢の区分を付けたり、\n売ってよいかを調べたりする所よ。",
+   "img": "commons:Valiasr street in Tehran.jpg",
+   "label": "テヘランの町（ヴァリーアスル通り）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "イスラムの教えを広める組織の、\n下にある財団なの。",
+   "img": "commons:1985 \"Foundation Anniversary of Islamic Propagation Organization\" stamp of Iran.jpg",
+   "label": "イスラムの教えを広める組織（切手）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2016年7月17日。財団の会長が、\nイランの通信社に、ポケモンGOを\n認める条件を話したわ。",
+   "img": "commons:North of Tehran Skyline view.jpg",
+   "label": "2016年7月17日"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1つ目は、ゲームのいちばん大事な\nサーバーを、イランの中に置くこと。",
+   "img": "commons:Virginia Tech - data center.jpg",
+   "label": "条件1　サーバーをイランに",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2つ目は、ポケストップやジムの場所を、\n財団と相談して決めること。",
+   "img": "commons:Nature Day at Mellat Park in Tehran 2 Apr 2025 3.jpg",
+   "label": "条件2　場所は財団と相談"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "とくに、軍や治安の施設には、\n置かないことよ。",
+   "img": "commons:Iranian scud missile launcher.jpg",
+   "label": "軍や治安の施設には置かない"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "軍の基地にジムがあったら、\n困るのだ？",
+   "img": "art:376",
+   "label": "基地にジム？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "人が集まって、スマホのカメラを\n向けるもの。基地の場所や中の様子が、\n外に出るおそれがあるわね。",
+   "img": "commons:Smartphone Use.jpg",
+   "label": "スマホのカメラ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "守らなければ、このゲームを止めると、\n会長は言ったの。",
+   "img": "commons:Kakh Dadgostari 9826.jpg",
+   "label": "守らなければ止める"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "会長の言葉は、イランの市場に\n正式に入りたいなら、\n私たちの決まりを守ること。",
+   "img": "commons:Tehran Old Bazaar.jpg",
+   "label": "イランの市場に入りたいなら"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "決まりを守れば、\n遊べるようになったのだ？",
+   "img": "commons:Pokemon Go Player (28492023276).jpg",
+   "label": "決まりを守れば？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "会長自身も、ゲームの会社が応じる\n見込みは低いと、認めていたわ。",
+   "img": "commons:John Hanke by Gage Skidmore.jpg",
+   "label": "ジョン・ハンケ（ナイアンティックの社長）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "財団は、開発の会社に\nメールを送ったとされるけれど、\n条件を正式に伝えたわけではないと\n報じられたわ。",
+   "img": "commons:Email Shiny Icon.svg",
+   "label": "財団が送ったメール"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "実はこの年の5月、イランは\n外国のメッセージアプリにも、\n利用者のデータを国内に移すよう\n求めていたの。",
+   "img": "commons:Telegram logo.svg",
+   "label": "外国のメッセージアプリ"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "ゲームだけじゃ\nなかったのだ。",
+   "img": "commons:Tehran Metro 2.jpg",
+   "label": "ゲームだけではない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "VPNで遊ぶイランの人の位置の\nデータも、国の外のサーバーに\n送られていたことになるわね。",
+   "img": "commons:Datacenter-telecom.jpg",
+   "label": "位置のデータは国の外へ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "サーバーが国の外にあると、\nイランの法律が届きにくいの。\nポケモンGOも、同じ考えで見られたのね。",
+   "img": "commons:Persian Gulf at Night.jpg",
+   "label": "国の外にあるデータ"
+  },
+  {
+   "type": "title",
+   "sub": "第三層",
+   "t": "全会一致の禁止",
+   "sec": "第三層　全会一致の禁止",
+   "font": "reggae",
+   "x": {
+    "head": "イランの委員会が\nポケモンGOを\n全会一致で禁止",
+    "img": [
+     "commons:Tehran Courthouse.JPG"
+    ],
+    "bubble": "全会一致なのだ",
+    "who": "z",
+    "post": "2016年8月5日、イランの検察のもとにある委員会が、ポケモンGOを全会一致で禁止しました。国内で見られなくするサイトやアプリを決める委員会です。理由は安全。仮想と現実を混ぜるゲームは、国と国民の安全に多くの問題を起こしうる、という言葉でした。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "条件が出てから、2週間あまり。\n8月5日、イランの検察のもとにある\n委員会が、禁止を決めたの。",
+   "img": "commons:Tehran Courthouse.JPG",
+   "label": "2016年8月5日"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "国内で見られなくするサイトや\nアプリを決める委員会よ。いくつもの\n役所の代表が集まっているの。",
+   "img": "commons:Internet censorship in iran page presented - صفحه سانسور اینترنت در ایران - صفحه فیلترینگ اینترنت در ایران (1).jpg",
+   "label": "見られなくしたサイトの画面"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "ネットで見られなくするものを、\n決めるところなのだ……。",
+   "img": "commons:Censorship Frustration.png",
+   "label": "見られなくする"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "委員会の事務局長は、全会一致で\n禁止したと、イランの通信社に\n話したわ。",
+   "img": "rel:C=commons:Tehran Courthouse.JPG|判定の委員会（検察のもと）@0.2,0.5;G=commons:Pokémon GO logo.svg|ポケモンGO@0.8,0.25;P=commons:Nature Day at Mellat Park in Tehran 2 Apr 2025 2.jpg|イランのプレイヤー@0.8,0.75;C>G:国内で禁止;G>P:VPNで遊ぶ",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "理由は、安全。仮想と現実を混ぜる\nゲームなので、国と国民の安全に、\n多くの問題を起こしうるという言葉よ。",
+   "img": "commons:Justice Statue Iran.jpg",
+   "label": "「安全の面で多くの問題」"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "安全の問題って、具体的に\n何が危ないのだ？",
+   "img": "art:201",
+   "label": "何が危ない？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "具体的な中身は、\n示されなかったの。",
+   "img": "commons:Azadi Tower in the spring.jpg",
+   "label": "中身は示されなかった"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "3日後には、ネットの政策をまとめる\n評議会の事務局長も、位置情報を使う\n技術に懸念があると話したわ。",
+   "img": "commons:Milad tower2023.jpg",
+   "label": "ネットの政策の評議会"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "同じようなアプリを出すには、\n文化とイスラムの指導を受け持つ省の、\n許可が要るとも言ったの。",
+   "img": "commons:Flag of the Ministry of Culture and Islamic Guidance.svg",
+   "label": "文化・イスラム指導省"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "町の地図の上で人を動かすのが、\n心配だったのだ。",
+   "img": "commons:Valiasr Street at night.jpg",
+   "label": "夜のテヘラン"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "もっと強い言葉もあったわ。\n強硬派の論者は、こうしたゲームが、\nミサイルの誘導に使われうると言ったの。",
+   "img": "commons:Sejjil missile launch - November 2008 (02).jpg",
+   "label": "イランのミサイルの発射（2008年）"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "ゲームが、\nミサイルの話になったのだ！？",
+   "img": "commons:Tehran skyline 2006.jpg",
+   "label": "テヘラン（2006年）",
+   "big": "ミサイルの誘導？",
+   "bf": "reggae"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "人が集まって、救急車や消防車の\n通り道をふさぐおそれも、\n挙げていたわ。",
+   "img": "commons:Ambulance motorcycles of Tehran 1.jpg",
+   "label": "テヘランの救急バイク"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして、アメリカの会社のゲームを使った\nスパイ。開発したナイアンティックは、\nアメリカの会社よ。",
+   "img": "commons:Pokémon GO - London Massive Lure Party - July 23, 2016 01.jpg",
+   "label": "アメリカの会社のゲーム"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ただ、こうした心配が、ポケモンGOで\n本当に起きたという記録は、\n示されていないの。",
+   "img": "commons:Ambulance motorcycles of Tehran 3.jpg",
+   "label": "起きたという記録は無い"
+  },
+  {
+   "type": "title",
+   "sub": "第四層",
+   "t": "基地を外した国、宮殿を外した国",
+   "sec": "第四層　ほかの国の軍と政府",
+   "font": "dot",
+   "x": {
+    "head": "ペンタゴンの中庭に\nポケモンGOのジム\n禁止はしなかった",
+    "img": [
+     "commons:Aerial view of the Pentagon, Arlington, VA (38285035892).jpg"
+    ],
+    "bubble": "中庭にジムなのだ",
+    "who": "z",
+    "post": "2016年8月、アメリカの国防総省はポケモンGOを禁止しませんでした。仕事用に配ったスマホに入れないよう呼びかけただけで、報道官は「税金で配った電話は仕事に使ってほしい」。建物の中庭の真ん中にジムがあることも認めました。同じ夏、イスラエル軍は基地の中で、インドネシアは大統領宮殿の敷地で禁止しています。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "実は、ポケモンGOを安全の問題として\n見たのは、イランだけではないわ。",
+   "img": "commons:Pokémon GO Fever in Japan (28387761771).jpg",
+   "label": "2016年の夏"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "7月、イスラエルの軍は、基地の中で\nポケモンGOを使うことを禁じたの。",
+   "img": "commons:Flickr - Israel Defense Forces - IDF Elite Units' Soldiers Take Cover in the Elyakim Combat Training Base (7).jpg",
+   "label": "イスラエル軍の兵士"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "カメラと位置情報で、基地の場所や\n中の写真が漏れるおそれ。偽のアプリで\n情報を抜かれるおそれもあったわ。",
+   "img": "commons:800px-IDF chit chat.jpg",
+   "label": "基地の中ではスマホに注意"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "インドネシアでは、軍が、\n勤務中に遊ぶことを禁じたの。",
+   "img": "commons:Indonesia Army soldiers.jpg",
+   "label": "インドネシアの軍"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "大統領の宮殿も、敷地の中を禁止にして、\nこう言ったわ。ここは大統領の仕事場で、\n遊び場ではない。",
+   "img": "commons:Istana Merdeka.jpg",
+   "label": "ムルデカ宮殿（ジャカルタ）"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "宮殿でポケモンを探すのは、\nさすがにまずいのだ。",
+   "img": "commons:Merdeka Palace Changing Guard 1.jpg",
+   "label": "宮殿の衛兵の交代"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "国防大臣は、外国の情報機関に\n使われるおそれを口にしたわ。",
+   "img": "commons:Jakarta skyline 2.jpg",
+   "label": "インドネシア（ジャカルタ）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "遊んでいたフランス人の男性が、\n軍の施設に入って、一時、\n取り押さえられたことも報じられたの。",
+   "img": "commons:Indonesian Guard of Honor at Istana Merdeka, Jakarta.jpg",
+   "label": "インドネシアの軍の施設に入った"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "クウェートの役所は、宮殿やモスク、\n石油の施設、軍の基地に、カメラを\n向けないよう呼びかけたわ。",
+   "img": "row:commons:Kuwait City Grand Mosque Exterior South Facade 5.jpg|モスク;commons:Mina-Al-Ahmadi oil refinery night.jpg|石油の施設"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "エジプトでは議員が、ポケモンGOは、\nスパイの機関の最新の道具だと言ったの。",
+   "img": "commons:The Egyptian Parliament building.jpg",
+   "label": "エジプトの議会"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ロシアでは、上院の議員が、\n悪魔がこのゲームを通って\nやってきたとまで言ったの。",
+   "img": "commons:Kremlin Senate 01.jpg",
+   "label": "ロシアの上院のある建物"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ロシアで教会の中で遊ぶ動画を上げた\nブロガーが有罪になった話は、\n第14回で掘ったわね。",
+   "img": "commons:Ekaterinburg, Russia (938696670).jpg",
+   "label": "第14回　ロシアのブロガーの裁判"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "サウジアラビアでは、昔のポケモンの\nファトワが改めて出たと報じられ、\nすぐに役所が、新しくは出していないと\n打ち消したわ。",
+   "img": "art:133",
+   "label": "第9回　サウジアラビアのファトワ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ファトワって、イスラムの法学者が\n出す、教えの上での判断のこと\nなのだ？",
+   "img": "commons:Kuwait City Grand Mosque Interior 01.jpg",
+   "label": "ファトワ＝イスラムの法の判断"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そうよ。第9回で掘った、\n2001年に出たポケモンについての\nファトワのことよ。",
+   "img": "commons:Kuwait City Grand Mosque Exterior Doors.jpg",
+   "label": "2001年のファトワ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "では、アメリカの国防総省、\nペンタゴンはどうしたと思う？",
+   "img": "commons:The Pentagon January 2008.jpg",
+   "label": "ペンタゴン（アメリカの国防総省）"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "アメリカの軍なら、\nいちばん厳しく禁止しそうなのだ。",
+   "img": "art:306",
+   "label": "いちばん厳しい？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "禁止は、しなかったの。仕事用に配った\nスマホに、入れないよう\n呼びかけただけよ。",
+   "img": "commons:Hand-smartphone-technology-calling.jpg",
+   "label": "仕事用のスマホだけ",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "報道官の言葉は、税金で配った電話は、\n仕事に使ってほしい。",
+   "img": "commons:Seal of the United States Department of Defense.svg",
+   "label": "国防総省の報道官"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして、建物の中庭の真ん中に、\nジムがあることも認めたわ。",
+   "img": "commons:Aerial view of the Pentagon, Arlington, VA (38285035892).jpg",
+   "label": "中庭の真ん中にジム",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "ペンタゴンの中庭に、\nジムがあったのだ！",
+   "img": "art:68",
+   "label": "ペンタゴンのジム"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "基地だけ外した国、宮殿だけ外した国、\n仕事のスマホだけ外した国。\nそして、国ごと止めたのがイランよ。",
+   "img": "row:commons:Flickr - Israel Defense Forces - IDF Elite Units' Soldiers Take Cover in the Elyakim Combat Training Base (2).jpg|基地>commons:Istana Merdeka nampak jauh - Jakarta.jpg|宮殿>commons:Iran location map.svg|国ごと"
+  },
+  {
+   "type": "title",
+   "sub": "第五層",
+   "t": "同じ委員会が止めたもの",
+   "sec": "第五層　同じ委員会が止めたもの",
+   "font": "fude",
+   "x": {
+    "head": "ポケモンGOの4か月後\n同じ委員会が\nクラッシュ・オブ・クランも禁止",
+    "img": [
+     "commons:Clash of Clans ad@sp1900 door.jpg"
+    ],
+    "bubble": "クラクラもなのだ",
+    "who": "z",
+    "post": "2016年12月の終わり、ポケモンGOを禁止したイランの委員会は、クラッシュ・オブ・クランも禁止しました。理由は、暴力と部族どうしの争いをあおり、若者の家庭の暮らしに悪いこと。ポケモンGOは中身ではなく、町で人を動かすことが安全の問題とされたのとは、理由がまるで違いました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "イランは、ポケモンGOの前から、\nいくつものゲームを止めてきたの。",
+   "img": "commons:Battlefield 3 logo.png",
+   "label": "バトルフィールド3"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2011年には、アメリカの戦争ゲーム、\nバトルフィールド3を禁止したわ。\nテヘランが舞台になる場面があるの。",
+   "img": "commons:Tehran skyline may 2007.jpg",
+   "label": "舞台になったテヘラン"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして、ポケモンGOの4か月あと。\n2016年12月の終わりに、同じ委員会が、\nクラッシュ・オブ・クランを禁止したの。",
+   "img": "commons:Clash of Clans ad@sp1900 door.jpg",
+   "label": "クラッシュ・オブ・クランの広告"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "クラクラも、\n止められたのだ！？",
+   "img": "commons:COC-Error-in Iran.png",
+   "label": "イランで出たクラクラの画面"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "心理学者の報告をもとに、暴力と、\n部族どうしの争いをあおり、若者の\n家庭の暮らしに悪いという理由よ。",
+   "img": "commons:Clash of Clans- Designing Games That People Will Play For Years (16119522833).jpg",
+   "label": "クラッシュ・オブ・クラン"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "ポケモンGOとは、\n理由がずいぶん違うのだ。",
+   "img": "art:202",
+   "label": "理由がちがう"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そうね。クラクラは、ゲームの中身が\n問題にされた。ポケモンGOは、外の町で\n人を動かすことが問題にされたの。",
+   "img": "commons:Amingholamali Eram Park Tehran.JPG",
+   "label": "中身か、町か",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ゲームのほかでは、バービー人形が、\n1996年に、イスラムの教えに\n反するものとされたわ。",
+   "img": "commons:Early Barbie dolls.jpg",
+   "label": "バービー人形"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2012年には、警察が、店から\nバービー人形を押収したと\n報じられたの。",
+   "img": "commons:Guidance Patrol in 2008 (1).jpg",
+   "label": "イランの風紀の取り締まり（2008年）"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "人形まで、\n取り上げられたのだ……。",
+   "img": "art:39",
+   "label": "人形も"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "では最後に、ポケモンGOを止めた\nこの委員会について、調べて\nわかったことを話すわ。",
+   "img": "commons:Iranian national flag (tehran).jpg",
+   "label": "この委員会について"
+  },
+  {
+   "type": "title",
+   "sub": "最深層",
+   "t": "3重のねじれ",
+   "sec": "最深層　3重のねじれ",
+   "font": "potta",
+   "x": {
+    "head": "ポケモンGOを止めた\nイランの委員会は\nアメリカの制裁リストに",
+    "img": [
+     "commons:U.S. Treasury Building and Albert Gallatin Statue.jpg"
+    ],
+    "bubble": "制裁されていたのだ",
+    "who": "z",
+    "post": "2016年にポケモンGOを禁止したイランの委員会は、その3年前の2013年に、アメリカの財務省の制裁の対象になっていました。理由はネットの検閲。アメリカに制裁された委員会が、アメリカの会社のゲームを止め、そのゲームはアメリカの制裁でイランには正式に届かない。ねじれが3重に重なっていました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2013年5月30日。アメリカの財務省は、\nこの委員会を、制裁の対象に\n加えていたの。",
+   "img": "commons:U.S. Treasury Building and Albert Gallatin Statue.jpg",
+   "label": "アメリカの財務省",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "理由は、ネットの検閲。国民が\n見られるものを\n狭めているという判断よ。",
+   "img": "commons:Internet censorship in Iran - Internet shutdown in Iran (2).png",
+   "label": "理由はネットの検閲"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "アメリカに制裁された委員会が、\nアメリカのゲームを\n止めたのだ！？",
+   "img": "commons:Us-treasury-building.jpg",
+   "label": "アメリカ財務省",
+   "big": "制裁された委員会",
+   "bf": "potta"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "しかもそのゲームは、もともとイランでは\n正式に遊べない。アップルのアプリの\nお店も、イランでは開かれていないの。",
+   "img": "commons:App Store (iOS).svg",
+   "label": "アップルのアプリのお店"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2017年には、アップルが、制裁を\n理由に、イランの会社のアプリを、\nお店から取り下げたと報じられたわ。",
+   "img": "commons:Apple Store in Iran.JPG",
+   "label": "イランのアップル製品の店"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "制裁で届かないゲームを、\n制裁された委員会が\n禁止した……。",
+   "img": "rel:U=commons:Us-treasury-building.jpg|アメリカ財務省@0.5,0.18;C=commons:Kakh Dadgostari 9826.jpg|判定の委員会@0.18,0.75;G=commons:Pokémon GO logo.svg|アメリカのゲーム@0.82,0.75;U>C:制裁（2013年）;C>G:禁止（2016年）;U>G:制裁で正式に届かない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ねじれが3重に重なっているの。\nゲームの外の、国と国の争いの\n真ん中に、ポケモンGOがいたのね。",
+   "img": "art:25",
+   "label": "国と国の争いの真ん中に"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "どちらの国の言い分が正しいかは、\nここでは決めないわ。記録に残る\n事実だけを並べたの。",
+   "img": "commons:Vista de Teherán desde la Torre Milad, Irán, 2016-09-17, DD 74.jpg",
+   "label": "2016年のテヘラン"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ナイアンティックが、この禁止に\n答えたのか。探したけれど、伝えた\n記事は見つからなかったわ。",
+   "img": "commons:Pokemon Go Trainers Groningen (28980332695).jpg",
+   "label": "答えた記事は見つからない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "禁止が解かれたという報道も、\n見つからなかったの。",
+   "img": "commons:Pokemon Go sign, no trespassing.jpg",
+   "label": "解除の報道も見つからない"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "イランの公園で、今もポケモンを\n探す人は、いるのだ？",
+   "img": "commons:Laleh Park in summer.jpg",
+   "label": "ラーレ公園（テヘラン）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それも、確かめられる記録はないわ。\nでも、30人が集まったメッラト公園は、\n今も町の人の憩いの場よ。",
+   "img": "commons:Nature Day at Mellat Park in Tehran 2 Apr 2025 2.jpg",
+   "label": "メッラト公園（2025年）"
+  },
+  {
+   "w": "m",
+   "face": "think",
+   "t": "今日の話をまとめると、ポケモンGOは\nイランで、ゲームの中身ではなく、\nデータと場所の問題として止められた。",
+   "img": "commons:Parc Laleh, Téhéran (5).jpg",
+   "label": "今日のまとめ",
+   "sec": "まとめ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "求められたのは、サーバーを国内に\n置くこと。それができないなら、\n国ごと止めたのよ。",
+   "img": "commons:Azadi Tower at night II.jpg",
+   "label": "サーバーを国内に"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ほかの国は、基地や宮殿だけを外して、\n折り合いをつけたの。",
+   "img": "commons:HaKirja Tel Aviv.jpg",
+   "label": "イスラエル国防省のある町"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "ボクの場所がわかっても困らないけれど、\n国にとっては、そうじゃないのだ。",
+   "img": "commons:Pokémon Go Players in Central Park (28355534986).jpg",
+   "label": "場所がわかるゲーム"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "地図の上で人を動かすゲームだから、\n国の目には、ただの遊びに\n見えなかったのね。",
+   "img": "commons:Azadi Tower at night in low angle.jpg",
+   "label": "ただの遊びには見えない"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "今日の採掘はここまでなのだ。\nチャンネル登録も、よろしくなのだ。",
+   "img": "art:94",
+   "label": "今日の採掘はここまで"
+  },
+  {
+   "type": "ed"
+  }
+ ]
+}
