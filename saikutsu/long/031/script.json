@@ -3,31 +3,7 @@
  "title": "ポケモンGOを国として初めて禁止したイラン、条件は「サーバーを国内に置け」だった。",
  "neta": "（新規）イランがポケモンGOを国として初めて禁止した",
  "thumb": {
-  "layout": "v2",
-  "pre": "ポケモンGOを国ごと",
-  "big": [
-   "イランが",
-   "禁止"
-  ],
-  "hl": 1,
-  "hl_color": "red",
-  "fonts": [
-   "mincho",
-   "potta"
-  ],
-  "pre_font": "maru",
-  "pre_size": 58,
-  "back": "commons:Tehran skyline- Alborz Mountains on background-20150401.jpg",
-  "photo": "commons:Nature Day at Mellat Park in Tehran 2 Apr 2025 7.jpg",
-  "photo_label": "テヘランの公園",
-  "chara": null,
-  "big_w": 600,
-  "sticker": {
-   "img": "art:25",
-   "h": 260,
-   "x": 470,
-   "y": 420
-  }
+  "file": "thumbnail.jpg"
  },
  "lines": [
   {

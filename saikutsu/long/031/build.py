@@ -303,10 +303,7 @@ script = {
     "no": 31,
     "title": "ポケモンGOを国として初めて禁止したイラン、条件は「サーバーを国内に置け」だった。",
     "neta": "（新規）イランがポケモンGOを国として初めて禁止した",
-    "thumb": {"layout": "v2", "pre": "ポケモンGOを国ごと", "big": ["イランが", "禁止"], "hl": 1, "hl_color": "red",
-              "fonts": ["mincho", "potta"], "pre_font": "maru", "pre_size": 58, "back": SKY1,
-              "photo": MELLAT1, "photo_label": "テヘランの公園", "chara": None, "big_w": 600,
-              "sticker": {"img": "art:25", "h": 260, "x": 470, "y": 420}},
+    "thumb": {"file": "thumbnail.jpg"},  # MediBang で作った案A
     "lines": L,
 }
 here = os.path.dirname(os.path.abspath(__file__))
