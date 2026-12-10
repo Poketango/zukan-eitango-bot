@@ -221,7 +221,8 @@
    "w": "m",
    "face": "normal",
    "t": "最初は、南のタミル・ナードゥ州。\nチェンナイにある、\nマドラス高等裁判所よ。",
-   "img": "row:commons:Tamil Nadu in India (disputed hatched).svg|タミル・ナードゥ州>commons:Madras High Court - panoramio.jpg|マドラス高等裁判所"
+   "img": "row:commons:Tamil Nadu in India (disputed hatched).svg|タミル・ナードゥ州>commons:Madras High Court - panoramio.jpg|マドラス高等裁判所",
+   "kana": "サイショワ'、ミナミノ'/タミルナアドゥ'シュウ、チェ'ンナイニ/ア'ル、マ'ドラス/コオトオサイバンショ'ヨ"
   },
   {
    "w": "m",
@@ -307,14 +308,16 @@
    "face": "normal",
    "t": "訴えたのは、アライ・デイブさん。\n法廷で話したのは、兄弟で弁護士の\nナチケット・デイブさんよ。",
    "img": "commons:Gujarat High Court(1).JPG",
-   "label": "訴えた兄弟"
+   "label": "訴えた兄弟",
+   "kana": "ウッタ'エタノワ、アラ'イ/デ'イブサン、ホオテエデ'/ハナ'シタノワ、キョ'オダイデ/ベンゴ'シノ/ナチ'ケット/デ'イブサンヨ"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "2人の父親は、当時インドの\n最高裁判所の判事だった、\nアニル・デイブさんだと報じられたわ。",
    "img": "commons:Supreme Court of India front view 06.jpg",
-   "label": "インドの最高裁判所"
+   "label": "インドの最高裁判所",
+   "kana": "フタリ'ノ/チチオヤワ'、ト'オジ/イ'ンドノ/サイコオサイバンショ'ノ/ハ'ンジダッタ、ア'ニル/デ'イブサンダト/ホオジラレタ'ワ"
   },
   {
    "w": "z",
@@ -383,7 +386,7 @@
   {
    "w": "m",
    "face": "normal",
-   "t": "グジャラート州には、ジャイナ教の\n聖地パリタナがあるわ。\n山の上に、数百の寺院が並ぶの。",
+   "t": "グジャラート州には、ジャイナ教の\n聖地、パリタナがあるわ。\n山の上に、数百の寺院が並ぶの。",
    "img": "commons:Shatrunjaya 05.jpg",
    "label": "パリタナ（グジャラート州）"
   },
@@ -742,7 +745,8 @@
    "face": "normal",
    "t": "日本もよ。広島市は、平和記念公園の\nポケストップとジム、約10か所を\n外すよう求めたの。",
    "img": "commons:Hiroshima Peace Memorial Park cenotaph.jpg",
-   "label": "広島平和記念公園の慰霊碑"
+   "label": "広島平和記念公園の慰霊碑",
+   "say": "にほんもよ。広島市は、平和記念公園のポケストップとジム、約10か所を外すよう求めたの。"
   },
   {
    "w": "m",
@@ -847,7 +851,7 @@
   {
    "w": "z",
    "face": "think",
-   "t": "わからないまま、\nなのだ？",
+   "t": "結末は、\nわからないままなのだ？",
    "img": "art:200",
    "label": "結末は？"
   },
@@ -885,7 +889,8 @@
    "face": "normal",
    "t": "組んだのは、インドの通信会社\nリライアンス・ジオ。",
    "img": "commons:Reliance Jio Logo (October 2015).svg",
-   "label": "リライアンス・ジオ"
+   "label": "リライアンス・ジオ",
+   "kana": "ク'ンダノワ、イ'ンドノ/ツウシンガイシャ'、リラ'イアンス/ジ'オ"
   },
   {
    "w": "m",
