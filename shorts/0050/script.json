@@ -1,0 +1,72 @@
+{
+ "no": 50,
+ "title": "ポケモンGOの禁止を求める裁判で、プレイヤーが言い返したまさかの理由。【ポケモン雑学採掘場】",
+ "hook": [
+  "ポケモンGOの裁判",
+  "プレイヤーの",
+  "まさかの反論"
+ ],
+ "hl": "まさかの反論",
+ "lead": "2016年、インドのグジャラート高等裁判所に出たポケモンGOの禁止を求める訴えに対し、9月23日、ヒンドゥー教徒とジャイナ教徒を含むプレイヤーたちが当事者に加えるよう申し立てた。タマゴはゲームの中だけのもので寺院に入る必要もないと主張し、ポケモンGOはまだインドで正式に配信されていないので、訴えに付けられた画面の写真は証拠として当てにならないと述べた（LiveLaw 2016年9月23日、Legally India）。",
+ "video": "WCaO_7BXz6Y",
+ "experiment": "冒頭=B驚きから／タイトル=T続き／終わり=N今まで",
+ "lines": [
+  {
+   "w": "m",
+   "t": "まだ配信されていない\nゲームの写真は、証拠にならない。\nプレイヤーはそう言い返したの",
+   "img": "commons:Smartphone Use.jpg",
+   "cap": "画面の写真は証拠になる？",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "どういう\nことなのだ？",
+   "img": "commons:Smartphone Use.jpg",
+   "cap": "どういうこと？",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "2016年、インドで、ポケモンGOの\n禁止を求める裁判が起きたわ",
+   "img": "commons:Gujarat-High-Court.jpg",
+   "cap": "グジャラート高等裁判所"
+  },
+  {
+   "w": "m",
+   "t": "寺院でタマゴが出るのは\n冒涜だという訴えよ",
+   "img": "commons:Hutheesing Jain Temple 3.JPG",
+   "cap": "ジャイナ教の寺院"
+  },
+  {
+   "w": "m",
+   "t": "そこへ、プレイヤーたちが、\n自分たちも加えてほしいと\n申し立てたの",
+   "img": "commons:Pokemon Go Trainers Groningen (28980332695).jpg",
+   "cap": "プレイヤーたち"
+  },
+  {
+   "w": "m",
+   "t": "タマゴは、ゲームの中だけ。\n寺院に入らなくても、\n受け取れると反論したわ",
+   "img": "art:175",
+   "cap": "ゲームの中のタマゴ"
+  },
+  {
+   "w": "m",
+   "t": "しかも当時、インドでは、\nまだ正式に配信されていなかったの",
+   "img": "commons:India-locator-map-blank.svg",
+   "cap": "まだ正式に配信されていない"
+  },
+  {
+   "w": "z",
+   "t": "配信されていないのを、\n逆に使ったのだ！",
+   "img": "commons:Hand-smartphone-technology-calling.jpg",
+   "cap": "未配信を逆に使った",
+   "face": "surprise"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/WCaO_7BXz6Y/maxresdefault.jpg^web:https://i.ytimg.com/vi/WCaO_7BXz6Y/hqdefault.jpg^commons:Gujarat-High-Court.jpg",
+   "face": "happy"
+  }
+ ]
+}
