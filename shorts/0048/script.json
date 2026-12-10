@@ -1,0 +1,72 @@
+{
+ "no": 48,
+ "title": "ポケモンGOのタマゴは寺院への冒涜だと、インドの高裁に訴えが出た。【ポケモン雑学採掘場】",
+ "hook": [
+  "ポケモンGOのタマゴ",
+  "寺院への",
+  "冒涜？"
+ ],
+ "hl": "冒涜？",
+ "lead": "2016年9月、インドのグジャラート高等裁判所に、ポケモンGOの全国での禁止を求める公益訴訟が出された。申立人はアライ・デイブで、当時の最高裁判事アニル・デイブの息子と報じられた。ヒンドゥー教やジャイナ教の寺院のポケストップでタマゴが出ることを、菜食を大事にする宗教への冒涜だと主張した。インドの食品表示では、タマゴを含む食品は非菜食の茶色の印になる。高裁は9月7日、国と州の政府、ナイアンティックに通知を出した（LiveLaw、BloombergQuint、DeshGujarat、FSSAI）。",
+ "ask": "寺院のポケストップ、あなたは外すべきだと思いますか？",
+ "video": "WCaO_7BXz6Y",
+ "experiment": "冒頭=B驚きから／タイトル=S言い切り／終わり=Q問いかけ",
+ "lines": [
+  {
+   "w": "m",
+   "t": "ポケモンGOのタマゴは、\n寺院への冒涜だ。インドで、\nそう訴えられたの",
+   "img": "commons:Hutheesing Jain Temple facade.jpg",
+   "cap": "ジャイナ教の寺院（インド）",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "ゲームの\nタマゴなのだ！？",
+   "img": "commons:Hutheesing Jain Temple facade.jpg",
+   "cap": "ゲームのタマゴ？",
+   "face": "shock"
+  },
+  {
+   "w": "m",
+   "t": "寺院のポケストップで、\nタマゴが出てくる。\nそれが問題にされたのよ",
+   "img": "commons:Pokestop bern 2.jpg",
+   "cap": "ポケストップ"
+  },
+  {
+   "w": "m",
+   "t": "インドの食品の表示では、\nタマゴ入りは、肉と同じ\n茶色の印になるの",
+   "img": "commons:Current FSSAI Veg and Non-veg Labels.svg",
+   "cap": "緑＝菜食　茶色＝非菜食"
+  },
+  {
+   "w": "z",
+   "t": "タマゴは、お肉の\n仲間なのだ……",
+   "img": "art:113",
+   "face": "surprise"
+  },
+  {
+   "w": "m",
+   "t": "訴えたのは、当時の\n最高裁判事の息子と報じられたわ",
+   "img": "commons:Supreme Court of India 01.jpg",
+   "cap": "インドの最高裁判所"
+  },
+  {
+   "w": "m",
+   "t": "2016年9月、高裁は、\nナイアンティックに\n言い分を出すよう通知したの",
+   "img": "commons:Gujarathighcourt1.jpg",
+   "cap": "グジャラート高等裁判所"
+  },
+  {
+   "w": "m",
+   "t": "寺院のポケストップ、\nあなたは外すべきだと思う？",
+   "img": "commons:Palitana temples 16.jpg",
+   "cap": "あなたは外すべきだと思う？"
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/WCaO_7BXz6Y/maxresdefault.jpg^web:https://i.ytimg.com/vi/WCaO_7BXz6Y/hqdefault.jpg^commons:Gujarat-High-Court.jpg",
+   "face": "happy"
+  }
+ ]
+}
