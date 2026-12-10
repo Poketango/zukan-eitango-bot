@@ -386,6 +386,13 @@
   {
    "w": "m",
    "face": "normal",
+   "t": "ジャイナ教の人の多くは、肉や魚だけ\nでなく、タマゴも食べないの。",
+   "img": "commons:Girnar Jain temple - Neminath temple.jpg",
+   "label": "タマゴも食べない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
    "t": "グジャラート州には、ジャイナ教の\n聖地、パリタナがあるわ。\n山の上に、数百の寺院が並ぶの。",
    "img": "commons:Shatrunjaya 05.jpg",
    "label": "パリタナ（グジャラート州）"
@@ -611,6 +618,13 @@
   },
   {
    "w": "z",
+   "face": "think",
+   "t": "ゲームの会社ではなくて、\nプレイヤーが言い返したのだ？",
+   "img": "commons:Pokémon Go players in Anchorage, Alaska.jpg",
+   "label": "プレイヤーが言い返した"
+  },
+  {
+   "w": "z",
    "face": "surprise",
    "t": "同じ宗教の人が、\n反対側に立ったのだ。",
    "img": "art:440",
@@ -737,7 +751,7 @@
    "w": "z",
    "face": "sad",
    "t": "そういう場所で、\nポケモンを探すのは、\nちがうのだ。",
-   "img": "commons:Hiroshima Peace Memorial Park-Entrance 2024.jpg",
+   "img": "commons:United States Holocaust Memorial Museum-2.jpg",
    "label": "ふさわしくない"
   },
   {
@@ -759,7 +773,7 @@
    "w": "m",
    "face": "normal",
    "t": "公園のまわりには、店の多い通りも\nあって、祈りに来る人ばかりでは\nないのが心配だと伝えられたわ。",
-   "img": "commons:HiroshimaPeaceMemorialPanorama-2.jpg",
+   "img": "commons:Atomic Bomb Dome, Hiroshima, South view 20190417 1.jpg",
    "label": "祈りに来る人ばかりではない"
   },
   {
@@ -905,7 +919,7 @@
    "w": "z",
    "face": "surprise",
    "t": "お店が、まるごと\nポケストップになったのだ！？",
-   "img": "commons:Mumbai Police Mahindra Bolero Patrol Car.jpg",
+   "img": "commons:Rickshaw crowd on the streets of Mumbai.jpg",
    "label": "町のお店がポケストップに"
   },
   {
