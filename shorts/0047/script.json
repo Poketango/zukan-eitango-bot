@@ -1,0 +1,73 @@
+{
+ "no": 47,
+ "title": "ポケモンGOの死亡事故のあと、警察がゲームの会社に求めたこと。【ポケモン雑学採掘場】",
+ "hook": [
+  "ポケモンGOの事故",
+  "警察が会社に",
+  "求めたこと"
+ ],
+ "hl": "求めたこと",
+ "lead": "2016年、ポケモンGOをしながら運転した車による死亡事故が愛知県の一宮市と春日井市で起きた。同年11月、愛知県警の本部長は運営会社に文書で、運転中はゲームが起動しないか操作できないようにするよう求め、12月に一定の速さを超えると操作できなくなるよう改修したと報告を受けた（2019年5月24日 衆議院 内閣委員会の会議録）。2019年12月1日、運転中のスマホの反則金は普通車で6千円から1万8千円になった（大阪府警察、内閣府 交通安全白書）。",
+ "video": "1fexD_sAA5k",
+ "experiment": "冒頭=A今まで／タイトル=T続き／終わり=N今まで",
+ "lines": [
+  {
+   "w": "m",
+   "t": "ポケモンGOの死亡事故のあと、\n警察は、ゲームの会社に\n何を求めたと思う？",
+   "img": "commons:Aichi Prefectural Police Headquarters, Sannomaru Naka Ward Nagoya 2022.jpg",
+   "cap": "愛知県警の本部"
+  },
+  {
+   "w": "z",
+   "t": "ゲームを\n止めろ、なのだ？",
+   "img": "commons:Aichi Prefectural Police Headquarters, Sannomaru Naka Ward Nagoya 2022.jpg",
+   "cap": "ゲームを止める？",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "2016年11月、愛知県警の本部長は、\n運転中は操作できないようにして\nほしいと、文書で求めたの",
+   "img": "web:https://raw.githubusercontent.com/Poketango/zukan-eitango-bot/main/saikutsu/long/029/doc_kokkai_kenkei.png",
+   "cap": "国会の会議録",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "t": "この年、愛知県では、ポケモンGOが\n関わる死亡事故が2件続いていたわ",
+   "img": "commons:Map of Japan with highlight on 23 Aichi prefecture.svg",
+   "cap": "愛知県"
+  },
+  {
+   "w": "m",
+   "t": "12月、車の速さで動くと\n操作できなくなるよう改修したと、\n警察庁に報告があったの",
+   "img": "commons:Pokémon Go traffic advisory.jpg",
+   "cap": "速さで操作を止める"
+  },
+  {
+   "w": "z",
+   "t": "何キロから\nなのだ？",
+   "img": "commons:Pokémon Go sign on Ontario Highway 401 in Windsor, ON.jpg",
+   "cap": "何キロから？",
+   "face": "surprise"
+  },
+  {
+   "w": "m",
+   "t": "その数字は、\n公表されていないわ",
+   "img": "commons:Pokémon Go Plus.jpg",
+   "cap": "数字は公表されていない"
+  },
+  {
+   "w": "m",
+   "t": "そして2019年、運転中のスマホの\n反則金は、3倍になったの",
+   "img": "commons:Hand-smartphone-technology-calling.jpg",
+   "cap": "6千円→1万8千円",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/1fexD_sAA5k/maxresdefault.jpg^web:https://i.ytimg.com/vi/1fexD_sAA5k/hqdefault.jpg^commons:Pokestop bern 1.jpg",
+   "face": "happy"
+  }
+ ]
+}
