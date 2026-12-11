@@ -1,0 +1,935 @@
+{
+ "no": 32,
+ "title": "ポケモン剣盾の攻略本を発売前に漏らした2人、払ったのは1人1600万円超。",
+ "neta": "（新規）剣盾の攻略本を発売前に漏らした2人は、1人15万ドルを払った",
+ "thumb": {
+  "layout": "v2",
+  "pre": "剣盾の攻略本を漏らして",
+  "big": [
+   "1人",
+   "1600万円"
+  ],
+  "hl": 1,
+  "hl_color": "red",
+  "fonts": [
+   "mincho",
+   "mincho"
+  ],
+  "pre_font": "maru",
+  "pre_size": 58,
+  "back": "commons:U.S. Courthouse, Seattle.jpg",
+  "photo": "leak_machamp.jpg",
+  "photo_label": "流出した写真",
+  "chara": null,
+  "big_w": 600
+ },
+ "lines": [
+  {
+   "type": "op",
+   "w": "m",
+   "t": "ポケモンの深い雑学を掘り出す、\nポケモン雑学採掘場。",
+   "say": "ポケモンの深い雑学を掘り出す、ポケモン雑学さいくつじょう。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2019年11月、ポケモン剣盾の\n発売の2週間前。まだ出ていない攻略本の\n写真が、ネットに流れたの。",
+   "img": "post_reddit.jpg",
+   "sec": "ポケモン雑学採掘場",
+   "label": "ネットに流れた写真（裁判の記録より）",
+   "say": "2019年11月、ポケモンけんたての発売の2週間前。まだ出ていない攻略本の写真が、ネットに流れたの。"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "これ、カイリキーなのだ！？\nでっかくなってるのだ！",
+   "img": "art:68",
+   "label": "カイリキー"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "撮ったのは、攻略本を刷っていた\n印刷工場の人。株式会社ポケモンの\nアメリカの会社が、裁判を起こしたわ。",
+   "img": "commons:Heidelberg Speedmaster Press IGN.JPG",
+   "label": "印刷の機械（イメージ）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1年半後、漏らした2人は、1人15万ドル。\n当時のお金で、1600万円あまりを\n払うことになったの。",
+   "img": "commons:Obverse of the series 2009 $100 Federal Reserve Note.jpg",
+   "label": "100ドル札",
+   "big": "1人15万ドル",
+   "bf": "mincho",
+   "ans": true,
+   "say": "1年半後、漏らした2人は、ひとり15万ドル。当時のお金で、1600万円あまりを払うことになったの。"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "でも、ネットに流した人なんて、\nどこの誰かわからないはずなのだ。",
+   "img": "commons:Discord white textlogo (2021).svg",
+   "label": "写真が投稿されたDiscord"
+  },
+  {
+   "w": "m",
+   "face": "think",
+   "t": "そこが今日の本題よ。裁判の記録が\nぜんぶ残っているから、それをたどるわね。",
+   "img": "commons:U.S. Courthouse, Seattle.jpg",
+   "label": "シアトルの連邦地方裁判所"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "ボクは新しいポケモンは、\n何も調べないで遊ぶ派なのだ。",
+   "img": "commons:Nintendo Switch Lite Pokemon Zacian and Zamazenta edition White BG.jpg",
+   "label": "剣盾のころのスイッチライト",
+   "sec": "導入　ネタバレの値段"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "いい遊び方ね。でも発売前の情報は、\n昔から何度も漏れてきたの。\nリーク、と呼ばれているわ。",
+   "img": "commons:Nintendo Switch Lite Pokemon Zacian and Zamazenta edition 06.JPG",
+   "label": "ザシアン・ザマゼンタの限定版"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "リークは、英語で\n漏れるという意味なのだ。",
+   "img": "commons:Nintendo Switch Lite Pokemon Zacian and Zamazenta edition 07.jpg",
+   "label": "剣盾（2019年11月15日発売）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そう。今日は漏らした側が、\nどこまで追いかけられたかの話。",
+   "img": "commons:Big Ben at sunset - 2014-10-27 17-30.jpg",
+   "label": "剣盾のガラル地方のモデル、イギリス"
+  },
+  {
+   "type": "title",
+   "sub": "本日の採掘",
+   "t": "名無しのリーク犯は、どうやって突き止められたのか？",
+   "font": "mincho"
+  },
+  {
+   "type": "title",
+   "sub": "第一層",
+   "t": "夜7時28分の1枚",
+   "sec": "第一層　夜7時28分の1枚",
+   "font": "dot",
+   "x": {
+    "head": "発売前の剣盾の写真\n最初の1枚は\nキョダイマックスのカイリキー",
+    "img": [
+     "leak_machamp.jpg"
+    ],
+    "bubble": "最初の1枚なのだ",
+    "who": "z",
+    "post": "2019年11月1日の夜、発売前のポケモン剣盾の攻略本の写真が、チャットアプリのDiscordに投稿されました。最初の1枚はキョダイマックスのカイリキー。15時間でさらに18枚が出て、17分後には4chan、27分後にはRedditに広がりました。会社が見つけたリンクは300以上。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2019年11月1日の夜7時28分。\nアメリカの西海岸の時間でね。",
+   "img": "doc_first.png",
+   "label": "訴状の文（2020年）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "チャットアプリのDiscordに、\n最初の1枚が投稿されたわ。",
+   "img": "commons:Discord Color Text Logo (2015-2021).svg",
+   "label": "Discord（ディスコード）",
+   "say": "チャットアプリのディスコードに、最初の1枚が投稿されたわ。"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "Discordは、ゲームをする人が\nよく集まる、チャットのアプリなのだ。",
+   "img": "commons:Smartphone Use.jpg",
+   "label": "スマホでチャット",
+   "say": "ディスコードは、ゲームをする人がよく集まる、チャットのアプリなのだ。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "訴状は、Discordは名前を出さずに使えて、\nメールアドレスだけでアカウントが作れる、\nと書いているわ。",
+   "img": "doc_anon.png",
+   "label": "訴状の文",
+   "say": "訴状は、ディスコードは名前を出さずに使えて、メールアドレスだけでアカウントが作れる、と書いているわ。"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "名前はあとから、\nいつでも変えられるのだ。",
+   "img": "commons:Discord white textlogo (2021).svg@crop=0.0,0.0,0.6,1.0",
+   "label": "Discord"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "写っていたのは、キョダイマックスした\nカイリキー。剣盾から入った、\n大きくなって姿まで変わる仕組みよ。",
+   "img": "leak_machamp.jpg",
+   "label": "流出した写真（訴状の添付）",
+   "ans": true,
+   "say": "写っていたのは、キョダイマックスしたカイリキー。けんたてから入った、大きくなって姿まで変わる仕組みよ。"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "ベルトが光ってるのだ。\nでも、発売前にバレちゃったのだ。",
+   "img": "art:68@crop=0.1,0.0,0.9,0.6",
+   "label": "ふだんのカイリキー"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこから15時間で、\nさらに18枚が投稿されたの。",
+   "img": "doc_15h.png",
+   "label": "15時間で18枚"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "大きくなったイーブイの写真も、\nその中にあったわ。",
+   "img": "leak_eevee.jpg",
+   "label": "流出した写真（訴状の添付）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "写真には、新しい姿だけでなく、\nタイプや弱点まで載っていたの。",
+   "img": "leak_kingler.jpg@crop=0.0,0.0,1.0,0.6",
+   "label": "流出した写真（訴状の添付）"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "攻略本だから、\n細かいのだ。",
+   "img": "commons:Nintendo Switch Lite Pokemon Zacian and Zamazenta edition 07.jpg@crop=0.1,0.1,0.9,0.9",
+   "label": "剣盾のころのスイッチライト"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "18枚も…。ほかの場所にも、\n広がっちゃったのだ？",
+   "img": "leak_kingler.jpg",
+   "label": "流出した写真（訴状の添付）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "最初の投稿から17分で、\n名前を出さずに書き込める掲示板、\n4chanに転載されたの。",
+   "img": "post_4chan.jpg",
+   "label": "4chanへの転載（訴状の添付）",
+   "say": "最初の投稿から17分で、名前を出さずに書き込める掲示板、フォーチャンに転載されたの。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "27分後には、アメリカの大きな掲示板、\nRedditのリークを集める場所にも\n載ったわ。",
+   "img": "commons:Reddit logo.svg",
+   "label": "Reddit（レディット）",
+   "say": "27分後には、アメリカの大きな掲示板、レディットのリークを集める場所にも載ったわ。"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "30分もしないうちに、\n世界中に回っちゃったのだ…。",
+   "img": "row:commons:Discord Color Text Logo (2015-2021).svg|Discord>commons:4chan logo.svg|4chan>commons:Reddit logo.svg|Reddit"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "会社が見つけた、写真へのリンクは\n300以上。会社はそれぞれのサイトに、\n消すよう求めたわ。",
+   "img": "doc_300.png",
+   "label": "300以上のURL"
+  },
+  {
+   "type": "title",
+   "sub": "第二層",
+   "t": "攻略本は、防水シートの下",
+   "sec": "第二層　印刷工場",
+   "font": "mincho",
+   "x": {
+    "head": "剣盾の攻略本は\n防水シートの下\n携帯もカメラも持ち込み禁止",
+    "img": [
+     "doc_tarps.png"
+    ],
+    "bubble": "なのに撮れたのだ",
+    "who": "z",
+    "post": "ポケモン剣盾の攻略本は、アメリカの印刷工場で刷られました。訴状によると、刷った本は立ち入りを限った場所で防水シートをかぶせて置き、入れる人も携帯電話やカメラを持ち込めない決まりでした。それでも、製本の係の人が工場で写真を撮っていました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "漏れたのは、剣盾の公式の攻略本。\n写真の何枚かは、特別版にしか\n載らないページだったの。",
+   "img": "guide_cover.jpg",
+   "label": "公式攻略本の特別版",
+   "say": "漏れたのは、けんたての公式の攻略本。写真の何枚かは、特別版にしか載らないページだったの。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "本の発売は11月22日。\nゲームの1週間あとの予定だったわ。",
+   "img": "doc_onsale.png",
+   "label": "訴状の文"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "ゲームより先に、\n本の中身が出ちゃったのだ。",
+   "img": "commons:Nintendo Switch Lite Pokemon Zacian and Zamazenta edition 03.jpg",
+   "label": "剣盾のころのスイッチライト"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "本を刷っていたのは、アメリカの\n大きな印刷会社。中西部のオハイオ州、\nウィラードという町の工場よ。",
+   "img": "commons:Map of Huron County Ohio Highlighting Willard City.png",
+   "label": "オハイオ州ヒューロン郡のウィラード"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "畑の中の、\n小さな町なのだ。",
+   "img": "commons:Willard Ohio aerial.jpg",
+   "label": "ウィラードの空からの写真"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "写真を撮ったのは、その工場で、\n刷った紙を機械に送ったり、\n束にまとめたりする係の人。",
+   "img": "doc_lsc.png",
+   "label": "訴状の文（名前は黒く塗った）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その人が工場で働いていたのは、\n2019年の10月と11月。ちょうど攻略本を\n刷っていたころよ。",
+   "img": "commons:Heidelberg Speedmaster 102 CD.jpg@crop=0.0,0.0,0.7,1.0",
+   "label": "印刷の機械（イメージ）"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "でも、そんなに大事な本なら、\n見張られていたはずなのだ。",
+   "img": "commons:Heidelberg Speedmaster 102 CD.jpg",
+   "label": "印刷の機械（イメージ）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "見張られていたわ。刷った本は、\n入れる人を限った場所で、防水シートを\nかぶせて置く決まりだったの。",
+   "img": "doc_tarps.png",
+   "label": "訴状の文",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "入れる人も、携帯電話やカメラは\n持ち込めないはずだった。",
+   "img": "commons:No cell phones - in the library.jpg",
+   "label": "携帯電話の持ち込み禁止（イメージ）"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "携帯は禁止なのに、\n写真を撮れちゃったのだ？",
+   "img": "commons:No mobile phone.jpg",
+   "label": "携帯禁止のマーク"
+  },
+  {
+   "w": "m",
+   "face": "think",
+   "t": "どうやって撮ったかは、記録には\n書かれていないの。わかっているのは、\nそのあとの流れよ。",
+   "img": "commons:Book stacks - Costco Warehouse store Kauai (2499689386).jpg",
+   "label": "積まれた本（イメージ）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "工場の人は写真を友だちに送り、\n友だちはグループのチャットへ。\nそこにいた1人が、ネットに出したの。",
+   "img": "row:commons:Heidelberg Speedmaster 102 CD.jpg|工場の係の人>commons:Smartphone Use.jpg|友だち>commons:Discord Color Text Logo (2015-2021).svg|投稿した人>commons:Reddit logo.svg|ネット全体",
+   "say": "工場の人は写真を友だちに送り、友だちはグループのチャットへ。そこにいたひとりが、ネットに出したの。"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "3人をまたいで、\nネットに出ちゃったのだ。",
+   "img": "commons:Willard Ohio aerial.jpg@crop=0.2,0.2,0.8,0.8",
+   "label": "ウィラードの町"
+  },
+  {
+   "type": "title",
+   "sub": "第三層",
+   "t": "名前のない相手を訴える",
+   "sec": "第三層　名前のない相手",
+   "font": "reggae",
+   "x": {
+    "head": "ポケモンの会社が訴えた相手は\n「ジョン・ドウ」\n名前のわからない3人",
+    "img": [
+     "doc_does.png"
+    ],
+    "bubble": "名無しを訴えたのだ",
+    "who": "z",
+    "post": "2019年11月22日、株式会社ポケモンのアメリカの会社は、剣盾の攻略本の写真を流した人たちを、シアトルの連邦地裁に訴えました。被告の欄は「ジョン・ドウ、ジェーン・ドウ1〜3」。名前がわからないまま訴え、裁判所の許しを得て、Discordや4chanに情報を出させました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "11月22日。ちょうど攻略本の発売日に、\n株式会社ポケモンのアメリカの会社が、\nシアトルの連邦の裁判所に訴えたわ。",
+   "img": "commons:U.S. Courthouse, Seattle - from Olive Way.jpg",
+   "label": "シアトルの連邦地方裁判所"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "でも、誰を訴えたのだ？",
+   "img": "commons:Seattle from Space Needle June 2018 003.jpg",
+   "label": "シアトルの町"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "被告の欄は、ジョン・ドウ、\nジェーン・ドウの1から3。名前の\nわからない人を呼ぶ、仮の名前よ。",
+   "img": "doc_does.png",
+   "label": "訴状の1ページ目",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "名無しさんのまま、\n訴えられるのだ！？",
+   "img": "commons:U.S. Courthouse, Seattle, from street level.jpg",
+   "label": "シアトルの連邦地方裁判所"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "訴えておけば、裁判所の許しを得て、\nほかの会社に、手がかりを\n出させられるの。",
+   "img": "commons:Subpoena usgs.jpg",
+   "label": "召喚状（サピーナ）の例"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "裁判所の名で、情報を出すよう求める\n文書を、召喚状、英語でサピーナというわ。",
+   "img": "commons:Seattle 3.jpg",
+   "label": "シアトルの町"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "12月10日、裁判官は、Discordと\n4chanに召喚状を送ることを認めたの。",
+   "img": "doc_order.png",
+   "label": "裁判所の命令（2019年12月10日）",
+   "say": "12月10日、裁判官は、ディスコードとフォーチャンに召喚状を送ることを認めたの。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "次の日に送った召喚状には、返事が来た。\nでも、それだけでは、誰なのかを\n決めきれなかったの。",
+   "img": "commons:Seattle 3.jpg@crop=0.0,0.3,0.7,1.0",
+   "label": "シアトルの町"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "写真そのものも調べたわ。\n写真には、撮った場所が\n記録されていることがあるから。",
+   "img": "commons:Olkhon Island, GPS navigation, Smartphone, Lake Baikal, Russia.jpg",
+   "label": "位置の情報（イメージ）"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "スマホの写真には、\n場所が残るのだ？",
+   "img": "leak_machamp.jpg@crop=0.0,0.3,1.0,0.9",
+   "label": "流出した写真（訴状の添付）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "設定によってはね。でも今回は、\nその情報は消されていたの。",
+   "img": "doc_meta.png",
+   "label": "弁護士の宣誓書（2020年1月）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこで使ったのが、Discordが出した\n接続の記録。ネットにつないだ場所の番号、\nIPアドレスよ。",
+   "img": "commons:Discord Color Text Logo (2015-2021).svg@crop=0,0,1,1",
+   "label": "Discordが出した記録",
+   "say": "そこで使ったのが、ディスコードが出した接続の記録。ネットにつないだ場所の番号、アイピーアドレスよ。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "投稿した人のアカウントは、9つの番号から\n使われていた。そのうち7つが、フロリダ州の\nタンパのあたりを指していたわ。",
+   "img": "commons:Tampa Florida November 2013-2b.jpg",
+   "label": "フロリダ州タンパ",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "番号から、\n町までわかっちゃうのだ。",
+   "img": "commons:Tampa Skyline - Eric Statzer.jpg",
+   "label": "タンパの町"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "町まではね。でも、誰かまでは\nわからない。番号は、回線の会社が\n持ち主に貸しているものだから。",
+   "img": "commons:Charter Spectrum Headquarters.jpg",
+   "label": "回線の会社チャーターの本社"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "しかも、アカウントのメールは、\nグーグルのGメールだった。",
+   "img": "commons:Googleplex with Pride colors 2015.gk.jpg",
+   "label": "グーグルの本社",
+   "say": "しかも、アカウントのメールは、グーグルのジーメールだった。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2020年1月30日、回線の会社、\n携帯の会社、そしてグーグルにも、\n情報を出させることが認められたの。",
+   "img": "row:commons:Charter Spectrum Headquarters.jpg|チャーター;commons:A modern Verizon retail store in Burlington, Vermont.jpg|ベライゾン;commons:Googleplex with Pride colors 2015.gk.jpg|グーグル"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "番号から回線の会社へ。メールから\nグーグルへ。少しずつ、\nたどっていくのだ。",
+   "img": "commons:Tampa Florida November 2013-2b.jpg@crop=0.3,0.2,0.8,0.9",
+   "label": "フロリダ州タンパ"
+  },
+  {
+   "type": "title",
+   "sub": "第四層",
+   "t": "著作権ではなく、営業秘密",
+   "sec": "第四層　訴えの決め手",
+   "font": "deco",
+   "x": {
+    "head": "剣盾の攻略本の訴え\n決め手は著作権ではなく\n営業秘密",
+    "img": [
+     "doc_secret.png"
+    ],
+    "bubble": "秘密なのだ",
+    "who": "z",
+    "post": "剣盾の攻略本の写真を流した人たちへの訴えは、著作権ではなく営業秘密の法律によるものでした。秘密を守る手を尽くしていたこと、知られていないことに価値があること。訴状は、漏れが「何十万人ものポケモンファンの驚きをだいなしにする」と書いています。"
+   }
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "でも、何がいけないって訴えたのだ？\nポケモンの絵の、著作権なのだ？",
+   "img": "commons:Pokémon Center Kyoto (2024).jpg",
+   "label": "ポケモンセンターキョウト"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "著作権ではなかったの。訴えの根拠は、\n営業秘密。会社が秘密にしている、\nお金になる情報を守る法律よ。",
+   "img": "commons:Bellevue skyline from Lake Washington.JPG",
+   "label": "ポケモンのアメリカの会社がある町",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "認められるには、条件が2つ。\n秘密を守る手を尽くしていたこと。\n知られていないことに、価値があること。",
+   "img": "doc_secret.png",
+   "label": "訴状の文"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "だから、防水シートや携帯禁止の話が、\n訴状に書いてあったのだ。",
+   "img": "commons:Bellevue Washington skyline aerial view (Quintin Soloviev).jpg",
+   "label": "ベルビュー（ワシントン州）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "訴状には、会社の守りも並んでいるわ。\n社員の経歴の確認、合言葉のいる\nコンピューター、カードキーの入口。",
+   "img": "commons:Bellevue skyline from Lake Washington.JPG@crop=0.2,0.1,0.9,0.9",
+   "label": "ベルビュー（ワシントン州）"
+  },
+  {
+   "w": "m",
+   "face": "happy",
+   "t": "どれも、秘密を守っていた証拠ね。\nもう1つの、価値については、\nこう書いているわ。",
+   "img": "commons:Nintendo Switch Lite Pokemon Zacian and Zamazenta edition 04.jpg",
+   "label": "剣盾のころのスイッチライト"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "何十万人ものポケモンファンの、\n驚きをだいなしにする。",
+   "img": "doc_surprise.png",
+   "label": "訴状の文",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "ファンの驚きが、お金になる\n秘密なのだ。ちょっとうれしいのだ。",
+   "img": "commons:Nintendo Switch Lite Pokemon Zacian and Zamazenta edition 01.jpg",
+   "label": "ザシアンとザマゼンタの絵"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2020年3月、訴状は書き直されて、\n被告の欄に、投稿した人の本当の名前が\n入ったわ。11月には、工場の人の名前も。",
+   "img": "commons:Bellevue Washington skyline aerial view (Quintin Soloviev).jpg@crop=0.2,0.2,0.9,0.9",
+   "label": "ベルビュー（ワシントン州）"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "名無しさんが、\n名前のある人になったのだ。",
+   "img": "commons:U.S. Courthouse, Seattle, from street level.jpg@crop=0.1,0.2,0.9,1.0",
+   "label": "シアトルの連邦地方裁判所"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "会社は、市民が裁く陪審の裁判も\n求めていた。でも、そこまでは\n進まなかったの。",
+   "img": "commons:Heidelberg Speedmaster Press IGN.JPG@crop=0.2,0.0,1.0,1.0",
+   "label": "印刷の機械（イメージ）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2021年4月、両方の側から、和解の話が\nほぼまとまったと裁判所に伝えたの。",
+   "img": "commons:U.S. Courthouse, Seattle.jpg@crop=0.1,0.3,0.9,1.0",
+   "label": "シアトルの連邦地方裁判所"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "6月、裁判官が署名して、\n判決が記録されたわ。",
+   "img": "doc_sign.png",
+   "label": "裁判官の署名（2021年6月17日）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2人それぞれ、15万ドル。損害と、\n弁護士の費用を合わせた額よ。\nどちらも控訴はできない、とあるわ。",
+   "img": "doc_judg.png",
+   "label": "判決の文",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "15万ドルって、\nどのくらいなのだ？",
+   "img": "commons:Obverse of the series 2009 $100 Federal Reserve Note.jpg@crop=0.0,0.0,0.6,1.0",
+   "label": "100ドル札"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "当時のお金で、1600万円あまり。\n写真を撮った人と、ネットに出した人の、\n2人ともよ。",
+   "img": "row:commons:Heidelberg Speedmaster 102 CD.jpg|撮った人;commons:Discord white textlogo (2021).svg|出した人"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "判決は、両方の側が合意した中身を、\n裁判所が判決として記録したもの。\n裁判官が金額を決めたわけではないの。",
+   "img": "commons:Seattle from Space Needle June 2018 003.jpg@crop=0.2,0.1,0.9,0.8",
+   "label": "シアトルの町"
+  },
+  {
+   "type": "title",
+   "sub": "第五層",
+   "t": "同じ11月の、もう1つのリーク",
+   "sec": "第五層　もう1つのリーク",
+   "font": "fude",
+   "x": {
+    "head": "発売前の剣盾を\n先に遊んだサイト\n任天堂が取引をやめた",
+    "img": [
+     "commons:Lisbon Skyline (45684560521).jpg"
+    ],
+    "bubble": "縁を切られたのだ",
+    "who": "z",
+    "post": "2019年11月の初め、ポルトガルのゲームサイトFNintendoの書き手が、紹介記事のために預かった発売前のポケモン剣盾から写真を流しました。秘密を守る約束をしていたため、任天堂と株式会社ポケモンは2020年2月、このサイトとはもう仕事をしないと発表しました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "実は同じ11月の初め、\n別のところからも、剣盾の写真が\n漏れていたの。",
+   "img": "commons:Lisbon Skyline (45684560521).jpg",
+   "label": "ポルトガルの首都リスボン",
+   "say": "実は同じ11月の初め、別のところからも、けんたての写真が漏れていたの。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ポルトガルの、ゲームを紹介するサイト。\n記事を書くために、発売前の剣盾を\n任天堂から預かっていたわ。",
+   "img": "commons:Portugal, Lisbon - skyline (8588522505).jpg",
+   "label": "リスボンの町",
+   "say": "ポルトガルの、ゲームを紹介するサイト。記事を書くために、発売前のけんたてを任天堂から預かっていたわ。"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "発売前に遊んで、\n紹介する人たちなのだ。",
+   "img": "commons:E3 2011 - Inside Nintendo Booth 3 (5834937078).jpg",
+   "label": "任天堂の展示（2011年）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "任天堂は11月の初めに、まだ発表して\nいないポケモンが写った写真を見つけ、\n出どころを調べていたの。",
+   "img": "commons:E3 2011 - Inside Nintendo Booth 3 (5834937078).jpg@crop=0.2,0.0,1.0,1.0",
+   "label": "任天堂の展示（2011年）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "秘密を守る約束をしていたのに、\nサイトの書き手が、画面を撮った写真を\n流してしまったの。",
+   "img": "commons:Nintendo Switch Lite Pokemon Zacian and Zamazenta edition White BG.jpg@crop=0.15,0.0,0.85,1.0",
+   "label": "剣盾のころのスイッチライト"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2020年2月、任天堂と株式会社ポケモンは、\nこのサイトとは、もう一緒に仕事を\nしないと発表したわ。",
+   "img": "commons:Headquarters of Nintendo Co., Ltd.jpg",
+   "label": "任天堂の本社（京都）",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "裁判じゃなくて、\n縁を切られたのだ。",
+   "img": "commons:Nintendo of America Headquarters.jpg",
+   "label": "任天堂のアメリカの会社"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "サイトは、その書き手との関係を切って、\n読者と2つの会社に謝ったわ。",
+   "img": "commons:Portugal, Lisbon - skyline (8588522505).jpg@crop=0.0,0.2,0.6,1.0",
+   "label": "リスボンの町"
+  },
+  {
+   "w": "m",
+   "face": "think",
+   "t": "約束をしていた相手とは、取引をやめる。\n約束のない相手は、名前を探して訴える。\n相手によって、手が違うのね。",
+   "img": "row:commons:Lisbon Skyline (45684560521).jpg|約束を破ったサイト;commons:U.S. Courthouse, Seattle - from Olive Way.jpg|名前のない相手"
+  },
+  {
+   "type": "title",
+   "sub": "最深層",
+   "t": "訴えずに、名前を求める",
+   "sec": "最深層　3日で出た召喚状",
+   "font": "potta",
+   "x": {
+    "head": "ポケモンのリーク犯の名前を\n任天堂がDiscordに求めた\n書類を出して3日で召喚状",
+    "img": [
+     "doc_req25.png"
+    ],
+    "bubble": "3日なのだ",
+    "who": "z",
+    "post": "2025年4月18日、任天堂のアメリカの会社は、Discordのアカウント「GameFreakOUT」の持ち主の名前や住所を求める召喚状を、裁判所の書記官に請求しました。アメリカの著作権の法律の仕組みで、訴えを起こさずに求められます。3日後に召喚状が出ました。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "時は進んで、2024年10月10日。\n剣盾を作ったゲームフリークが、\nこんな発表をしたの。",
+   "img": "commons:KANDA SQUARE-1.jpg",
+   "label": "ゲームフリークの本社が入るビル（東京）",
+   "say": "時は進んで、2024年10月10日。けんたてを作ったゲームフリークが、こんな発表をしたの。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "8月に会社のサーバーに不正なアクセスがあり、\n社員や元社員など2606人分の名前と、\n社内のメールアドレスが漏れた、と。",
+   "img": "commons:KANDA SQUARE-3.jpg",
+   "label": "神田スクエア"
+  },
+  {
+   "w": "z",
+   "face": "sad",
+   "t": "作っている人たちの名前が、\n漏れちゃったのだ…。",
+   "img": "commons:KANDA SQUARE 2023-05-18.jpg",
+   "label": "神田スクエア"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そのあと、未発表のゲームの資料だという\nものが、大量にネットに出回ったの。\nファンは、テラリークと呼んだわ。",
+   "img": "commons:Discord white textlogo (2021).svg@crop=0,0,1,1",
+   "label": "資料が出回ったDiscord"
+  },
+  {
+   "w": "m",
+   "face": "think",
+   "t": "ただ、会社の発表は、ゲームの資料には\n触れていない。中身が本物かは、\n公式には確かめられていないわ。",
+   "img": "commons:KANDA SQUARE-4.jpg",
+   "label": "神田スクエア"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2025年4月18日、任天堂のアメリカの会社が、\nカリフォルニア北部の連邦の裁判所に、\nある書類を出したの。",
+   "img": "commons:Phillip Burton Federal Building & United States Courthouse.jpg",
+   "label": "サンフランシスコの連邦裁判所"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "Discordのアカウント、\nGameFreakOUTの持ち主を明かすように。\nそのための召喚状を、書記官に求めたわ。",
+   "img": "doc_req25.png",
+   "label": "任天堂のアメリカの会社の請求",
+   "say": "ディスコードのアカウント、ゲームフリークアウトの持ち主を明かすように。そのための召喚状を、書記官に求めたわ。"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "書記官って、\n裁判官とは違うのだ？",
+   "img": "commons:San Francisco from Treasure Island (2).jpg",
+   "label": "サンフランシスコ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこが2019年と違うところ。アメリカの\n著作権の法律には、書き込んだ人の情報を\n出させる、専用の召喚状があるの。",
+   "img": "commons:Redmond nintendo.jpg",
+   "label": "任天堂のアメリカの会社（レドモンド）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "デジタルミレニアム著作権法、DMCA。\n1998年にできた、ネットの著作権の\n決まりよ。",
+   "img": "commons:Nintendo of America Headquarters.jpg@crop=0.0,0.2,0.8,1.0",
+   "label": "任天堂のアメリカの会社",
+   "say": "デジタルミレニアム著作権法、ディーエムシーエー。1998年にできた、ネットの著作権の決まりよ。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "決まった書類がそろえば、裁判所の\n書記官が出す。先に、名前のない相手を\n訴える必要はないのよ。",
+   "img": "doc_sub25.png",
+   "label": "召喚状で求めた情報",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "訴えなくても、\n名前を求められるのだ！？",
+   "img": "commons:KANDA SQUARE-1.jpg@crop=0.1,0.0,0.9,0.7",
+   "label": "ゲームフリークの本社が入るビル"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "任天堂は、著作権を侵された物の例に、\nポケモンレジェンズアルセウスの\n資料を挙げていたわ。",
+   "img": "commons:Pokémon Legends Arceus Logo.png",
+   "label": "請求に挙げた作品の1つ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "求めたのは、名前、住所、電話番号、\nメールアドレス、そしてIPアドレス。",
+   "img": "commons:San Francisco from Treasure Island (2).jpg@crop=0.3,0.0,1.0,1.0",
+   "label": "サンフランシスコ",
+   "say": "求めたのは、名前、住所、電話番号、メールアドレス、そしてアイピーアドレス。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "書類を出して3日後の4月21日、\n書記官の署名が入った召喚状が出たわ。\n期限は、5月7日。",
+   "img": "doc_clerk.png",
+   "label": "召喚状の署名（2025年4月21日）"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "書類を出して、\nたった3日なのだ！",
+   "img": "commons:San Francisco from Treasure Island (2).jpg@crop=0.0,0.0,0.6,1.0",
+   "label": "サンフランシスコ",
+   "big": "3日で召喚状",
+   "bf": "potta"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "任天堂は2023年にも、ゼルダの新作の\n画集が流れたとき、Discordに同じ\n召喚状を求めているわ。",
+   "img": "commons:Redmond nintendo.jpg@crop=0.0,0.0,0.8,1.0",
+   "label": "任天堂のアメリカの会社（レドモンド）",
+   "say": "任天堂は2023年にも、ゼルダの新作の画集が流れたとき、ディスコードに同じ召喚状を求めているわ。"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "それで、\n誰だかわかったのだ？",
+   "img": "commons:Phillip Burton Federal Building & United States Courthouse.jpg@crop=0.1,0.2,0.9,1.0",
+   "label": "サンフランシスコの連邦裁判所"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "身元がわかったという報道は、\n見つからなかったわ。今も、\nはっきりしていないの。",
+   "img": "commons:Nintendo of America Headquarters.jpg@crop=0.1,0.1,0.9,0.9",
+   "label": "任天堂のアメリカの会社"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2019年は、名前のない相手を訴えて、\nDiscord、回線の会社、グーグルと\nたどり、4か月で名前にたどり着いた。",
+   "img": "row:commons:Discord Color Text Logo (2015-2021).svg|Discord>commons:Charter Spectrum Headquarters.jpg|回線の会社>commons:Googleplex with Pride colors 2015.gk.jpg|グーグル",
+   "sec": "まとめ",
+   "say": "2019年は、名前のない相手を訴えて、ディスコード、回線の会社、グーグルとたどり、4か月で名前にたどり着いた。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "2025年は、訴えずに、\n書記官の召喚状を3日で。",
+   "img": "commons:Phillip Burton Federal Building & United States Courthouse.jpg@crop=0.0,0.0,0.7,0.8",
+   "label": "サンフランシスコの連邦裁判所"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "ネタバレの写真から、\nこんなに長い話になるのだ。",
+   "img": "leak_eevee.jpg@crop=0.0,0.2,1.0,0.9",
+   "label": "流出した写真（訴状の添付）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "Discordに流れた写真は、19枚。でも\n会社にとっては、ファンの驚き\nそのものだったのね。",
+   "img": "commons:Nintendo Switch Lite Pokemon Zacian and Zamazenta edition 06.JPG@crop=0.1,0.1,0.9,0.9",
+   "label": "剣盾のころのスイッチライト",
+   "say": "ディスコードに流れた写真は、19枚。でも会社にとっては、ファンの驚きそのものだったのね。"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "ボクは、発売日まで\n目をつぶっておくのだ。",
+   "img": "art:68@crop=0.0,0.0,1.0,0.7",
+   "label": "カイリキー"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "今日の採掘はここまでなのだ。\nチャンネル登録も、よろしくなのだ。",
+   "img": "art:133",
+   "label": "今日の採掘はここまで"
+  },
+  {
+   "type": "ed"
+  }
+ ]
+}
