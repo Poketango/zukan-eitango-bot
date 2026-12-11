@@ -98,8 +98,7 @@
    "w": "z",
    "face": "normal",
    "t": "リークは、英語で\n漏れるという意味なのだ。",
-   "img": "commons:Nintendo Switch Lite Pokemon Zacian and Zamazenta edition 07.jpg",
-   "label": "剣盾（2019年11月15日発売）"
+   "img": "row:art:810|サルノリ;art:813|ヒバニー;art:816|メッソン"
   },
   {
    "w": "m",
@@ -165,8 +164,8 @@
    "w": "z",
    "face": "think",
    "t": "名前はあとから、\nいつでも変えられるのだ。",
-   "img": "commons:Discord white textlogo (2021).svg@crop=0.0,0.0,0.6,1.0",
-   "label": "Discord"
+   "img": "commons:Smartphone Use.jpg@crop=0.1,0.0,0.9,1.0",
+   "label": "スマホでチャット（イメージ）"
   },
   {
    "w": "m",
@@ -209,8 +208,8 @@
    "w": "z",
    "face": "normal",
    "t": "攻略本だから、\n細かいのだ。",
-   "img": "commons:Nintendo Switch Lite Pokemon Zacian and Zamazenta edition 07.jpg@crop=0.1,0.1,0.9,0.9",
-   "label": "剣盾のころのスイッチライト"
+   "img": "guide_cover.jpg@crop=0.0,0.0,1.0,0.6",
+   "label": "公式攻略本"
   },
   {
    "w": "z",
@@ -562,8 +561,8 @@
    "w": "m",
    "face": "normal",
    "t": "訴状には、会社の守りも並んでいるわ。\n社員の経歴の確認、合言葉のいる\nコンピューター、カードキーの入口。",
-   "img": "commons:Bellevue skyline from Lake Washington.JPG@crop=0.2,0.1,0.9,0.9",
-   "label": "ベルビュー（ワシントン州）"
+   "img": "doc_secure.png",
+   "label": "訴状の文"
   },
   {
    "w": "m",
@@ -584,15 +583,14 @@
    "w": "z",
    "face": "happy",
    "t": "ファンの驚きが、お金になる\n秘密なのだ。ちょっとうれしいのだ。",
-   "img": "commons:Nintendo Switch Lite Pokemon Zacian and Zamazenta edition 01.jpg",
-   "label": "ザシアンとザマゼンタの絵"
+   "img": "row:art:888|ザシアン;art:889|ザマゼンタ"
   },
   {
    "w": "m",
    "face": "normal",
    "t": "2020年3月、訴状は書き直されて、\n被告の欄に、投稿した人の本当の名前が\n入ったわ。11月には、工場の人の名前も。",
-   "img": "commons:Bellevue Washington skyline aerial view (Quintin Soloviev).jpg@crop=0.2,0.2,0.9,0.9",
-   "label": "ベルビュー（ワシントン州）"
+   "img": "doc_amend.png",
+   "label": "書き直した訴状（名前は黒く塗った）"
   },
   {
    "w": "z",
@@ -605,8 +603,8 @@
    "w": "m",
    "face": "normal",
    "t": "会社は、市民が裁く陪審の裁判も\n求めていた。でも、そこまでは\n進まなかったの。",
-   "img": "commons:Heidelberg Speedmaster Press IGN.JPG@crop=0.2,0.0,1.0,1.0",
-   "label": "印刷の機械（イメージ）"
+   "img": "commons:En Banc Courtroom, Thomas F. Eagleton U.S. Courthouse (2014).jpg",
+   "label": "アメリカの連邦裁判所の法廷（イメージ）"
   },
   {
    "w": "m",
@@ -700,8 +698,8 @@
    "w": "m",
    "face": "normal",
    "t": "秘密を守る約束をしていたのに、\nサイトの書き手が、画面を撮った写真を\n流してしまったの。",
-   "img": "commons:Nintendo Switch Lite Pokemon Zacian and Zamazenta edition White BG.jpg@crop=0.15,0.0,0.85,1.0",
-   "label": "剣盾のころのスイッチライト"
+   "img": "commons:Nintendo-Switch-Console-Docked-wJoyConRB.jpg",
+   "label": "ニンテンドースイッチ"
   },
   {
    "w": "m",
@@ -824,8 +822,8 @@
    "w": "m",
    "face": "normal",
    "t": "決まった書類がそろえば、裁判所の\n書記官が出す。先に、名前のない相手を\n訴える必要はないのよ。",
-   "img": "doc_sub25.png",
-   "label": "召喚状で求めた情報",
+   "img": "doc_req25.png@crop=0.0,0.0,1.0,0.5",
+   "label": "請求の文",
    "ans": true
   },
   {
@@ -847,8 +845,8 @@
    "w": "m",
    "face": "normal",
    "t": "求めたのは、名前、住所、電話番号、\nメールアドレス、そしてIPアドレス。",
-   "img": "commons:San Francisco from Treasure Island (2).jpg@crop=0.3,0.0,1.0,1.0",
-   "label": "サンフランシスコ",
+   "img": "doc_sub25.png",
+   "label": "召喚状で求めた情報",
    "say": "求めたのは、名前、住所、電話番号、メールアドレス、そしてアイピーアドレス。"
   },
   {
