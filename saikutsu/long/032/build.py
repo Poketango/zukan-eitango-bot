@@ -265,9 +265,7 @@ script = {
     "no": 32,
     "title": "ポケモン剣盾の攻略本を発売前に漏らした2人、払ったのは1人1600万円超。",
     "neta": "（新規）剣盾の攻略本を発売前に漏らした2人は、1人15万ドルを払った",
-    "thumb": {"layout": "v2", "pre": "剣盾の攻略本を漏らして", "big": ["1人", "1600万円"], "hl": 1, "hl_color": "red",
-              "fonts": ["mincho", "mincho"], "pre_font": "maru", "pre_size": 58, "back": SEA_CT1,
-              "photo": "leak_machamp.jpg", "photo_label": "流出した写真", "chara": None, "big_w": 600},
+    "thumb": {"file": "thumbnail.jpg"},  # MediBang で作った案A
     "lines": L,
 }
 here = os.path.dirname(os.path.abspath(__file__))
