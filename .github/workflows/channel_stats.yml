@@ -1,0 +1,35 @@
+name: channel-stats
+# 6チャンネルの登録者・総再生・動画数と直近50本の再生を毎日取り、stats/ に残す（Social Blade と vidIQ の代わり）
+#   毎晩23:00の定期作業「SNSの数字の記録」が git clone で stats/latest.json を読む。そのため22:15（日本時間）に動かす
+on:
+  schedule:
+    - cron: "15 13 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: channel-stats
+  cancel-in-progress: false
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q google-api-python-client google-auth cryptography
+      - run: python stats/channel_stats.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT2_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      - name: 記録を保存する
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats/ && git commit -qm "チャンネルの数字を記録" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
