@@ -1,0 +1,1199 @@
+{
+ "no": 33,
+ "title": "ポケモン金銀のマダツボミのとう、モデルとされる五重塔はなぜ地震で倒れないのか？",
+ "neta": "マダツボミの塔のモデルは世界最古級の木造建築",
+ "experiment": "書き出し=Pポケモン",
+ "thumb": {
+  "layout": "v2",
+  "pre": "マダツボミのとうの元ネタ",
+  "big": [
+   "地震で",
+   "倒れない塔"
+  ],
+  "hl": 1,
+  "hl_color": "red",
+  "fonts": [
+   "mincho",
+   "potta"
+  ],
+  "pre_font": "maru",
+  "pre_size": 54,
+  "back": "commons:Toji - Five-storied Pagoda.JPG",
+  "photo": "commons:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07559.jpg",
+  "photo_label": "法隆寺の五重塔",
+  "chara": null,
+  "sticker": {
+   "img": "art:69",
+   "h": 290,
+   "x": 460,
+   "y": 420
+  },
+  "big_w": 600
+ },
+ "lines": [
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "金銀の、マダツボミのとう。\n真ん中の柱が、ゆらゆら揺れているでしょ。",
+   "img": "st_in_hgss.png",
+   "sec": "ポケモン雑学採掘場",
+   "label": "マダツボミのとう（HGSS）",
+   "mark": [
+    0.5,
+    0.45,
+    0.12
+   ]
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "英語版では、お坊さんが、こう言うの。\nしなやかな柱が、地震からも塔を守る。",
+   "img": "st_in_hgss.png",
+   "label": "英語版のお坊さんの台詞",
+   "big": "しなやかな柱が 地震から塔を守る",
+   "bf": "deco"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "ゲームの中だけの、\nかっこいい設定なのだ。",
+   "img": "st_hgss.png",
+   "label": "マダツボミのとう"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "モデルとされる五重塔はね、\n地震で倒れた記録が、ほとんどないの。",
+   "img": "commons:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07559.jpg",
+   "label": "法隆寺の五重塔",
+   "big": "地震で倒れた記録が ほとんどない",
+   "bf": "mincho",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "木でできた塔なのに！？\nどうして倒れないのだ！？",
+   "img": "commons:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07559.jpg",
+   "label": "木の塔がなぜ？"
+  },
+  {
+   "type": "op",
+   "w": "m",
+   "t": "ポケモンの深い雑学を掘り出す、\nポケモン雑学採掘場。",
+   "say": "ポケモンの深い雑学を掘り出す、ポケモン雑学さいくつじょう。"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "この採掘場も、\n柱がしっかりしていないと、困るわね。",
+   "img": "row:box_hg.jpg|ハートゴールド;box_ss.jpg|ソウルシルバー",
+   "sec": "導入　マダツボミのとう",
+   "label": "金銀のリメイク（2009年）"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "ハートゴールドは、\nボクも遊んだのだ。",
+   "img": "row:box_gold.jpg|金（1999年）;box_hg.jpg|ハートゴールド（2009年）",
+   "label": "金とハートゴールド"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "マダツボミのとうは、最初のジムがある\nキキョウシティの塔なのだ。",
+   "img": "violet_hgss.jpg",
+   "label": "キキョウシティ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "キキョウシティの真ん中にある、\n3階建ての木の塔ね。",
+   "img": "johto_violet.png",
+   "label": "ジョウト地方のキキョウシティ",
+   "mark": [
+    0.53,
+    0.5,
+    0.08
+   ]
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1階のまんなかに、\n大きな柱が通っているの。",
+   "img": "st_1f.png",
+   "label": "1階の地図（ハートゴールド）",
+   "mark": [
+    0.5,
+    0.4,
+    0.1
+   ]
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "おばあさんが、この柱には\n言い伝えがあると教えてくれるわ。",
+   "img": "st_1f.png",
+   "label": "1階のおばあさん"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "30メートルを超えるマダツボミが、\nこの柱になったと言われているの。",
+   "img": "row:art:69|マダツボミ;st_in_hgss.png|30メートルの柱",
+   "label": "30メートルのマダツボミの柱",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "マダツボミ、でかすぎなのだ！\n図鑑だと、70センチなのだ。",
+   "img": "art:69",
+   "label": "マダツボミ（高さ0.7メートル）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "別の人は、柱が揺れているのは、\n上の階で修行しているからだ、と言うわ。",
+   "img": "st_2f.png",
+   "label": "2階　修行するお坊さんたち"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "冒頭の、柱が地震からも塔を守る、という台詞も、\nこの塔のお坊さんが言うのよ。",
+   "img": "row:li.png|英語版の台詞;st_in_hgss.png|しなやかな柱",
+   "label": "しなやかな柱が地震から塔を守る"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "いちばん上の3階には、長老がいて、\n勝つと、技のフラッシュがもらえるのよ。",
+   "img": "st_3f.png",
+   "label": "3階　長老とのバトル"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "暗いトンネルで使う、\nあのフラッシュなのだ。",
+   "img": "li.png",
+   "label": "長老"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "その塔には、\nモデルがあるのだ？",
+   "img": "st_gs.png",
+   "label": "モデルは？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "公式の発表は、ないの。\nでも、ジョウト地方は関西がもとになっているわ。",
+   "img": "johto_violet.png",
+   "label": "ジョウト＝関西"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこで、奈良の法隆寺や興福寺の、\n五重塔ではないか、と言われているの。",
+   "img": "row:commons:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07559.jpg|法隆寺;commons:Kofukuji five story pagoda.jpg|興福寺",
+   "label": "モデルとされる奈良の五重塔"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "でも、マダツボミのとうは、\n3階建てなのだ。",
+   "img": "st_hgss.png",
+   "label": "ゲームの塔は3階建て"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そうね。でも、発売前の1997年に、\n雑誌に載ったキキョウシティの画面を見て。",
+   "img": "beta_violet2.png",
+   "label": "1997年　発売前の画面"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "屋根が、いくつも\n重なっているのだ！",
+   "img": "beta_violet2.png",
+   "label": "屋根が何層も重なる塔",
+   "mark": [
+    0.72,
+    0.45,
+    0.25
+   ]
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "アニメでも、2000年に、\nこの塔の揺れる柱が描かれたわ。",
+   "img": "st_anime.jpg",
+   "label": "アニメ（2000年1月）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "柱が、マダツボミのように\nゆらゆら揺れる、と紹介されたの。",
+   "img": "st_anime_pillar.jpg",
+   "label": "アニメの塔の柱（2000年）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "今日は、この揺れる柱のもとになった、\n五重塔の心柱を掘っていくわ。",
+   "img": "row:st_in_hgss.png|マダツボミのとうの柱>commons:Shinbashira.png|五重塔の心柱",
+   "label": "ゲームの柱と五重塔の心柱"
+  },
+  {
+   "type": "title",
+   "sub": "本日の採掘",
+   "t": "揺れる柱は、塔を地震から守るのか？",
+   "font": "mincho"
+  },
+  {
+   "type": "title",
+   "sub": "第一層",
+   "t": "倒れない塔",
+   "sec": "第一層　地震で倒れない木の塔",
+   "font": "deco",
+   "x": {
+    "head": "日本の五重塔は\n地震で倒れた記録が\nほとんどない",
+    "img": [
+     "commons:Toji - Five-storied Pagoda.JPG"
+    ],
+    "bubble": "木の塔なのにすごいのだ",
+    "who": "z",
+    "post": "日本の木造の五重塔は、地震で倒れたという記録がほとんどありません。研究所の報告にも「建築構造界における謎」と書かれています。台風で倒れた塔はあるのに、地震では倒れない。ポケモン金銀のマダツボミのとうのモデルとも言われる塔です。理由、わかりますか？"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "五重塔は、お寺の塔よ。\n屋根が5つ重なっているの。",
+   "img": "commons:Hōryū-ji Gōjūnotō, June 7th, 2019.jpg",
+   "label": "法隆寺（奈良県斑鳩町）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "法隆寺は、奈良県の斑鳩町にあるお寺よ。\n飛鳥時代に始まったと言われているわ。",
+   "img": "commons:Japan Nara Prefecture location map.svg^commons:Map of Nara Prefecture Ja.svg",
+   "label": "奈良県斑鳩町の法隆寺"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1993年には、日本で初めての\n世界遺産の1つに選ばれたの。",
+   "img": "commons:Horyu-ji10s3200.jpg",
+   "label": "1993年　世界遺産に"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その五重塔は、今ある木の塔で、\n世界でもとても古いものよ。",
+   "img": "commons:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07573.jpg",
+   "label": "法隆寺の五重塔"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "マダツボミのとうの、\n本物みたいな塔なのだ。",
+   "img": "row:st_hgss.png|マダツボミのとう;commons:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07559.jpg|法隆寺の五重塔",
+   "label": "ゲームの塔と本物の塔"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "京都の東寺の五重塔は、高さ約55メートル。\n木の塔では、日本でいちばん高いの。",
+   "img": "commons:Toji - Five-storied Pagoda.JPG",
+   "label": "東寺の五重塔（約55メートル）"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "55メートル！？\nビルの十何階ぶんなのだ。",
+   "img": "commons:Five roofs of Toji-ji, Kyoto.jpg",
+   "label": "ビル十数階ぶんの高さ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "日本は、地震の多い国でしょ。\nそれなのに、五重塔は、地震で倒れた記録が、\nほとんどないの。",
+   "img": "commons:Five-storied Pagoda, Daigoji 20161116.jpg",
+   "label": "醍醐寺の五重塔（京都）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "国の研究所の報告にも、\n建築構造界における謎、と書かれているわ。",
+   "img": "commons:Five-storied Pagoda, Daigoji 20161116.jpg",
+   "label": "建築研究所の報告",
+   "big": "建築構造界における謎",
+   "bf": "mincho",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "地震のほかでは、\n倒れたことがあるのだ？",
+   "img": "commons:Kofukuji five story pagoda.jpg",
+   "label": "地震のほかでは？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "あるわ。大阪の四天王寺の五重塔は、\n1934年の室戸台風で、倒れたの。",
+   "img": "commons:Shitennoji after Muroto typhoon.JPG",
+   "label": "1934年　室戸台風の四天王寺"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "火事や、雷で燃えてしまった塔も、\nたくさんあるわ。",
+   "img": "commons:1934 Typhoon Muroto damage at Shitenno-ji.jpg",
+   "label": "倒れた四天王寺（1934年）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "京都の東寺の五重塔も、雷などで、\n4回も燃えているの。",
+   "img": "commons:Toji Five-storied Pagoda 東寺五重塔 02 - Apr 14, 2012.jpg",
+   "label": "東寺の五重塔は4回焼けた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "今の塔は、1644年に徳川家光の寄進で\n建て直された、5代目よ。",
+   "img": "commons:Toji Pagoda (217868309).jpeg",
+   "label": "1644年に建った5代目の塔"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "燃えるほうが、\nずっとこわいのだ。",
+   "img": "commons:Toji Five-storied Pagoda 東寺五重塔 02 - Apr 14, 2012.jpg",
+   "label": "こわいのは火事と雷"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "台風では倒れるのに、\n地震では倒れないのだ！？",
+   "img": "commons:Shitennoji pagoda 2021-05-26.jpg",
+   "label": "建て直された今の四天王寺の塔"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "だから、建物の研究者たちは、\nずっとその理由を調べてきたの。",
+   "img": "commons:Horyu-ji46n3990.jpg",
+   "label": "法隆寺の中門と五重塔"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その鍵だと言われているのが、\n塔の真ん中を通る、1本の柱よ。",
+   "img": "commons:Shinbashira.png",
+   "label": "五重塔の真ん中の柱",
+   "mark": [
+    0.5,
+    0.45,
+    0.08
+   ]
+  },
+  {
+   "type": "title",
+   "sub": "第二層",
+   "t": "支えていない柱",
+   "sec": "第二層　心柱は、重さを支えていない",
+   "font": "maru",
+   "x": {
+    "head": "法隆寺の五重塔の心柱は\n594年に切られた木\n根元は腐って空洞だった",
+    "img": [
+     "commons:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07559.jpg"
+    ],
+    "bubble": "柱がないのに立ってるのだ",
+    "who": "z",
+    "post": "法隆寺の五重塔の真ん中を通る心柱は、年輪を数えると594年に切られた木でした。地中の根元は腐って、空洞になっていました。それでも塔は立っていた。心柱は、屋根の重さを支えていないからです。では、何のための柱でしょう？"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "五重塔の真ん中を、下から上まで\nまっすぐ通る柱を、心柱と言うの。",
+   "img": "commons:Shinbashira.png",
+   "label": "心柱（しんばしら）",
+   "mark": [
+    0.5,
+    0.5,
+    0.08
+   ]
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "いちばん上の、金属の飾りの相輪まで、\n心柱が通っているのよ。",
+   "img": "commons:Japanese Pagoda Sōrin Finial drawing.png",
+   "label": "塔のてっぺんの相輪"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "マダツボミのとうの柱と、\nおんなじなのだ。",
+   "img": "row:st_in_hgss.png|マダツボミのとうの柱>commons:Shinbashira.png|五重塔の心柱",
+   "label": "ゲームの柱と心柱"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でもね、心柱は、屋根の重さを、\nほとんど支えていないの。",
+   "img": "commons:Shinbashira.png",
+   "label": "心柱は重さを支えていない",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "えっ！？\n柱なのに、支えていないのだ！？",
+   "img": "commons:Shinbashira.png",
+   "label": "柱なのに？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "屋根の重さは、心柱のまわりの柱が\n受け止めているの。",
+   "img": "commons:Five-storied Pagoda - Kofukuji - Nara, Japan - DSC07535.jpg^commons:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07559.jpg",
+   "label": "屋根はまわりの柱が支える"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "心柱のまわりは、\n吹き抜けになっているのよ。",
+   "img": "commons:尼寺北廃寺跡 塔心柱 (復元).JPG",
+   "label": "心柱のまわりは吹き抜け（復元の心柱）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "法隆寺の五重塔の高さは、\nてっぺんまで約32メートル。",
+   "img": "commons:Hōryū-ji Gōjūnotō, June 7th, 2019.jpg",
+   "label": "法隆寺の五重塔　約32m"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "30メートルのマダツボミと、\nだいたい同じなのだ。",
+   "img": "row:art:69|30メートルのマダツボミ;commons:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07559.jpg|約32メートルの塔",
+   "label": "だいたい同じ高さ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "偶然だと思うけどね。\nその法隆寺の心柱を調べたら、\nおもしろいことが、わかったの。",
+   "img": "commons:Hōryū-ji Gōjūnotō, June 7th, 2019.jpg",
+   "label": "法隆寺の五重塔の心柱"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "根元の木の年輪を数えると、\n594年に切られた木だったわ。",
+   "img": "commons:Growth Rings tree rings 01.jpg",
+   "label": "年輪で調べると594年",
+   "big": "594年に切られた木",
+   "bf": "mincho",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "外側の年輪まで残っていたから、\n切った年まで、ぴったりわかったの。",
+   "img": "commons:Growth Rings tree rings 01.jpg",
+   "label": "外側の年輪まで残っていた"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "1400年以上も前の木なのだ！？",
+   "img": "commons:Growth Rings tree rings 01.jpg",
+   "label": "1400年以上前の木"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "この年が、謎を1つ増やしたの。\n日本書紀には、670年に法隆寺が全焼したとあるわ。",
+   "img": "commons:Horyu-ji National Treasure World heritage 国宝・世界遺産法隆寺87.JPG",
+   "label": "日本書紀　670年に全焼"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "今の塔は、そのあとに\n建て直されたと考えられているの。",
+   "img": "commons:Horyu-ji National Treasure World heritage 国宝・世界遺産法隆寺87.JPG",
+   "label": "今の塔は火事のあとの再建"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "なのに、柱の木は、\n594年に切られていたのだ？",
+   "img": "commons:Growth Rings tree rings 01.jpg",
+   "label": "柱は火事より前の木"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そう。燃える70年以上も前の木よ。\nなぜ古い木を使ったのかは、今も議論が続いているわ。",
+   "img": "commons:Horyu-ji National Treasure World heritage 国宝・世界遺産法隆寺87.JPG",
+   "label": "なぜ古い木を？　今も議論"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それから、心柱の根元の、\n地面の下を調べると、",
+   "img": "commons:Horyu-ji10s3200.jpg",
+   "label": "心柱の根元を調べると"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "根元が腐って、\n空洞になっていたの。",
+   "img": "commons:法隆寺五重塔空洞実測断面図.jpg",
+   "label": "心柱の下の空洞（1926年の実測図）",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "柱の根っこが、\nなくなっていたのだ！？",
+   "img": "commons:法隆寺五重塔空洞実測断面図.jpg",
+   "label": "根元がなくなっていた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それでも、塔は、\nちゃんと立っていたわ。",
+   "img": "commons:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07573.jpg",
+   "label": "それでも塔は立っていた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "心柱が重さを支えていない、\nなによりの証拠ね。",
+   "img": "commons:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07573.jpg",
+   "label": "重さを支えていない証拠"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "今は、根元の空洞には、\n砂が詰めてあるのよ。",
+   "img": "commons:Horyu-ji46n3990.jpg",
+   "label": "今は空洞に砂を詰めてある"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1926年には、心柱の下の礎石から、\nお釈迦様の骨を納める器も見つかったわ。",
+   "img": "commons:山王廃寺跡 塔心柱根巻石 (複製).JPG",
+   "label": "心柱の下の礎石　1926年に舎利の器"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "じゃあ、心柱は、\n何のための柱なのだ？",
+   "img": "commons:Shinbashira.png",
+   "label": "心柱は何のため？"
+  },
+  {
+   "type": "title",
+   "sub": "第三層",
+   "t": "吊られた柱",
+   "sec": "第三層　宙に浮いている日光の心柱",
+   "font": "reggae",
+   "x": {
+    "head": "日光東照宮の五重塔の\n心柱は鎖で吊られて\n地面から約10cm浮いている",
+    "img": [
+     "commons:Five-story pagoda at Toshogu shrine, Nikko, Japan.jpg"
+    ],
+    "bubble": "浮いてるのだ！？",
+    "who": "z",
+    "post": "日光東照宮の五重塔（1818年に建て直し）の心柱は、上のほうから鎖で吊られていて、下の礎石から約10センチ浮いています。木の塔は年月で縮むので、心柱が屋根を突き上げないようにする工夫だと説明されています。柱が地面に着いていない塔、見てみたいですか？"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "心柱が、地面から浮いている塔もあるの。\n栃木県の、日光東照宮の五重塔よ。",
+   "img": "commons:Five-story pagoda at Toshogu shrine, Nikko, Japan.jpg",
+   "label": "日光東照宮の五重塔（栃木県）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "日光東照宮は、徳川家康をまつる神社。\n神社の中に、五重塔が立っているの。",
+   "img": "commons:Gojonutu (Five Story Pagoda), Nikko Tosho-gu.jpg",
+   "label": "徳川家康をまつる日光東照宮"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "江戸時代の、1818年に建て直された塔よ。\n高さは、約36メートル。",
+   "img": "commons:Pagode in het Toshogu heiligdom, Nikko, Japan, RP-F-2000-9-44.jpg",
+   "label": "1818年再建　高さ約36m"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "この塔の心柱は、上の階から、\n鎖で吊り下げられているの。",
+   "img": "commons:Five-story pagoda at Toshogu shrine, Nikko, Japan.jpg",
+   "label": "心柱を鎖で吊っている"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "下の礎石とのあいだは、\n約10センチ浮いているわ。",
+   "img": "commons:Gojonutu (Five Story Pagoda), Nikko Tosho-gu.jpg",
+   "label": "礎石から約10センチ浮く",
+   "ans": true,
+   "big": "柱が 約10センチ浮いている",
+   "bf": "deco"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "柱が、宙に\n浮いているのだ！？",
+   "img": "commons:Pagoda @ Toshogu Shrine @ Nikko (13989096221).jpg",
+   "label": "宙に浮いた柱"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "揺れを逃がすために、\n浮かせているのだ？",
+   "img": "commons:Five-story pagoda at Toshogu shrine, Nikko, Japan.jpg",
+   "label": "揺れを逃がすため？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そう説明されることもあるわ。\nでも、よく挙げられる理由は、木の縮みなの。",
+   "img": "commons:Five-story pagoda at Toshogu shrine, Nikko, Japan.jpg",
+   "label": "よく挙げられる理由は木の縮み"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "木の塔は、何十年もたつと、\n乾いて少しずつ縮んで、低くなるの。",
+   "img": "commons:Pagoda @ Toshogu Shrine @ Nikko (13969171386).jpg",
+   "label": "塔は年月で縮む"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、1本の太い心柱は、\nあまり縮まないのよ。",
+   "img": "commons:Shinbashira.png",
+   "label": "心柱はあまり縮まない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "すると、心柱が屋根を突き上げて、\nすき間から雨漏りしてしまうの。",
+   "img": "commons:Shinbashira.png",
+   "label": "屋根を突き上げて雨漏り"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "柱だけ、\nにょきっと飛び出すのだ。",
+   "img": "commons:Japanese Pagoda Sōrin Finial drawing.png",
+   "label": "心柱が飛び出す"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "吊っておけば、塔が縮んだぶん、\n心柱もいっしょに下がるでしょ。",
+   "img": "commons:Five-story pagoda at Toshogu shrine, Nikko, Japan.jpg",
+   "label": "吊れば一緒に下がる",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "なるほどなのだ。\n浮いているのは、雨漏り対策なのだ。",
+   "img": "commons:Gojonutu (Five Story Pagoda), Nikko Tosho-gu.jpg",
+   "label": "雨漏りを防ぐ工夫"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "江戸時代の大工さんが、\n考え出した工夫だと言われているわ。",
+   "img": "commons:Pagoda @ Toshogu Shrine @ Nikko (13969171386).jpg",
+   "label": "江戸時代の工夫"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "支えてもいない、地面にも着いていない。\n心柱って、ふしぎな柱なのだ。",
+   "img": "commons:尼寺北廃寺跡 塔心柱 (復元).JPG",
+   "label": "ふしぎな柱"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そうなの。だから、地震のときに\n何をしているのかが、ずっと議論されてきたの。",
+   "img": "commons:尼寺北廃寺跡 塔心柱 (復元).JPG",
+   "label": "地震のときに何をしている？"
+  },
+  {
+   "type": "title",
+   "sub": "第四層",
+   "t": "倒れない理由",
+   "sec": "第四層　なぜ倒れないのか、まだわからない",
+   "font": "potta",
+   "x": {
+    "head": "五重塔の5分の1の模型\n阪神大震災の揺れを\n何倍にしても倒れなかった",
+    "img": [
+     "commons:Hanshin-Awaji earthquake 1995 Chuo-ku Kobe city Hyogo prefecture 350.jpg"
+    ],
+    "bubble": "何倍もなのだ！？",
+    "who": "z",
+    "post": "2004年、つくばの防災科学技術研究所で、宮大工が作った高さ約6メートルの五重塔の模型（5分の1）を揺らす実験がありました。阪神・淡路大震災の神戸の揺れを何倍にも強め、2888ガルにしても倒れませんでした。でも、なぜ倒れないのかは、今もはっきりしていません。"
+   }
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "結局、五重塔は、\nどうして倒れないのだ？",
+   "img": "commons:Five-storied Pagoda, Daigoji 20161116.jpg",
+   "label": "なぜ倒れない？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "実は、まだ、\nはっきりわかっていないの。",
+   "img": "commons:Five-storied Pagoda, Daigoji 20161116.jpg",
+   "label": "まだはっきりしない",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "わかっていないのだ！？",
+   "img": "commons:Five-storied Pagoda, Daigoji 20161116.jpg",
+   "label": "わかっていない？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1996年には、五重塔はなぜ倒れないか、\nという本まで出ているわ。",
+   "img": "commons:Five-storied Pagoda - Kofukuji - Nara, Japan - DSC07523.jpg",
+   "label": "1996年に出た本"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "説は、いくつもあるの。\n心柱が、振り子やヤジロベエのように働く説。",
+   "img": "commons:Shinbashira.png",
+   "label": "振り子説、ヤジロベエ説"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "5つの屋根が、蛇のくねくね踊りのように\n互い違いに揺れて、力を逃がす説。",
+   "img": "commons:Toji - Five-storied Pagoda.JPG",
+   "label": "スネークダンス説"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "心柱が、揺れる屋根を押さえて、\nかんぬきのように働く説。",
+   "img": "commons:Shinbashira.png",
+   "label": "心柱がかんぬきになる説"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "図書館の調べものの回答でも、\nどれとも決めがたい、とされているわ。",
+   "img": "commons:Kōfuku-ji five-storied pagoda, looking across the Ara-ike (pond) from Nara Hotel (1915-06 by Elstner Hilton).jpg",
+   "label": "どれとも決めがたい"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "本物の塔で、\n試すわけにもいかないのだ。",
+   "img": "commons:Kōfuku-ji five-storied pagoda, looking across the Ara-ike (pond) from Nara Hotel (1915-06 by Elstner Hilton).jpg",
+   "label": "本物では試せない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そこで2004年、つくばの研究所で、\n本物そっくりの模型を、揺らしてみたの。",
+   "img": "commons:Cherry blossoms and Five-storied Pagoda, Daigo-ji temple, Kyoto - Mar 27, 2009.jpg",
+   "label": "2004年　防災科学技術研究所"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "宮大工の人が、昔の作り方のまま、\n5分の1の大きさで作った五重塔よ。",
+   "img": "commons:Daigoji Kyoto02bs4200.jpg",
+   "label": "宮大工が作った5分の1の模型"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "高さは、約6メートル。\n77回も、揺らしたそうよ。",
+   "img": "commons:Daigoji Kyoto02bs4200.jpg",
+   "label": "高さ約6メートル　77回揺らした"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "1995年の阪神大震災の、神戸の揺れを、\n何倍にも強くしてみたの。",
+   "img": "commons:Hanshin-Awaji earthquake 1995 Chuo-ku Kobe city Hyogo prefecture 350.jpg",
+   "label": "1995年　阪神・淡路大震災"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "揺れの強さは、ガルという単位で表すの。\n神戸で観測された揺れは、約800ガル。",
+   "img": "commons:Hanshin-Awaji earthquake 1995 Chuo-ku Kobe city Hyogo prefecture 350.jpg",
+   "label": "神戸の揺れ　約800ガル"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "実験では、それを強めて、\n2888ガルまで揺らしたわ。",
+   "img": "commons:Hanshin-Awaji earthquake 1995 Chuo-ku Kobe city Hyogo prefecture 350.jpg",
+   "label": "実験では2888ガル"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "3倍以上なのだ。\nさすがに、倒れたのだ？",
+   "img": "commons:Hanshin-Awaji earthquake 1995 Chuo-ku Kobe city Hyogo prefecture 350.jpg",
+   "label": "3倍以上の揺れ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "倒れなかったの。\nてっぺんも、15センチほどしか動かなかったわ。",
+   "img": "commons:Daigoji Kyoto02bs4200.jpg",
+   "label": "倒れなかった",
+   "ans": true,
+   "big": "それでも倒れなかった",
+   "bf": "potta"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "マダツボミみたいに、\nしなって、よけたのだ！",
+   "img": "art:69",
+   "label": "しなってよける？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "マダツボミの図鑑にも、\nこう書いてあるわね。",
+   "img": "row:art:69|マダツボミ;art:70|ウツドン;art:71|ウツボット",
+   "label": "マダツボミの図鑑"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "細く、しなやかな体は、\nどんな強い攻撃でも、しなって避ける。",
+   "img": "art:69",
+   "label": "ルビー・サファイアの図鑑",
+   "big": "どんな強い攻撃でも しなって避ける",
+   "bf": "deco"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "別の模型の実験では、心柱のつなぎ方を変えると、\n塔の揺れ方が変わったそうよ。",
+   "img": "commons:Shinbashira.png",
+   "label": "心柱で揺れ方が変わる"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "心柱が、塔の揺れを押さえる働きは、\nあるらしいの。",
+   "img": "commons:Shinbashira.png",
+   "label": "心柱が揺れを押さえる働き"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、それだけで倒れないのかは、\n今も研究が続いているわ。",
+   "img": "commons:Toji Pagoda (217868309).jpeg",
+   "label": "今も研究が続いている"
+  },
+  {
+   "type": "title",
+   "sub": "最深層",
+   "t": "634メートルの心柱",
+   "sec": "最深層　スカイツリーの心柱",
+   "font": "train",
+   "x": {
+    "head": "東京スカイツリーの中には\n高さ375メートルの\n心柱が立っている",
+    "img": [
+     "commons:Tokyo Skytree 2014 Ⅲ.jpg"
+    ],
+    "bubble": "五重塔と同じ名前なのだ",
+    "who": "z",
+    "post": "東京スカイツリーの真ん中には、直径8メートル、高さ375メートルの鉄筋コンクリートの筒「心柱」があります。上のほうは鉄骨の塔とオイルダンパーでつながれ、地震の揺れを最大で約50%減らします。設計した会社は、結果的に五重塔に似た形になったので、この名前にしたと説明しています。"
+   }
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そして、心柱の名前は、\n今も使われているの。",
+   "img": "commons:Tokyo Skytree 2014 Ⅲ.jpg",
+   "label": "東京スカイツリー（634m）"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "東京スカイツリー。\n2012年に開業した、高さ634メートルの電波塔よ。",
+   "img": "commons:Worm's-eye view of Tokyo Skytree with vertical symmetry impression, a sunny day, in Japan.jpg",
+   "label": "2012年5月22日に開業"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "スカイツリーの真ん中にも、\n心柱があるの。",
+   "img": "doc_skytree.png",
+   "label": "スカイツリーの心柱（赤い線）",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "スカイツリーにも、\n心柱があるのだ！？",
+   "img": "doc_skytree.png",
+   "label": "スカイツリーにも心柱"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "設計したのは、日建設計という、\n大きな建物を設計する会社よ。",
+   "img": "commons:Worm's-eye view of Tokyo Skytree with vertical symmetry impression, a sunny day, in Japan.jpg",
+   "label": "設計は日建設計"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "鉄筋コンクリートでできた、筒の形の柱よ。\n直径8メートル、高さ375メートル。",
+   "img": "doc_skytree.png",
+   "label": "直径8m　高さ375m"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "外側の鉄骨の塔とは、\n別々に立っているの。",
+   "img": "doc_skytree.png",
+   "label": "外の鉄骨の塔とは別々"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "筒の中には、上のほうまで続く\n非常階段が通っているの。",
+   "img": "commons:Tokyo Skytree from base.jpg",
+   "label": "心柱の中は非常階段"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "柱の中を、\n階段でのぼれるのだ！？",
+   "img": "commons:Tokyo Skytree from base.jpg",
+   "label": "柱の中に階段"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "下から125メートルまでは、塔とつないで、\nそこから上は、オイルダンパーでつないであるの。",
+   "img": "doc_skytree_damper.png",
+   "label": "上はオイルダンパーでつなぐ"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "オイルダンパーって、\n何なのだ？",
+   "img": "doc_skytree_damper.png",
+   "label": "オイルダンパーとは？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "油の入った筒で、動きにブレーキをかける部品よ。\n車のサスペンションにも使われているわ。",
+   "img": "doc_skytree_damper.png",
+   "label": "油で動きにブレーキをかける部品"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "地震のとき、重い心柱は、\n外の塔と、ずれて揺れるの。",
+   "img": "doc_skytree.png",
+   "label": "心柱は外の塔とずれて揺れる"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そのずれを、ダンパーが受け止めて、\n揺れを打ち消していくの。",
+   "img": "doc_skytree.png",
+   "label": "ずれを受け止めて揺れを消す"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "地震の揺れを、最大で約50%も\n減らせるそうよ。",
+   "img": "commons:Tokyo Skytree from base.jpg",
+   "label": "地震の揺れを最大約50%減らす",
+   "big": "揺れを 最大約50%減らす",
+   "bf": "train"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "強い風で揺れるときも、\n最大で約30%減らせるんですって。",
+   "img": "commons:Tokyo Skytree in spring.jpg",
+   "label": "強い風の揺れも最大約30%減"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "五重塔のまねをして、\n作ったのだ！",
+   "img": "row:commons:Shinbashira.png|五重塔の心柱>doc_skytree.png|スカイツリーの心柱",
+   "label": "五重塔のまね？"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "それが、ちょっと違うの。\n設計した会社によると、まねしたわけではないのよ。",
+   "img": "row:commons:Shinbashira.png|五重塔の心柱>doc_skytree.png|スカイツリーの心柱",
+   "label": "まねしたわけではない"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "最新の揺れを抑える仕組みを考えたら、\n結果的に、五重塔によく似た形になったの。",
+   "img": "row:commons:Shinbashira.png|五重塔の心柱>doc_skytree.png|スカイツリーの心柱",
+   "label": "結果的に五重塔に似た",
+   "ans": true
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "だから、心柱という名前を\nつけたんですって。",
+   "img": "row:commons:Shinbashira.png|五重塔の心柱>doc_skytree.png|スカイツリーの心柱",
+   "label": "だから心柱と名付けた"
+  },
+  {
+   "w": "z",
+   "face": "surprise",
+   "t": "考えていったら、\n昔の答えに、たどり着いたのだ。",
+   "img": "row:commons:Shinbashira.png|五重塔の心柱>doc_skytree.png|スカイツリーの心柱",
+   "label": "昔の答えにたどり着いた"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "スカイツリーは、工事中の2011年3月11日に、\n東日本大震災の揺れを受けているわ。",
+   "img": "commons:Tokyo Sky Tree and Shinjuku skyscrapers 2011 March.jpg",
+   "label": "2011年3月　工事中の塔"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ちょうど、625メートルのあたりで、\nてっぺんのアンテナの塔を、引き上げていたところ。",
+   "img": "commons:Tokyo Sky Tree and Shinjuku skyscrapers 2011 March.jpg",
+   "label": "625メートル付近で作業中"
+  },
+  {
+   "w": "z",
+   "face": "shock",
+   "t": "そんな高いところで、\n地震なのだ！？",
+   "img": "commons:Tokyo Sky Tree and Shinjuku skyscrapers 2011 March.jpg",
+   "label": "高いところで地震"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "けがをした人はいなくて、\n塔の骨組みにも、被害はなかったの。",
+   "img": "commons:Tokyo Skytree under construction - Jan 16, 2010.jpg",
+   "label": "けが人なし　骨組みの被害なし"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "その1週間後の3月18日に、\n予定どおり、634メートルに届いたわ。",
+   "img": "commons:Tokyo Sky Tree under construction 20110319-2.jpg",
+   "label": "3月18日　634mに到達"
+  },
+  {
+   "w": "m",
+   "face": "think",
+   "t": "今日の答え。揺れる柱が塔を守るのかは、\n五重塔では、まだ決着していないの。",
+   "img": "row:st_in_hgss.png|マダツボミのとうの柱>commons:Shinbashira.png|五重塔の心柱",
+   "label": "今日の答え",
+   "sec": "まとめ"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "でも、心柱という名前は、\n634メートルの塔の真ん中に、受け継がれたわ。",
+   "img": "row:commons:Shinbashira.png|五重塔の心柱>doc_skytree.png|スカイツリーの心柱",
+   "label": "心柱の名前は受け継がれた"
+  },
+  {
+   "w": "z",
+   "face": "think",
+   "t": "1400年たっても、\nまだ答えが出ていないのだ。",
+   "img": "commons:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07559.jpg",
+   "label": "1400年たっても謎"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "ゲームの柱は、30メートルのマダツボミ。\n本物の塔の柱は、1400年前の木。",
+   "img": "row:art:69|マダツボミの柱;commons:Growth Rings tree rings 01.jpg|594年の木",
+   "label": "ゲームの柱と本物の柱"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "どっちも、\nとんでもない柱なのだ。",
+   "img": "row:st_in_hgss.png|マダツボミのとうの柱>commons:Shinbashira.png|五重塔の心柱",
+   "label": "どっちもすごい柱"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "そう。ゲームのお坊さんの台詞も、\n半分は本当で、半分は、まだ研究中ね。",
+   "img": "row:li.png|英語版の台詞;st_in_hgss.png|しなやかな柱",
+   "label": "台詞は半分本当"
+  },
+  {
+   "w": "z",
+   "face": "happy",
+   "t": "マダツボミのとうの柱も、\nけっこう、本気の柱だったのだ。",
+   "img": "st_in_hgss.png",
+   "label": "マダツボミのとうの柱"
+  },
+  {
+   "w": "m",
+   "face": "normal",
+   "t": "次にマダツボミのとうに登ったら、\n真ん中の柱を、よく見てみてね。",
+   "img": "st_hgss.png",
+   "label": "次に塔に登ったら"
+  },
+  {
+   "w": "z",
+   "face": "normal",
+   "t": "今日の採掘はここまでなのだ。\nチャンネル登録も、よろしくなのだ。",
+   "img": "st_1f.png",
+   "label": "マダツボミのとう"
+  },
+  {
+   "type": "ed"
+  }
+ ]
+}
