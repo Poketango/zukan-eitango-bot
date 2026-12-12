@@ -1,6 +1,6 @@
 # 6チャンネルの数字を YouTube Data API で毎日取って stats/ に保存する（Social Blade と vidIQ の代わり、2026-12-12）
 #   クレジットを使わず、Social Blade に載らない小さいチャンネルも取れる。
-#   出力：stats/daily/YYYY-MM-DD.json（その日の全チャンネル。subscribers・views・videoCount と、recent に直近50本の動画）、stats/latest.json（同じ中身の最新版）、
+#   出力：stats/daily/YYYY-MM-DD.json（その日の全チャンネル。subscribers・views・videoCount と、recent に直近150本までの動画）、stats/latest.json（同じ中身の最新版）、
 #        stats/channels.csv（1日1チャンネル1行の履歴。Social Blade の日ごとの表の代わり）
 #   鍵は、読み取りの権限がある宇宙チャンネルの鍵（uchu/token.enc）を先に使い、だめなら採掘場・図鑑の鍵を順に試す。
 import os, sys, json, csv, re, datetime, urllib.request
@@ -106,14 +106,20 @@ def main():
         up = c["contentDetails"]["relatedPlaylists"]["uploads"]
         ids = []
         try:
-            pl = yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=50).execute()
-            ids = [i["contentDetails"]["videoId"] for i in pl.get("items", [])]
+            tok = None
+            for _ in range(3):   # 新しい順に最大150本（採掘場は1日3本なので30日ぶんが入る）
+                pl = yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=50, pageToken=tok).execute()
+                ids += [i["contentDetails"]["videoId"] for i in pl.get("items", [])]
+                tok = pl.get("nextPageToken")
+                if not tok: break
         except Exception as e:
             print(rec["name"], "の動画一覧を取れませんでした:", str(e)[:200])
         vids = []
-        if ids:
-            vs = yt.videos().list(part="snippet,statistics,contentDetails", id=",".join(ids), maxResults=50).execute()
-            for v in vs.get("items", []):
+        items = []
+        for k in range(0, len(ids), 50):
+            items += yt.videos().list(part="snippet,statistics,contentDetails", id=",".join(ids[k:k + 50]), maxResults=50).execute().get("items", [])
+        if items:
+            for v in items:
                 sec = secs(v["contentDetails"].get("duration"))
                 t = old_short.get(v["id"]) or ("ショート" if is_short(v["id"], sec) else "横")
                 pub = datetime.datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00")).astimezone(JST)
