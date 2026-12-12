@@ -92,7 +92,7 @@ SKY_SPRING = "commons:Tokyo Skytree in spring.jpg"
 CAVITY = "commons:法隆寺五重塔空洞実測断面図.jpg"
 PILLAR_REP = "commons:尼寺北廃寺跡 塔心柱 (復元).JPG"
 PILLAR_BASE = "commons:山王廃寺跡 塔心柱根巻石 (複製).JPG"
-NARA = "commons:Japan Nara Prefecture location map.svg^commons:Map of Nara Prefecture Ja.svg"
+NARA = "commons:Ikaruga in Nara Prefecture Ja.svg^commons:Map of Japan with highlight on 29 Nara prefecture.svg"
 TWO = "row:" + IN_HGSS + "|マダツボミのとうの柱>" + SHIN + "|五重塔の心柱"
 THREE = "row:" + SHIN + "|五重塔の心柱>" + SKY_DOC + "|スカイツリーの心柱"
 EN_LINE = "row:" + LI + "|英語版の台詞;" + IN_HGSS + "|しなやかな柱"
@@ -142,7 +142,7 @@ T("第一層", "倒れない塔", "第一層　地震で倒れない木の塔", 
      "img": [TOJI], "bubble": "木の塔なのにすごいのだ", "who": "z",
      "post": "日本の木造の五重塔は、地震で倒れたという記録がほとんどありません。研究所の報告にも「建築構造界における謎」と書かれています。台風で倒れた塔はあるのに、地震では倒れない。ポケモン金銀のマダツボミのとうのモデルとも言われる塔です。理由、わかりますか？"})
 S("m", "normal", "五重塔は、お寺の塔よ。\n屋根が5つ重なっているの。", H19, label="法隆寺（奈良県斑鳩町）")
-S("m", "normal", "法隆寺は、奈良県の斑鳩町にあるお寺よ。\n飛鳥時代に始まったと言われているわ。", NARA, label="奈良県斑鳩町の法隆寺")
+S("m", "normal", "法隆寺は、奈良県の斑鳩町にあるお寺よ。\n飛鳥時代に始まったと言われているわ。", NARA, label="奈良県斑鳩町（黄色）の法隆寺", mark=[0.30, 0.18, 0.07])
 S("m", "normal", "1993年には、日本で初めての\n世界遺産の1つに選ばれたの。", HORYU, label="1993年　世界遺産に")
 S("m", "normal", "その五重塔は、今ある木の塔で、\n世界でもとても古いものよ。", H4, label="法隆寺の五重塔")
 S("z", "think", "マダツボミのとうの、\n本物みたいな塔なのだ。", "row:" + ST_HGSS + "|マダツボミのとう;" + HORYU_P + "|法隆寺の五重塔", label="ゲームの塔と本物の塔")
@@ -319,9 +319,9 @@ script = {
     "neta": "マダツボミの塔のモデルは世界最古級の木造建築",
     "experiment": "書き出し=Pポケモン",
     "thumb": {"layout": "v2", "pre": "マダツボミのとうの元ネタ", "big": ["地震で", "倒れない塔"], "hl": 1, "hl_color": "red",
-              "fonts": ["mincho", "potta"], "pre_font": "maru", "pre_size": 54, "back": TOJI,
+              "fonts": ["mincho", "mincho"], "pre_font": "maru", "pre_size": 54, "back": TOJI,
               "photo": HORYU_P, "photo_label": "法隆寺の五重塔", "chara": None,
-              "sticker": {"img": "art:69", "h": 290, "x": 460, "y": 420}, "big_w": 600},
+              "sticker": {"img": "art:69", "h": 230, "x": 590, "y": 480}, "big_w": 600},
     "lines": L,
 }
 here = os.path.dirname(os.path.abspath(__file__))

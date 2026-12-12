@@ -14,7 +14,7 @@
   "hl_color": "red",
   "fonts": [
    "mincho",
-   "potta"
+   "mincho"
   ],
   "pre_font": "maru",
   "pre_size": 54,
@@ -24,9 +24,9 @@
   "chara": null,
   "sticker": {
    "img": "art:69",
-   "h": 290,
-   "x": 460,
-   "y": 420
+   "h": 230,
+   "x": 590,
+   "y": 480
   },
   "big_w": 600
  },
@@ -282,8 +282,13 @@
    "w": "m",
    "face": "normal",
    "t": "法隆寺は、奈良県の斑鳩町にあるお寺よ。\n飛鳥時代に始まったと言われているわ。",
-   "img": "commons:Japan Nara Prefecture location map.svg^commons:Map of Nara Prefecture Ja.svg",
-   "label": "奈良県斑鳩町の法隆寺"
+   "img": "commons:Ikaruga in Nara Prefecture Ja.svg^commons:Map of Japan with highlight on 29 Nara prefecture.svg",
+   "label": "奈良県斑鳩町（黄色）の法隆寺",
+   "mark": [
+    0.3,
+    0.18,
+    0.07
+   ]
   },
   {
    "w": "m",
