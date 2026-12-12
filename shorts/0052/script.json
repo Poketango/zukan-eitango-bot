@@ -1,0 +1,86 @@
+{
+ "no": 52,
+ "title": "マダツボミのとうのモデルとされる五重塔、日光の塔の柱は地面から浮いている。【ポケモン雑学採掘場】",
+ "hook": [
+  "マダツボミのとうの元ネタ",
+  "五重塔の柱が",
+  "宙に浮いている"
+ ],
+ "hl": "宙に浮いている",
+ "lead": "ポケモン金銀のマダツボミのとうは、真ん中の柱が揺れる塔で、モデルは奈良の五重塔と言われる（公式の発表はない）。五重塔の真ん中を通る心柱は、屋根の重さをほとんど支えていない。栃木県の日光東照宮の五重塔（1818年再建、高さ約36メートル）では、心柱が上から鎖で吊られ、下の礎石から約10センチ浮いている。木の塔は年月で縮むので、心柱が屋根を突き上げないようにする工夫と説明されている（日経 wood.jp、志村史夫）。",
+ "video": "x4A_0T7EFaA",
+ "experiment": "冒頭=B驚きから／タイトル=S言い切り／終わり=N今まで",
+ "lines": [
+  {
+   "w": "m",
+   "t": "日光東照宮の五重塔の柱は、\n地面から約10センチ\n浮いているの",
+   "img": "commons:Gojonutu (Five Story Pagoda), Nikko Tosho-gu.jpg",
+   "cap": "日光東照宮の五重塔（栃木県）",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "柱が、宙に\n浮いているのだ！？",
+   "img": "commons:Gojonutu (Five Story Pagoda), Nikko Tosho-gu.jpg",
+   "cap": "宙に浮いた柱",
+   "face": "surprise"
+  },
+  {
+   "w": "m",
+   "t": "五重塔の真ん中を通る柱を、\n心柱というの",
+   "img": "commons:Shinbashira.png",
+   "cap": "心柱（しんばしら）"
+  },
+  {
+   "w": "m",
+   "t": "金銀のマダツボミのとうの、\n揺れる柱のもとになったと\n言われる柱よ",
+   "img": "../../saikutsu/long/033/st_in_hgss.png",
+   "cap": "マダツボミのとうの柱"
+  },
+  {
+   "w": "m",
+   "t": "日光の塔では、その心柱を\n上から鎖で吊っているの",
+   "img": "commons:Five-story pagoda at Toshogu shrine, Nikko, Japan.jpg",
+   "cap": "心柱を鎖で吊っている"
+  },
+  {
+   "w": "z",
+   "t": "地震の揺れを、\n逃がすためなのだ？",
+   "img": "commons:Five-story pagoda at Toshogu shrine, Nikko, Japan.jpg",
+   "cap": "揺れを逃がすため？",
+   "face": "think"
+  },
+  {
+   "w": "m",
+   "t": "よく挙げられる理由は、\n木が縮むことなの",
+   "img": "commons:Pagode in het Toshogu heiligdom, Nikko, Japan, RP-F-2000-9-44.jpg",
+   "cap": "木の塔は年月で縮む"
+  },
+  {
+   "w": "m",
+   "t": "塔は乾いて低くなるのに、\n太い心柱は、あまり縮まないの",
+   "img": "commons:Pagoda @ Toshogu Shrine @ Nikko (13989096221).jpg",
+   "cap": "心柱はあまり縮まない"
+  },
+  {
+   "w": "m",
+   "t": "すると、屋根を突き上げて、\n雨漏りしてしまうのよ",
+   "img": "commons:Pagoda @ Toshogu Shrine @ Nikko (13989096221).jpg",
+   "cap": "屋根を突き上げて雨漏り"
+  },
+  {
+   "w": "z",
+   "t": "吊っておけば、\n塔といっしょに下がるのだ！",
+   "img": "commons:Gojonutu (Five Story Pagoda), Nikko Tosho-gu.jpg",
+   "cap": "吊れば一緒に下がる",
+   "face": "happy",
+   "ans": true
+  },
+  {
+   "w": "z",
+   "t": "説明欄から、\n本編に行けるのだ！",
+   "img": "web:https://i.ytimg.com/vi/x4A_0T7EFaA/maxresdefault.jpg^web:https://i.ytimg.com/vi/x4A_0T7EFaA/hqdefault.jpg^commons:Gojonutu (Five Story Pagoda), Nikko Tosho-gu.jpg",
+   "face": "happy"
+  }
+ ]
+}
