@@ -1,6 +1,6 @@
 # 6チャンネルの数字を YouTube Data API で毎日取って stats/ に保存する（Social Blade と vidIQ の代わり、2026-12-12）
 #   クレジットを使わず、Social Blade に載らない小さいチャンネルも取れる。
-#   出力：stats/daily/YYYY-MM-DD.json（その日の全チャンネルと直近の動画）、stats/latest.json（同じ中身の最新版）、
+#   出力：stats/daily/YYYY-MM-DD.json（その日の全チャンネル。subscribers・views・videoCount と、recent に直近50本の動画）、stats/latest.json（同じ中身の最新版）、
 #        stats/channels.csv（1日1チャンネル1行の履歴。Social Blade の日ごとの表の代わり）
 #   鍵は、読み取りの権限がある宇宙チャンネルの鍵（uchu/token.enc）を先に使い、だめなら採掘場・図鑑の鍵を順に試す。
 import os, sys, json, csv, re, datetime, urllib.request
@@ -92,7 +92,7 @@ def main():
     old_short = {}
     try:
         for c in json.load(open(os.path.join(HERE, "latest.json"), encoding="utf-8"))["channels"]:
-            for v in c.get("videos", []): old_short[v["id"]] = v.get("type")
+            for v in c.get("recent", []): old_short[v["id"]] = v.get("type")
     except Exception:
         pass
     out = {"fetchedAt": now.isoformat(timespec="seconds"), "channels": []}
@@ -101,7 +101,7 @@ def main():
         rec = {"channelId": c["id"], "name": CHANNELS.get(c["id"], c["snippet"]["title"]),
                "title": c["snippet"]["title"], "handle": c["snippet"].get("customUrl", ""),
                "subscribers": int(st.get("subscriberCount", 0)), "hiddenSubscribers": st.get("hiddenSubscriberCount", False),
-               "views": int(st.get("viewCount", 0)), "videos": int(st.get("videoCount", 0))}
+               "views": int(st.get("viewCount", 0)), "videoCount": int(st.get("videoCount", 0))}
         # 直近の投稿（アップロード一覧の新しい順に最大50本）
         up = c["contentDetails"]["relatedPlaylists"]["uploads"]
         ids = []
@@ -123,9 +123,9 @@ def main():
                              "views": int(vs_.get("viewCount", 0)), "likes": int(vs_.get("likeCount", 0)),
                              "comments": int(vs_.get("commentCount", 0))})
         vids.sort(key=lambda x: x["publishedAt"], reverse=True)
-        rec["videos"] = vids
+        rec["recent"] = vids
         out["channels"].append(rec)
-        print(f'{rec["name"]}: 登録者 {rec["subscribers"]} / 再生 {rec["views"]} / 動画 {rec["videos"]}（直近 {len(vids)} 本）')
+        print(f'{rec["name"]}: 登録者 {rec["subscribers"]} / 再生 {rec["views"]} / 動画 {rec["videoCount"]}（直近 {len(vids)} 本）')
     os.makedirs(os.path.join(HERE, "daily"), exist_ok=True)
     for p in (os.path.join(HERE, "daily", today + ".json"), os.path.join(HERE, "latest.json")):
         json.dump(out, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -136,7 +136,7 @@ def main():
         rows = [r for r in csv.DictReader(open(hp, encoding="utf-8")) if r["date"] != today]
     for c in out["channels"]:
         rows.append({"date": today, "time": now.strftime("%H:%M"), "channelId": c["channelId"], "name": c["name"],
-                     "subscribers": c["subscribers"], "views": c["views"], "videos": c["videos"]})
+                     "subscribers": c["subscribers"], "views": c["views"], "videos": c["videoCount"]})
     rows.sort(key=lambda r: (r["date"], r["name"]))
     with open(hp, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["date", "time", "channelId", "name", "subscribers", "views", "videos"])
