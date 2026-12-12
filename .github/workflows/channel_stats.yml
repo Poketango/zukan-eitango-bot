@@ -32,4 +32,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add stats/ && git commit -qm "チャンネルの数字を記録" || exit 0
-          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+          # 同じ時刻に2回動いて stats/ がぶつかったときは、あとから取った今回の数字を残す
+          for i in 1 2 3; do git pull --rebase -X theirs -q origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
+          echo "保存に失敗しました"; exit 1
